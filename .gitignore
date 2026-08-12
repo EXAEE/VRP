@@ -1,0 +1,10 @@
+# Surowe dane z API ELI — pobierane skryptem, nie trzymamy w repo
+data/raw_du/
+data/*.pdf
+data/*.html
+data/*.txt
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

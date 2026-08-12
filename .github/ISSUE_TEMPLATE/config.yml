@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Dyskusja ogólna
+    url: https://github.com/EXAEE/VRP/discussions
+    about: Pytania, wątpliwości, rozmowa bez konkretnej propozycji.
+  - name: Zasady współpracy
+    url: https://github.com/EXAEE/VRP/blob/main/CONTRIBUTING.md
+    about: Jak zgłosić zmianę, jeśli nie wiesz od czego zacząć.
+  - name: Jak zapadają decyzje
+    url: https://github.com/EXAEE/VRP/blob/main/GOVERNANCE.md
+    about: Kryteria oceny propozycji i sposób rozstrzygania sporów.

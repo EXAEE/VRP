@@ -1,0 +1,121 @@
+name: Propozycja zmiany w Konstytucji
+description: Zmiana brzmienia artykułu, nowy artykuł albo usunięcie istniejącego
+title: "[art. XXX] "
+labels: ["propozycja", "do-dyskusji"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nie musisz być prawnikiem. Musisz umieć powiedzieć **co jest nie tak i co proponujesz zamiast**.
+
+        Propozycja przechodzi przez [pięć testów z GOVERNANCE.md](https://github.com/EXAEE/VRP/blob/main/GOVERNANCE.md#kryteria-oceny-propozycji).
+        Pola poniżej odpowiadają tym testom — wypełnij, ile potrafisz.
+
+  - type: input
+    id: artykul
+    attributes:
+      label: Którego artykułu dotyczy
+      placeholder: "np. art. 194 ust. 2, albo: nowy artykuł w rozdziale III"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: rodzaj
+    attributes:
+      label: Rodzaj zmiany
+      options:
+        - Zmiana brzmienia
+        - Dodanie nowego artykułu
+        - Usunięcie artykułu
+        - Przeniesienie do innego rozdziału
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Jaki problem to rozwiązuje
+      description: |
+        Konkretna sytuacja, nie ogólne wrażenie.
+        Źle: „przepis jest nieprecyzyjny".
+        Dobrze: „przepis nie określa terminu, więc organ może zwlekać bezterminowo — jak w latach 2015–2018".
+    validations:
+      required: true
+
+  - type: textarea
+    id: brzmienie
+    attributes:
+      label: Proponowane brzmienie
+      description: Pełny tekst przepisu, tak jak ma wyglądać w projekcie.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: bezzmian
+    attributes:
+      label: Co się stanie, jeśli zostawimy jak jest
+      description: Konkretny scenariusz. Jeśli nic złego się nie stanie, zmiana może nie być potrzebna.
+    validations:
+      required: true
+
+  - type: textarea
+    id: wykonalnosc
+    attributes:
+      label: "Test wykonalności: kto, do kiedy, co jeśli nie"
+      description: Przepis, którego nie da się naruszyć, jest ozdobą.
+      placeholder: |
+        Kto:
+        Do kiedy:
+        Skutek niewykonania:
+    validations:
+      required: true
+
+  - type: textarea
+    id: wrogamiekszosc
+    attributes:
+      label: "Test wrogiej większości"
+      description: |
+        Wyobraź sobie, że ten przepis stosuje rząd, którego się boisz. Co z niego wyciągnie?
+        To jedyny sensowny test przepisu ustrojowego.
+    validations:
+      required: true
+
+  - type: textarea
+    id: koniecznosc
+    attributes:
+      label: "Test konieczności: dlaczego to nie może być w ustawie?"
+      description: "Najmocniejszy argument: „bo już to zepsuto ustawą w roku X\". Podaj przykład, jeśli masz."
+    validations:
+      required: true
+
+  - type: textarea
+    id: skutkiuboczne
+    attributes:
+      label: "Test skutków ubocznych: co jeszcze ten przepis umożliwia?"
+      description: Wymień co najmniej jedno niezamierzone zastosowanie i wyjaśnij, dlaczego jest akceptowalne.
+    validations:
+      required: true
+
+  - type: textarea
+    id: przeciw
+    attributes:
+      label: Najsilniejszy argument PRZECIW własnej propozycji
+      description: |
+        Obowiązkowe. Propozycja bez tej sekcji nie zostanie rozpatrzona — nie dlatego, że jest zła,
+        tylko dlatego, że nie została przemyślana.
+    validations:
+      required: true
+
+  - type: textarea
+    id: zrodla
+    attributes:
+      label: Odniesienia
+      description: Konstytucja 1997, ustawy (linki ISAP), orzecznictwo TK/SN/NSA/ETPC/TSUE.
+
+  - type: input
+    id: konflikt
+    attributes:
+      label: Konflikt interesów
+      description: Czy ta zmiana wpływa na Twoją sytuację zawodową lub majątkową? Nie dyskwalifikuje — ma być jawne.
+      placeholder: "brak / jestem sędzią / prowadzę działalność w branży X"

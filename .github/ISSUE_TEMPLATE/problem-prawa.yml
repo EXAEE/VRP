@@ -1,0 +1,74 @@
+name: Problem obecnego prawa
+description: Patologia systemowa, której nie ma w rejestrze problemów
+title: "[problem] "
+labels: ["problem-prawa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Zgłaszaj **patologie systemowe**. Na pojedyncze złe przepisy jest
+        [zgłoszenie sprzeczności](https://github.com/EXAEE/VRP/issues/new?template=sprzecznosc.yml).
+
+  - type: input
+    id: nazwa
+    attributes:
+      label: Nazwa problemu
+      placeholder: "np. Prawo daninowe zmieniane w trakcie roku podatkowego"
+    validations:
+      required: true
+
+  - type: textarea
+    id: mechanizm
+    attributes:
+      label: Mechanizm
+      description: |
+        JAK to działa, nie kto jest winny.
+        Źle: „rząd nadużywa trybu pilnego".
+        Dobrze: „tryb pilny nie ma ustawowych przesłanek, więc o jego zastosowaniu decyduje wnioskodawca…".
+    validations:
+      required: true
+
+  - type: textarea
+    id: dowod
+    attributes:
+      label: Dowód
+      description: |
+        Liczby, orzeczenie, przepis, raport, dokument urzędowy — z linkiem.
+        „Wszyscy wiedzą" nie jest dowodem.
+        Najlepsze zgłoszenia zawierają zapytanie do `prawo/ustawy.csv`, które każdy może odpalić sam.
+    validations:
+      required: true
+
+  - type: input
+    id: skala
+    attributes:
+      label: Skala
+      description: Ile osób / spraw / pieniędzy. „Nie wiem, szacuję rzędu X" jest OK.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: poziom
+    attributes:
+      label: Na jakim poziomie da się to naprawić
+      options:
+        - Konstytucja — bo zwykła większość może to zepsuć ustawą
+        - Ustawa — wystarczy zmiana ustawowa
+        - Praktyka — przepisy dobre, stosowanie złe
+        - Nie da się naprawić prawem
+    validations:
+      required: true
+
+  - type: textarea
+    id: naprawa
+    attributes:
+      label: Proponowana naprawa
+      description: Jeśli masz. Zgłoszenie samego problemu też jest wartościowe.
+
+  - type: textarea
+    id: przeciw
+    attributes:
+      label: Argument przeciw
+      description: |
+        Dlaczego ktoś rozsądny mógłby uznać, że to nie jest problem?
+        Jeśli nie znasz takiego argumentu, prawdopodobnie nie rozumiesz jeszcze problemu do końca.

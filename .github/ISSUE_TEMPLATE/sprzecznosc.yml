@@ -1,0 +1,56 @@
+name: Sprzeczność w prawie
+description: Dwa przepisy mówią co innego, albo przepis odsyła w próżnię
+title: "[sprzeczność] "
+labels: ["sprzecznosc", "mapa-prawa"]
+body:
+  - type: textarea
+    id: przepisA
+    attributes:
+      label: Przepis A
+      description: Akt, publikator (Dz.U.), link ISAP, jednostka redakcyjna, treść.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: przepisB
+    attributes:
+      label: Przepis B
+      description: Akt, publikator (Dz.U.), link ISAP, jednostka redakcyjna, treść.
+      render: text
+    validations:
+      required: true
+
+  - type: dropdown
+    id: rodzaj
+    attributes:
+      label: Rodzaj kolizji
+      options:
+        - Sprzeczność wprost — jeden nakazuje, drugi zakazuje
+        - Sprzeczność ukryta — łączne zastosowanie prowadzi do absurdu
+        - Odesłanie w próżnię — do nieistniejącego lub uchylonego przepisu
+        - Brak przepisów wykonawczych — upoważnienie jest, rozporządzenia nie ma
+        - Podwójna regulacja — ta sama sprawa uregulowana dwa razy, różnie
+        - Martwy przepis — nie da się zastosować
+    validations:
+      required: true
+
+  - type: textarea
+    id: skutki
+    attributes:
+      label: Skutki praktyczne
+      description: Co się dzieje, kiedy ktoś na to trafia. Jeśli znasz konkretną sprawę — opisz.
+    validations:
+      required: true
+
+  - type: textarea
+    id: orzecznictwo
+    attributes:
+      label: Czy ktoś już się tym zajmował
+      description: Orzecznictwo (sygnatury), wystąpienia RPO/NIK, interpelacje.
+
+  - type: textarea
+    id: rozwiazanie
+    attributes:
+      label: Proponowane rozwiązanie
+      description: „Nie wiem, zgłaszam sam problem" jest w pełni akceptowalne.

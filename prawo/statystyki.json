@@ -1,0 +1,33 @@
+{
+  "zrodlo": "API ELI Kancelarii Sejmu (api.sejm.gov.pl/eli)",
+  "wszystkie_pozycje_dziennika_ustaw": 97667,
+  "akty_w_mocy": 20446,
+  "ustawy_w_mocy": 3647,
+  "ustawy_merytoryczne_w_mocy": 1170,
+  "ustawy_nowelizujace_w_mocy": 2477,
+  "rozporzadzenia_w_mocy": 10982,
+  "pozycje_dziennika_ustaw_2024": 1984,
+  "pozycje_dziennika_ustaw_2025": 1900,
+  "dziedziny": {
+    "Obronność, bezpieczeństwo, służby": 53,
+    "Cyfryzacja, media, telekomunikacja, dane": 16,
+    "Prawo cywilne, rodzinne, spadkowe, mieszkaniowe": 27,
+    "Oświata, szkolnictwo wyższe, nauka": 38,
+    "Energetyka i surowce": 25,
+    "Ustawy epizodyczne, okolicznościowe i jednostkowe": 80,
+    "Podatki, finanse publiczne, rynek finansowy": 117,
+    "Działalność gospodarcza, spółki, rynek": 62,
+    "Budownictwo, transport, gospodarka przestrzenna": 69,
+    "Pozostałe / niesklasyfikowane": 252,
+    "Prawo karne, wykroczenia, wykonawcze": 33,
+    "Kultura, dziedzictwo, sport, wyznania": 38,
+    "Umowy międzynarodowe i Unia Europejska": 34,
+    "Prawo pracy i zabezpieczenie społeczne": 75,
+    "Prawa człowieka, cudzoziemcy, równe traktowanie": 19,
+    "Sądy, trybunały, prokuratura, zawody prawnicze": 27,
+    "Samorząd terytorialny i administracja publiczna": 46,
+    "Środowisko, rolnictwo, gospodarka wodna": 82,
+    "Ustrój państwa i prawo konstytucyjne": 26,
+    "Ochrona zdrowia": 51
+  }
+}
