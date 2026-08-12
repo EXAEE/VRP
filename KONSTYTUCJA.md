@@ -112,12 +112,15 @@ Zakazane jest istnienie partii politycznych i innych organizacji odwołujących 
 1. W drodze ustawy można tworzyć samorządy zawodowe, reprezentujące osoby wykonujące zawody zaufania publicznego i sprawujące pieczę nad należytym wykonywaniem tych zawodów w granicach interesu publicznego i dla jego ochrony.
 2. W drodze ustawy można tworzyć również inne rodzaje samorządu. Samorządy te nie mogą naruszać wolności wykonywania zawodu ani ograniczać wolności podejmowania działalności gospodarczej.
 
-**Art. 18.** `[1997: art. 18 — BEZ ZMIAN]`
-Małżeństwo jako związek kobiety i mężczyzny, rodzina, macierzyństwo i rodzicielstwo znajdują się pod ochroną i opieką Rzeczypospolitej Polskiej.
+**Art. 18.** `[1997: art. 18 — ZMIENIONY]`
+Małżeństwo, rodzina, rodzicielstwo oraz macierzyństwo znajdują się pod ochroną i opieką Rzeczypospolitej Polskiej. **Zasady zawierania i ustania małżeństwa określa ustawa.**
 
-> 🔴 **Punkt sporny.** Artykuł przeniesiony bez zmian wyłącznie dlatego, że projekt nie
-> rozstrzyga za uczestników kwestii, co do której nie ma zgody. Warianty alternatywne
-> i argumentacja: zob. [`UZASADNIENIE.md`](UZASADNIENIE.md#art-18--punkt-sporny).
+> 🔴 **Rozstrzygnięcie świadome, nie techniczne.** Usunięcie określeń płci otwiera małżeństwo
+> dla par jednopłciowych na poziomie konstytucyjnym. Projekt opowiada się za tym wariantem
+> i nie przedstawia tego jako zmiany językowej. Zachowano „macierzyństwo" jako odrębną
+> ochronę oraz [art. 33](#) w niezmienionym brzmieniu — usunięcie stamtąd określeń płci
+> osłabiłoby gwarancję antydyskryminacyjną zamiast ją wzmocnić.
+> Pełna argumentacja i odrzucone warianty: [`UZASADNIENIE.md`](UZASADNIENIE.md#art-18--rozstrzygnięcie).
 
 **Art. 19.** `[1997: art. 19 — BEZ ZMIAN]`
 Rzeczpospolita Polska specjalną opieką otacza weteranów walk o niepodległość, zwłaszcza inwalidów wojennych.
@@ -150,6 +153,9 @@ Praca znajduje się pod ochroną Rzeczypospolitej Polskiej. Państwo sprawuje na
 2. Siły Zbrojne zachowują neutralność w sprawach politycznych oraz podlegają cywilnej i demokratycznej kontroli.
 3. **Żołnierz w czynnej służbie ani funkcjonariusz służby podległej władzy publicznej nie może być użyty przeciwko obywatelom korzystającym z konstytucyjnych wolności i praw. Rozkaz sprzeczny z Konstytucją nie wiąże; odmowa jego wykonania nie stanowi przewinienia.**
 
+**Art. 26a.** `[NOWY]` — **Ochrona ludności cywilnej**
+Rzeczpospolita Polska zapewnia ochronę ludności cywilnej w czasie wojny i innych zagrożeń, w tym schronienie, zaopatrzenie w wodę i żywność, łączność ostrzegawczą oraz opiekę medyczną. Zadania te są realizowane niezależnie od stanu gotowości Sił Zbrojnych.
+
 **Art. 27.** `[1997: art. 27 — BEZ ZMIAN]`
 W Rzeczypospolitej Polskiej językiem urzędowym jest język polski. Przepis ten nie narusza praw mniejszości narodowych wynikających z ratyfikowanych umów międzynarodowych.
 
@@ -168,6 +174,10 @@ Stolicą Rzeczypospolitej Polskiej jest Warszawa.
 2. **Rejestry umów zawieranych przez podmioty dysponujące środkami publicznymi, wykazy wydatków oraz kalendarze spotkań osób pełniących funkcje publiczne z podmiotami reprezentującymi interesy są jawne i publikowane w postaci danych otwartych.**
 3. **Osoby pełniące funkcje publiczne składają jawne oświadczenia majątkowe. Zakres jawności określa ustawa, kierując się zasadą, że jawność jest regułą, a jej ograniczenie wyjątkiem.**
 
+**Art. 29b.** `[NOWY]` — **Konflikt interesów**
+1. **Osoba pełniąca funkcję publiczną nie może uczestniczyć w rozstrzyganiu sprawy, której wynik dotyczy jej interesu majątkowego lub osobistego albo interesu osoby jej bliskiej. Wyłączenie i jego przyczynę odnotowuje się jawnie.**
+2. **Ustawa określa okres, w którym osoba pełniąca funkcję w organie nadzoru lub regulacji nie może podjąć zatrudnienia u podmiotu podlegającego jej nadzorowi. Okres ten nie może być krótszy niż rok.**
+
 ---
 
 # Rozdział II. WOLNOŚCI, PRAWA I OBOWIĄZKI CZŁOWIEKA I OBYWATELA
@@ -176,6 +186,11 @@ Stolicą Rzeczypospolitej Polskiej jest Warszawa.
 
 **Art. 30.** `[1997: art. 30 — BEZ ZMIAN]`
 Przyrodzona i niezbywalna godność człowieka stanowi źródło wolności i praw człowieka i obywatela. Jest ona nienaruszalna, a jej poszanowanie i ochrona jest obowiązkiem władz publicznych.
+
+**Art. 30a.** `[NOWY]` — **Minimum egzystencjalne**
+1. **Każdy, kto znajduje się pod władzą Rzeczypospolitej Polskiej, ma prawo do warunków niezbędnych do przeżycia: wody zdatnej do picia, pożywienia, schronienia chroniącego przed zagrożeniem życia lub zdrowia oraz niezbędnej pomocy medycznej.**
+2. **Prawo to wynika z przyrodzonej godności człowieka, przysługuje niezależnie od obywatelstwa, podstawy pobytu i jego legalności, i nie może zostać odebrane ani ograniczone.**
+3. **Sposób realizacji określa ustawa. Ustawa nie może uzależnić realizacji tego prawa od spełnienia warunku, którego osoba uprawniona nie jest w stanie spełnić. Koszty realizacji pokrywa budżet państwa.**
 
 **Art. 31.** `[1997: art. 31 — ZMIENIONY]`
 1. Wolność człowieka podlega ochronie prawnej.
@@ -208,7 +223,7 @@ Zakaz tortur i nieludzkiego traktowania, zakaz kar cielesnych, nietykalność i 
 
 **Art. 42.** `[1997: art. 42 — ZMIENIONY]`
 1. Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia. Zasada ta nie stoi na przeszkodzie ukaraniu za czyn, który w czasie jego popełnienia stanowił przestępstwo w myśl prawa międzynarodowego.
-2. Każdy, przeciw komu prowadzone jest postępowanie karne, ma prawo do obrony we wszystkich stadiach postępowania. Może on w szczególności wybrać obrońcę lub na zasadach określonych w ustawie korzystać z obrońcy z urzędu.
+2. Każdy, przeciw komu prowadzone jest postępowanie karne, ma prawo do obrony we wszystkich stadiach postępowania. Może on w szczególności **bronić się osobiście**, wybrać obrońcę lub na zasadach określonych w ustawie korzystać z obrońcy z urzędu. **Ustawa może wymagać udziału obrońcy wyłącznie wtedy, gdy jest to konieczne dla ochrony praw oskarżonego, który nie jest w stanie samodzielnie prowadzić obrony, albo dla prawidłowego dokonania czynności wymagającej wiedzy prawniczej.**
 3. Każdego uważa się za niewinnego, dopóki jego wina nie zostanie stwierdzona prawomocnym wyrokiem sądu.
 4. **Znamiona czynu zabronionego określa ustawa w sposób pozwalający adresatowi ustalić bez pomocy biegłego, jakie zachowanie jest zabronione. Przepis karny odsyłający do aktu podustawowego w zakresie znamion czynu jest niezgodny z Konstytucją.**
 
@@ -255,6 +270,23 @@ Wolność poruszania się, wolność sumienia i religii, wolność wyrażania po
 **Art. 57–63.** `[1997: art. 57–63 — BEZ ZMIAN]`
 Wolność zgromadzeń, zrzeszania się, dostęp do służby publicznej, prawo do informacji o działalności organów władzy publicznej, udział w referendum i wybory, prawo petycji.
 
+**Art. 54a.** `[NOWY]` — **Wolność wypowiedzi o przeszłości**
+1. **Nikt nie może ponosić odpowiedzialności karnej za wypowiedź dotyczącą faktów historycznych, ich oceny lub interpretacji.**
+2. **Przepis ust. 1 nie wyłącza odpowiedzialności za znieważenie osoby, nawoływanie do nienawiści ani za pochwalanie zbrodni.**
+3. **Organy władzy publicznej nie ustalają obowiązującej wykładni wydarzeń historycznych. Środki publiczne przeznaczone na upamiętnianie i badania nad przeszłością są wydatkowane jawnie, a ich przyznanie nie może być uzależnione od przyjętej przez badacza tezy.**
+
+**Art. 54b.** `[NOWY]` — **Przejrzystość przekazu i pluralizm**
+1. **Nikt nie może rozpowszechniać przekazu o charakterze politycznym lub reklamowym bez ujawnienia, kto za niego zapłacił. Dotyczy to również przekazu kierowanego do wybranych odbiorców na podstawie ich cech lub zachowania.**
+2. **Organ władzy publicznej ujawnia źródło i podstawę danych, na które powołuje się publicznie w sprawach dotyczących praw i obowiązków obywateli.**
+3. **Osobie, o której rozpowszechniono nieprawdziwą informację, przysługuje prawo do sprostowania w tym samym miejscu i o porównywalnym zasięgu, na zasadach określonych w ustawie.**
+4. **Państwo nie prowadzi działalności polegającej na rozpowszechnianiu informacji nieprawdziwych ani na finansowaniu takiej działalności.**
+5. **Zapewnia się pluralizm środków społecznego przekazu. Ustawa określa środki przeciwdziałania koncentracji uniemożliwiającej rzetelne informowanie opinii publicznej.**
+
+**Art. 63a.** `[NOWY]` — **Ochrona sygnalistów**
+1. **Kto w dobrej wierze zgłasza lub ujawnia informację o naruszeniu prawa przez organ władzy publicznej lub podmiot dysponujący środkami publicznymi, nie ponosi z tego powodu odpowiedzialności prawnej ani negatywnych następstw w zatrudnieniu.**
+2. **Ciężar wykazania, że działanie podjęte wobec takiej osoby nie miało związku ze zgłoszeniem, spoczywa na podmiocie, który je podjął.**
+3. **Ochrona przysługuje niezależnie od tego, czy zgłoszenie skierowano do organu wewnętrznego, organu zewnętrznego, czy podano do wiadomości publicznej, jeżeli wcześniejsze zgłoszenie okazało się bezskuteczne.**
+
 **Art. 61a.** `[NOWY]` — **Prawo do zrozumiałego prawa**
 1. **Każdy ma prawo do ustalenia, jakie normy prawne go dotyczą, bez konieczności korzystania z odpłatnej pomocy prawnej.**
 2. **Władze publiczne zapewniają nieodpłatny, powszechny dostęp do aktualnych, ujednoliconych tekstów wszystkich obowiązujących aktów normatywnych, w postaci umożliwiającej ich przeszukiwanie i ponowne wykorzystanie.**
@@ -262,8 +294,45 @@ Wolność zgromadzeń, zrzeszania się, dostęp do służby publicznej, prawo do
 
 ## WOLNOŚCI I PRAWA EKONOMICZNE, SOCJALNE I KULTURALNE
 
+**Art. 61b.** `[NOWY]` — **Archiwizacja informacji publicznej**
+1. **Organy władzy publicznej dokumentują swoją działalność i przechowują wytworzone dokumenty. Zniszczenie, usunięcie lub uczynienie niedostępnym dokumentu podlegającego archiwizacji stanowi delikt konstytucyjny.**
+2. **Korespondencja służbowa osób pełniących funkcje publiczne, niezależnie od użytego kanału i nośnika, stanowi dokumentację działalności organu i podlega archiwizacji.**
+3. **Rejestry publiczne, dzienniki urzędowe i zbiory orzeczeń są przechowywane w sposób zapewniający ich integralność, ciągłość i dostępność, niezależnie od dostawcy technologii i miejsca przechowywania.**
+4. **Zakres, terminy i tryb udostępniania określa ustawa. Ustawa nie może przewidywać niszczenia dokumentacji dotyczącej wykonywania władzy publicznej przed upływem terminu umożliwiającego pociągnięcie do odpowiedzialności.**
+
+## WOLNOŚCI I PRAWA EKONOMICZNE, SOCJALNE I KULTURALNE — c.d.
+
 **Art. 64–76.** `[1997: art. 64–76 — BEZ ZMIAN]`
 Ochrona własności, wolność wyboru zawodu, prawo do zabezpieczenia społecznego, ochrona zdrowia, prawo do nauki, prawa dziecka, ochrona konsumentów.
+
+**Art. 68a.** `[NOWY]` — **Dostęp do leków**
+1. **Każdy, kto znajduje się pod władzą Rzeczypospolitej Polskiej, ma prawo do nieodpłatnego dostępu do leków niezbędnych dla ratowania życia lub zapobieżenia trwałemu uszczerbkowi na zdrowiu.**
+2. **Wykaz tych leków określa ustawa, kierując się wyłącznie kryterium skuteczności terapeutycznej. Kryterium kraju produkcji jest niedopuszczalne.**
+3. **Cena leku ani sytuacja majątkowa pacjenta nie mogą stanowić przeszkody w dostępie do leku objętego wykazem.**
+
+**Art. 68b.** `[NOWY]` — **Zdrowie reprodukcyjne**
+1. **Każdy ma prawo do decydowania o posiadaniu dzieci, ich liczbie i czasie ich urodzenia.**
+2. **Władze publiczne zapewniają powszechny i nieodpłatny dostęp do środków i metod zapobiegania ciąży oraz do badań i porady lekarskiej w tym zakresie. Dostęp nie może być uzależniony od wieku, stanu cywilnego, miejsca zamieszkania ani sytuacji majątkowej.**
+3. **Odmowa świadczenia przez osobę wykonującą zawód medyczny, powołującą się na sprzeciw sumienia, nakłada na podmiot leczniczy obowiązek zapewnienia świadczenia przez inną osobę, w tym samym miejscu i bez zwłoki. Brak takiej możliwości nie zwalnia z obowiązku wskazania miejsca, w którym świadczenie zostanie udzielone.**
+4. **Programy nauczania obejmują rzetelną, odpowiadającą wiedzy naukowej i dostosowaną do wieku wiedzę o zdrowiu, w tym o rozwoju psychoseksualnym człowieka, o zapobieganiu ciąży, o chorobach przenoszonych drogą płciową oraz o przemocy seksualnej i sposobach jej rozpoznawania.**
+5. **Treść i zakres wiedzy, o której mowa w ust. 4, określa ustawa. Nie mogą one być uzależnione od przekonań religijnych ani światopoglądowych organu je ustalającego.**
+6. **Rada Ministrów przedstawia Sejmowi coroczną, jawną informację o realizacji obowiązków, o których mowa w ust. 2 i 4.**
+
+**Art. 70a.** `[NOWY]` — **Warunki nauczania**
+1. **Nauka w szkołach publicznych jest bezpłatna na wszystkich poziomach kształcenia, wraz z materiałami niezbędnymi do jej pobierania.**
+2. **Uczący się ma prawo do popełniania błędu w procesie nauki. Błąd, brak wiedzy ani tempo uczenia się nie mogą stanowić podstawy sankcji.**
+3. **Ocena służy informowaniu o postępach i wskazywaniu dalszej drogi. Nie może być stosowana jako środek dyscyplinujący ani jako kara.**
+4. **Uczący się ma prawo do poprawienia wyniku oceniania w rozsądnym terminie.**
+5. **Wyniki oceniania są informacją dotyczącą osoby uczącej się i nie podlegają ujawnieniu wobec innych uczących się.**
+6. **Zakazane jest stosowanie wobec uczących się środków wywołujących lęk jako metody nauczania lub dyscyplinowania, a także praktyk poniżających lub ośmieszających.**
+7. **Ustawa określa maksymalny wymiar obowiązków szkolnych poza zajęciami oraz zasady ich rozkładu w czasie.**
+
+**Art. 71.** `[1997: art. 71 — ZMIENIONY]`
+1. Państwo w swojej polityce społecznej i gospodarczej uwzględnia dobro rodziny. Rodziny znajdujące się w trudnej sytuacji materialnej i społecznej, zwłaszcza wielodzietne i niepełne, mają prawo do szczególnej pomocy ze strony władz publicznych.
+2. **Osoba w ciąży i po urodzeniu dziecka** ma prawo do szczególnej pomocy władz publicznych, której zakres określa ustawa.
+
+**Art. 73a.** `[NOWY]` — **Badanie zabezpieczeń**
+**Nie popełnia przestępstwa, kto bada zabezpieczenia systemu teleinformatycznego lub urządzenia w celu wykrycia i zgłoszenia podatności, jeżeli nie wyrządza szkody i zgłasza ustalenia uprawnionemu podmiotowi w trybie określonym w ustawie.**
 
 **Art. 74.** `[1997: art. 74 — ZMIENIONY]`
 1. Władze publiczne prowadzą politykę zapewniającą bezpieczeństwo ekologiczne współczesnemu i przyszłym pokoleniom.
@@ -323,6 +392,9 @@ Każdy jest obowiązany do ponoszenia ciężarów i świadczeń publicznych, w t
 
 **Art. 89–91.** `[1997: art. 89–91 — BEZ ZMIAN]`
 Ratyfikacja umów międzynarodowych, zgoda w trybie ustawy lub referendum, miejsce umowy międzynarodowej i prawa organizacji międzynarodowej w porządku krajowym.
+
+**Art. 91a.** `[NOWY]` — **Wykonywanie orzeczeń sądów międzynarodowych**
+**Rada Ministrów przedstawia Sejmowi coroczną, jawną informację o stanie wykonania orzeczeń sądów międzynarodowych, których jurysdykcję Rzeczpospolita Polska uznała. Niewykonanie orzeczenia przez okres dłuższy niż dwa lata podlega rozpatrzeniu przez Sejm.**
 
 **Art. 92.** `[1997: art. 92 — ZMIENIONY]`
 1. Rozporządzenia są wydawane przez organy wskazane w Konstytucji, na podstawie szczegółowego upoważnienia zawartego w ustawie i w celu jej wykonania. Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.
@@ -391,6 +463,37 @@ Stanowienie prawa w Rzeczypospolitej Polskiej podlega zasadom:
 2. **Trybunał, stwierdzając wadę trybu, może odroczyć utratę mocy przepisu na okres nie dłuższy niż 18 miesięcy, jeżeli natychmiastowa utrata mocy naruszałaby prawa nabyte lub bezpieczeństwo państwa.**
 3. **Przepisów art. 94b–94i nie stosuje się do ustawy budżetowej w zakresie, w jakim ich stosowanie uniemożliwiałoby jej uchwalenie w terminie konstytucyjnym; stosuje się je natomiast w pełni do ustaw jej towarzyszących.**
 
+## Systemy zautomatyzowane i infrastruktura cyfrowa
+
+> Przepisy celowo posługują się pojęciem **systemu zautomatyzowanego**, a nie „sztucznej
+> inteligencji". Konstytucja nazywająca konkretną technologię starzeje się razem z nią.
+> Z tego samego powodu nie wymienia nazwy żadnego standardu technicznego —
+> zob. [`UZASADNIENIE.md`](UZASADNIENIE.md#dlaczego-w-konstytucji-nie-ma-nazwy-żadnego-standardu).
+
+**Art. 94k.** `[NOWY]` — **Cyberbezpieczeństwo i ciągłość działania państwa**
+1. **Rzeczpospolita Polska zapewnia bezpieczeństwo i ciągłość działania systemów teleinformatycznych, od których zależy funkcjonowanie państwa, dostęp do świadczeń publicznych i bezpieczeństwo obywateli.**
+2. **Rejestry publiczne i dane niezbędne do wykonywania władzy publicznej są przechowywane i przetwarzane w sposób zapewniający Rzeczypospolitej Polskiej samodzielną zdolność do ich odtworzenia i dalszego prowadzenia, niezależnie od decyzji podmiotu zewnętrznego.**
+3. **O naruszeniu bezpieczeństwa danych informuje się niezwłocznie osoby, których dotyczy. Obowiązku tego nie można wyłączyć ze względu na dobre imię organu.**
+
+**Art. 94l.** `[NOWY]` — **Systemy zautomatyzowane**
+1. **Rozstrzygnięcie o prawach lub obowiązkach osoby nie może zapaść wyłącznie w wyniku działania systemu zautomatyzowanego.**
+2. **Każdy, wobec kogo zastosowano system zautomatyzowany, ma prawo poznać fakt jego użycia, kryteria rozstrzygnięcia oraz żądać rozpatrzenia sprawy przez człowieka.**
+3. **Organ władzy publicznej używający systemu zautomatyzowanego w sprawach obywateli ujawnia jego przeznaczenie, zakres i sposób weryfikacji. Tajemnica przedsiębiorstwa dostawcy nie stanowi podstawy odmowy.**
+4. **Odpowiedzialność za skutki działania systemu ponosi podmiot, który go stosuje. Nie można się od niej uwolnić, powołując się na autonomiczność systemu.**
+5. **Kto korzysta z usługi świadczonej z udziałem systemu zautomatyzowanego, ma prawo wiedzieć, z jakim systemem ma do czynienia oraz że system ten został zmieniony lub zastąpiony innym. Podmiana systemu bez poinformowania odbiorcy jest zabroniona.**
+6. **Działanie systemu zautomatyzowanego używanego w sprawach dotyczących praw lub obowiązków obywateli podlega rejestracji w sposób uniemożliwiający późniejszą zmianę zapisu. Rejestr jest dostępny dla organów kontroli oraz dla osoby, której sprawa dotyczy.**
+
+**Art. 94m.** `[NOWY]` — **Pochodzenie treści**
+1. **Treść wizualna lub dźwiękowa wytworzona lub istotnie zmieniona przez system zautomatyzowany, rozpowszechniana publicznie, zawiera trwałe i możliwe do zweryfikowania oznaczenie jej pochodzenia.**
+2. **Usuwanie lub podrabianie takiego oznaczenia jest zabronione.**
+3. **Wytwór powstały bez twórczego wkładu człowieka nie korzysta z ochrony przysługującej utworom.**
+4. **Wymagania techniczne określa ustawa, w oparciu o standardy uznane międzynarodowo.**
+
+**Art. 94n.** `[NOWY]` — **Dostęp do infrastruktury cyfrowej**
+1. **Rzeczpospolita Polska zapewnia powszechny dostęp do publicznych usług cyfrowych oraz do publicznej infrastruktury obliczeniowej na potrzeby nauki, edukacji i korzystania z praw obywatelskich.**
+2. **Korzystanie z usługi publicznej nie może być uzależnione od posiadania urządzenia, oprogramowania lub konta u określonego dostawcy prywatnego.**
+3. **Każdy ma prawo załatwić sprawę urzędową w postaci innej niż elektroniczna.**
+
 ---
 
 # Rozdział IV. SEJM I SENAT
@@ -404,6 +507,15 @@ Zakres władzy ustawodawczej i kontrolnej, czteroletnia kadencja, wybory do Sejm
 1. Ważność wyborów do Sejmu i Senatu stwierdza Sąd Najwyższy.
 2. **Sprawy z zakresu ważności wyborów, ważności referendum oraz finansowania kampanii wyborczych rozpoznaje izba Sądu Najwyższego, której sędziowie zostali powołani na wniosek Krajowej Rady Sądownictwa ukształtowanej zgodnie z art. 187.**
 3. Wyborcy przysługuje prawo zgłoszenia do Sądu Najwyższego protestu przeciwko ważności wyborów na zasadach określonych w ustawie.
+
+**Art. 100a.** `[NOWY]` — **Stabilność prawa wyborczego**
+**Wybory przeprowadza się na podstawie przepisów obowiązujących co najmniej sześć miesięcy przed dniem zarządzenia wyborów. Zmiana dokonana później stosuje się dopiero do następnych wyborów. Przepisu nie stosuje się do zmian wynikających z orzeczenia Trybunału Konstytucyjnego.**
+
+**Art. 101a.** `[NOWY]` — **Państwowa Komisja Wyborcza**
+1. **Wybory i referenda przeprowadza oraz ustala ich wyniki Państwowa Komisja Wyborcza.**
+2. **W skład Komisji wchodzą wyłącznie sędziowie Trybunału Konstytucyjnego, Sądu Najwyższego i Naczelnego Sądu Administracyjnego, wskazani przez zgromadzenia ogólne sędziów tych sądów, na dziewięcioletnie kadencje indywidualne.**
+3. **Ustawa nie może skrócić kadencji członka Komisji ani zmienić zasad określonych w ust. 2.**
+4. **Komisja dysponuje wyodrębnioną częścią budżetu państwa. Jej wysokość nie może zostać obniżona w roku poprzedzającym wybory ani w roku wyborów.**
 
 **Art. 102–108.** `[1997: art. 102–108 — BEZ ZMIAN]`
 Zakaz łączenia mandatów, immunitet i nietykalność, ślubowanie, mandat wolny, zakaz działalności gospodarczej z wykorzystaniem mienia publicznego, niepołączalność.
@@ -485,6 +597,11 @@ Wybór w wyborach powszechnych, pięcioletnia kadencja i jedna reelekcja, stwier
 1. Ważność wyboru Prezydenta Rzeczypospolitej stwierdza Sąd Najwyższy.
 2. **Sprawę rozpoznaje izba Sądu Najwyższego, o której mowa w art. 101 ust. 2.**
 3. Wyborcy przysługuje prawo zgłoszenia do Sądu Najwyższego protestu przeciwko ważności wyboru Prezydenta Rzeczypospolitej na zasadach określonych w ustawie.
+
+**Art. 131a.** `[NOWY]` — **Ciągłość działania organów państwa**
+1. **Ustawa określa porządek wykonywania kompetencji konstytucyjnych organów państwa w razie, gdy nie mogą one działać w składzie przewidzianym w Konstytucji, w tym miejsce zastępcze zebrania się Sejmu i Senatu oraz tryb obradowania na odległość.**
+2. **Kompetencje wykonywane w tym trybie są ograniczone do czynności niezbędnych dla obrony państwa i przywrócenia zdolności działania organów konstytucyjnych. Nie obejmują zmiany Konstytucji, prawa wyborczego ani ograniczania wolności i praw ponad zakres wynikający z rozdziału XI.**
+3. **Organy działające w tym trybie mają obowiązek doprowadzić do przywrócenia stanu zgodnego z Konstytucją w najkrótszym możliwym czasie.**
 
 **Art. 132–135.** `[1997: art. 132–135 — BEZ ZMIAN]`
 Zakaz łączenia urzędu, reprezentacja w stosunkach zewnętrznych, zwierzchnictwo nad Siłami Zbrojnymi, Rada Bezpieczeństwa Narodowego.
@@ -768,6 +885,9 @@ Gospodarowanie środkami publicznymi, limit długu publicznego (3/5 PKB), wyłą
 6. **Do państwowego długu publicznego, o którym mowa w ust. 5, zalicza się zobowiązania wszystkich jednostek sektora finansów publicznych oraz funduszy i podmiotów, których zobowiązania są gwarantowane przez Skarb Państwa lub spłacane ze środków publicznych, niezależnie od ich formy prawnej.**
 7. **Wydatki i zobowiązania finansowane ze środków publicznych są wykazywane w ustawie budżetowej. Tworzenie funduszy i mechanizmów wydatkowych poza budżetem państwa, wyłączonych z kontroli parlamentarnej, jest niedopuszczalne.**
 
+**Art. 218a.** `[NOWY]` — **Infrastruktura krytyczna**
+**Zbycie lub obciążenie mienia stanowiącego infrastrukturę krytyczną państwa, a także przeniesienie kontroli nad podmiotem nią zarządzającym, wymaga zgody Sejmu wyrażonej większością 3/5 głosów. Zakres infrastruktury krytycznej określa ustawa.**
+
 **Art. 219.** `[1997: art. 219 — ZMIENIONY]`
 1. Sejm uchwala budżet państwa na rok budżetowy w formie ustawy budżetowej.
 2. Zasady i tryb opracowania projektu budżetu państwa, stopień jego szczegółowości oraz wymagania, którym powinien odpowiadać projekt ustawy budżetowej, a także zasady i tryb wykonywania ustawy budżetowej określa ustawa.
@@ -873,6 +993,11 @@ Rozdzielenie urzędów Ministra Sprawiedliwości i Prokuratora Generalnego nast�
 **Art. 242.** `[SZKIC]` — **Moc obowiązująca dotychczasowych aktów**
 Akty normatywne obowiązujące w dniu wejścia w życie Konstytucji zachowują moc, o ile nie są z nią sprzeczne, do czasu ich zmiany albo uchylenia.
 
+**Art. 242a.** `[NOWY]` — **Określenia osobowe**
+1. **Określenia osobowe użyte w Konstytucji i w ustawach w rodzaju męskim odnoszą się w równym stopniu do osób każdej płci.**
+2. **Nazwy funkcji, stanowisk, zawodów i tytułów mogą być używane w formie odpowiadającej płci osoby, której dotyczą. Użycie takiej formy w akcie urzędowym, orzeczeniu lub dokumencie nie wpływa na jego ważność.**
+3. **Przepis ust. 1 nie ogranicza przepisów przyznających uprawnienia ze względu na płeć.**
+
 **Art. 243.** `[SZKIC]` — **Uchylenie**
 Traci moc Konstytucja Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. ([Dz.U. 1997 nr 78 poz. 483](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970780483)).
 
@@ -885,3 +1010,44 @@ Traci moc Konstytucja Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. ([Dz.U
 - **Podstawa porównawcza:** [Konstytucja RP z 2 kwietnia 1997 r.](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970780483) (Dz.U. 1997 nr 78 poz. 483), 243 artykuły, 13 rozdziałów
 - **Zakres tej wersji:** pełny szkielet wszystkich rozdziałów; pełne brzmienie przepisów zmienianych i nowych; przepisy przeniesione bez zmian oznaczone zbiorczo i wymagające rozpisania w wersji 0.2
 - **Do zrobienia w 0.2:** rozpisanie pełnego brzmienia artykułów oznaczonych zbiorczo, rozstrzygnięcie punktów spornych, przepisy przejściowe
+
+## Zmiany po 0.1 — wersja 0.2
+
+Wniesione z [`KOLEJKA-ZMIAN.md`](KOLEJKA-ZMIAN.md) po akceptacji. Uzasadnienie każdej: [`UZASADNIENIE.md`](UZASADNIENIE.md#zmiany-w-wersji-02).
+
+### Ze zgłoszeń
+
+| Artykuł | Co wprowadza | Wpis |
+|---|---|---|
+| art. 18 | usunięcie określeń płci — małżeństwo bez definicji płciowej 🔴 | Z-02 |
+| art. 30a | minimum egzystencjalne — woda, jedzenie, schronienie, pomoc medyczna dla każdego | Z-04 |
+| art. 42 ust. 2 | prawo do obrony osobistej + zamknięte przesłanki przymusu adwokackiego | Z-01 |
+| art. 54a | zakaz karania za wypowiedzi o przeszłości; zakaz państwowej wykładni historii | Z-03a |
+| art. 54b | przejrzystość przekazu i pluralizm *(zamiast obowiązku zwalczania dezinformacji)* | Z-09 |
+| art. 68a | nieodpłatne leki ratujące życie, bez kryterium kraju produkcji | Z-06 |
+| art. 68b | zdrowie reprodukcyjne — antykoncepcja i edukacja seksualna | Z-05a |
+| art. 70a | nauka bezpłatna z materiałami; prawo do błędu; ocena nie jako kara | Z-07 |
+| art. 71 ust. 2 | „osoba w ciąży i po urodzeniu dziecka" zamiast „matka" | Z-02 |
+| art. 73a | brak karalności badania zabezpieczeń w celu zgłoszenia podatności | Z-07 |
+| art. 94k–94n | cyberbezpieczeństwo, systemy zautomatyzowane, pochodzenie treści, infrastruktura cyfrowa | Z-10 |
+| art. 242a | określenia osobowe i feminatywy | Z-12 |
+
+### Z listy luk
+
+| Artykuł | Co wprowadza | Luka |
+|---|---|---|
+| art. 26a | ochrona ludności cywilnej / obrona cywilna | K-07 |
+| art. 61b | archiwizacja dokumentacji władzy publicznej | Z-08 |
+| art. 29b | konflikt interesów i drzwi obrotowe | K-06 |
+| art. 63a | ochrona sygnalistów | K-04 |
+| art. 91a | wykonywanie orzeczeń sądów międzynarodowych | K-08 |
+| art. 100a | zakaz zmiany prawa wyborczego na 6 miesięcy przed wyborami | K-02 |
+| art. 101a | Państwowa Komisja Wyborcza w Konstytucji | K-01 |
+| art. 131a | ciągłość działania organów państwa | K-03 |
+| art. 218a | ochrona infrastruktury krytycznej | K-05 |
+
+### Nierozstrzygnięte
+
+- **Aborcja** — pozostaje sporem opisanym, bez rozstrzygnięcia. Cztery warianty + wariant prewencyjny: [Z-05](KOLEJKA-ZMIAN.md#z-05--prawo-do-aborcji)
+- **Status „Gościa"** — odłożony jako osobna reforma prawa migracyjnego: [Z-04 część B](KOLEJKA-ZMIAN.md#z-04--minimum-egzystencjalne-i-status-gościa)
+- **Art. 54a ust. 4** — czy wyłączyć zaprzeczanie zbrodniom stwierdzonym orzeczeniem sądu międzynarodowego
