@@ -8,6 +8,41 @@ Otwarty, obywatelski projekt nowej Konstytucji Rzeczypospolitej Polskiej wraz z 
 
 ---
 
+## 🌍 Tłumaczenia — Переклади · Пераклады · Traduceri
+
+Cały projekt (bez wykazu polskiego prawa) jest dostępny w trzech językach:
+
+| Język | Katalog | Konstytucja | Uzasadnienie | Rejestr problemów |
+|---|---|---|---|---|
+| 🇺🇦 **Українська** | [`uk/`](uk/) | [Конституція](uk/KONSTYTUCJA.md) | [Обґрунтування](uk/UZASADNIENIE.md) | [Реєстр проблем](uk/REJESTR-PROBLEMOW.md) |
+| 🇧🇾 **Беларуская** | [`be/`](be/) | [Канстытуцыя](be/KONSTYTUCJA.md) | [Абґрунтаванне](be/UZASADNIENIE.md) | [Рэестр праблем](be/REJESTR-PROBLEMOW.md) |
+| 🇲🇩 **Română (MD)** | [`ro-MD/`](ro-MD/) | [Constituția](ro-MD/KONSTYTUCJA.md) | [Justificarea](ro-MD/UZASADNIENIE.md) | [Registrul problemelor](ro-MD/REJESTR-PROBLEMOW.md) |
+
+W każdym katalogu są też `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md` i wszystkie
+szablony zgłoszeń.
+
+> **Wiążący jest wyłącznie tekst polski.** Tłumaczenia wykonano maszynowo, z pomocą
+> modelu językowego, i **nie były weryfikowane przez tłumacza przysięgłego**.
+> Każdy plik zaczyna się od takiej noty. Błędy w przekładzie zgłaszaj przez
+> [issues](https://github.com/EXAEE/VRP/issues) — weryfikacja przez native speakerów
+> jest potrzebna i mile widziana.
+
+Dlaczego katalog nazywa się `ro-MD`, a nie „mołdawski": od 2023 r. językiem państwowym
+Republiki Mołdawii jest — zgodnie z jej własną ustawą i orzeczeniem Trybunału
+Konstytucyjnego — **limba română**. Szczegóły i sygnatury: [`VCWROEU.md`](VCWROEU.md).
+
+### Prawo czterech państw w liczbach
+
+[`prawo/POROWNANIE.md`](prawo/POROWNANIE.md) zestawia zasób prawa Polski, Ukrainy,
+Białorusi i Mołdawii. Główny wniosek nie jest taki, jakiego się spodziewaliśmy:
+**trzy z czterech rejestrów nie potrafią odpowiedzieć, ile prawa u nich obowiązuje**,
+a dwa utrudniają policzenie tego z zewnątrz. Surowe dane: `prawo/statystyki-*.json`.
+
+Kontekst tej gałęzi — razem z listą tego, co stoi na przeszkodzie idei, która ją
+zamówiła: [**VCWROEU.md**](VCWROEU.md).
+
+---
+
 ## Co tu jest
 
 | Plik | Co zawiera |

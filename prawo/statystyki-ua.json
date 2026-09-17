@@ -1,0 +1,48 @@
+{
+  "kraj": "Ukraina",
+  "kod": "UA",
+  "zrodlo": "Законодавство України — Верховна Рада України (zakon.rada.gov.ua)",
+  "zrodlo_url": "https://zakon.rada.gov.ua",
+  "stan_na": "2026-09-17",
+  "pobral": "odczyt stron statystycznych rejestru; rejestr sam podaje datę w nagłówku",
+
+  "dokumenty_w_bazie": 294600,
+  "dokumenty_w_mocy": 122058,
+  "dokumenty_utracily_moc": 45752,
+  "dokumenty_stan_nieokreslony": 125852,
+
+  "ustawy_ogolem": 8318,
+  "ustawy_w_mocy": 6806,
+  "kodeksy_ukrainy_w_mocy": 24,
+  "kodeksy_pozostale_w_mocy": 49,
+  "postanowy_w_mocy": 36069,
+  "ukazy_w_mocy": 10930,
+  "rozporzadzenia_w_mocy": 36509,
+
+  "dokumenty_przyjete_2024": 7611,
+  "dokumenty_przyjete_2025": 7931,
+  "ustawy_przyjete_2024": 226,
+  "ustawy_przyjete_2025": 188,
+
+  "konstytucja": {
+    "uchwalona": "1996-06-28",
+    "numer": "254к/96-ВР",
+    "redakcji_lacznie": 10,
+    "zmian_redakcji": 9,
+    "redakcja_obowiazujaca_od": "2020-01-01",
+    "url": "https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80"
+  },
+
+  "zastrzezenia": [
+    "Kategoria «Не визначено» (stan nieokreślony) obejmuje 125 852 dokumenty, czyli 43% bazy. Liczba 122 058 «w mocy» NIE jest więc odpowiednikiem polskich 20 446 aktów w mocy: polski wskaźnik pochodzi z pełnej kwalifikacji, ukraiński z bazy, w której prawie połowa rekordów nie ma określonego statusu.",
+    "294 600 dokumentów w bazie obejmuje wszystkich wydawców i wszystkie rangi aktów — to nie jest odpowiednik polskich 97 667 pozycji jednego Dziennika Ustaw.",
+    "Rejestr podaje rozbieżne liczby w różnych miejscach: dokumenty w mocy 122 058 (/laws/main/a/stru6) vs 121 058 (nagłówek /laws/main/z5); ustawy ogółem 8 318 vs 8 206; ustawy w mocy 6 808 vs 6 806. Przyjęto wartości ze stron struktury bazy.",
+    "Podziału ustaw na merytoryczne i nowelizujące (odpowiednik polskich 1 170 / 2 477) rejestr nie udostępnia."
+  ],
+
+  "brak_danych": [
+    "ustawy merytoryczne w mocy",
+    "ustawy nowelizujące w mocy",
+    "odpowiednik pozycji Dziennika Ustaw jednego promulgatora"
+  ]
+}

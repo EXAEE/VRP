@@ -1,0 +1,61 @@
+{
+  "kraj": "Białoruś",
+  "kod": "BY",
+  "zrodlo": "Национальный реестр правовых актов (НЦПИ, pravo.by) oraz ИПС «ЭТАЛОН-ONLINE» (etalonline.by); dane o ustawach — Rada Republiki (sovrep.gov.by)",
+  "zrodlo_url": "https://pravo.by",
+  "stan_na": "2026-09-17",
+  "pobral": "pravo.by i etalonline.by odrzucają połączenia z zewnątrz (HTTP 403 / brak odpowiedzi); liczby z banków danych pochodzą z archiwalnych migawek Wayback Machine, dane o ustawach — z urzędowych PDF-ów Rady Republiki pobranych bezpośrednio",
+
+  "bank_ustawodawstwo_dokumentow": 140431,
+  "bank_ustawodawstwo_migawka": "2026-08-31",
+  "bank_ustawodawstwo_url": "https://web.archive.org/web/20260831175912/https://etalonline.by/",
+  "dokumentow_w_ips_lacznie": 377790,
+
+  "reestr_aktow_zarejestrowanych": 212000,
+  "reestr_stan_na": "2018-12-29",
+  "reestr_kodeksow_i_ustaw": 2488,
+  "reestr_url": "https://pravo.by/novosti/novosti-pravo-by/2018/december/31993/",
+
+  "kodeksy_w_mocy": 26,
+  "kodeksy_uwaga": "wyliczone z listy «Действующие кодексы» w ЭТАЛОН (migawka 2026-06-05); +1 Kodeks Celny EAEU jako akt ponadnarodowy",
+
+  "ustawy_kadencja_viii": {
+    "rozpatrzonych": 178,
+    "podpisanych_przez_prezydenta": 173,
+    "w_tym_ratyfikacje": 100,
+    "kodeksow": 0,
+    "sesja_i_2024": 31,
+    "sesja_ii_2024_2025": 64,
+    "sesja_iv_2025_2026": 78,
+    "uwaga": "to są OKRESY SESYJNE, nie lata kalendarzowe — nie da się ich wprost porównać z polskimi pozycjami Dziennika Ustaw w roku",
+    "url": "https://sovrep.gov.by/ru/itogi_raboty-ru/"
+  },
+
+  "przyrost_banku_2024": 3478,
+  "przyrost_banku_2025": 3475,
+  "przyrost_uwaga": "PRZYROST NETTO liczby dokumentów w banku «Законодательство Республики Беларусь» między migawkami stycznia kolejnych lat — wyliczenie własne, NIE liczba aktów przyjętych",
+
+  "konstytucja": {
+    "uchwalona": "1994-03-15",
+    "numer": "2875-XII",
+    "nowelizacje_referendalne": 3,
+    "daty_referendow": ["1996-11-24", "2004-10-17", "2022-02-27"],
+    "redakcji_w_etalon": 4,
+    "rozbieznosc": "nagłówek tekstu urzędowego wymienia trzy referenda; ЭТАЛОН nie wyodrębnia redakcji z 1996 r., za to wykazuje ustawę 124-З z 12.10.2021, której nagłówek nie wymienia",
+    "url": "https://web.archive.org/web/20260909103734/https://etalonline.by/document/?regnum=v19402875"
+  },
+
+  "zastrzezenia": [
+    "Żaden białoruski rejestr nie publikuje licznika aktów W MOCY. Liczba 140 431 to zawartość banku danych ЭТАЛОН, a nie liczba obowiązujących aktów — obejmuje także akty uchylone.",
+    "Licznik «Документов в ИПС» zachowuje się niespójnie w czasie (393 120 → 351 623 → 367 414 → 377 790), więc nie nadaje się do porównań.",
+    "Najnowszy pełny rozkład Реестra, jaki kiedykolwiek opublikowano, pochodzi z 29 grudnia 2018 r. Liczba 2 488 to kodeksy i ustawy ZAREJESTROWANE od 1999 r., a nie obowiązujące.",
+    "Brak publicznego API i brak strony ze statystykami. Dostęp z zagranicy jest zablokowany, więc wszystkie liczby pochodzą z archiwum internetowego albo z urzędowych PDF-ów parlamentu."
+  ],
+
+  "brak_danych": [
+    "liczba aktów prawnych w mocy",
+    "liczba ustaw w mocy",
+    "liczba aktów przyjętych w roku kalendarzowym",
+    "podział ustaw na merytoryczne i nowelizujące"
+  ]
+}

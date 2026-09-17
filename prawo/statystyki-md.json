@@ -1,0 +1,72 @@
+{
+  "kraj": "Mołdawia",
+  "kod": "MD",
+  "zrodlo": "Registrul de stat al actelor juridice al Republicii Moldova (legis.md, Ministerul Justiției) oraz Monitorul Oficial al Republicii Moldova (monitorul.gov.md)",
+  "zrodlo_url": "https://www.legis.md",
+  "stan_na": "2026-09-17",
+  "pobral": "legis.md stoi za Cloudflare i odrzuca zapytania automatyczne; liczby pobrane przez przeglądarkę z licznika «Total gasite» rejestru. Monitorul Oficial dostępny bez przeszkód",
+
+  "ustawy_ogolem": 6622,
+  "ustawy_oznaczone_uchylone": 321,
+  "ustawy_oznaczone_zmienione": 1583,
+  "ustawy_bez_znacznika": 4718,
+
+  "kodeksy_ogolem": 43,
+  "kodeksy_oznaczone_uchylone": 8,
+
+  "ordonanty_rzadowe": 754,
+
+  "monitorul_oficial_2024": {
+    "czesc_i": 793,
+    "czesc_ii": 1029,
+    "czesc_iii": 1052,
+    "razem": 2874,
+    "ostatni_numer_wydania": 572
+  },
+  "monitorul_oficial_2025": {
+    "czesc_i": 822,
+    "czesc_ii": 849,
+    "czesc_iii": 1159,
+    "razem": 2830,
+    "ostatni_numer_wydania": 665
+  },
+  "monitorul_metoda": "numeracja pozycji jest narastająca w obrębie roku i zerowana 1 stycznia; najwyższy numer w ostatnim wydaniu roku = liczba pozycji. Weryfikacja: MO Nr. 1-4 z 03.01.2025 zaczyna każdą część od poz. 1. Wyliczenie własne, rejestr takiego licznika nie podaje",
+
+  "konstytucja": {
+    "uchwalona": "1994-07-29",
+    "weszla_w_zycie_wg_tekstu": "1994-08-27",
+    "weszla_w_zycie_wg_metadanych": "1994-08-19",
+    "republikacja": "2016-03-29",
+    "aktow_zmieniajacych": 16,
+    "w_tym_ustaw": 14,
+    "w_tym_orzeczen_trybunalu": 2,
+    "redakcji_w_rejestrze": 13,
+    "url": "https://www.legis.md/cautare/getResults?doc_id=145723&lang=ro"
+  },
+
+  "jezyk_panstwowy": {
+    "nazwa_obecna": "limba română",
+    "podstawa_orzeczenie": "Hotărârea Curții Constituționale nr. 36 din 05.12.2013 (MO Nr. 304-310 art. 51 z 27.12.2013)",
+    "orzeczenie_url": "https://www.constcourt.md/ccdocview.php?l=ro&tip=hotariri&docid=476",
+    "podstawa_ustawa": "Legea nr. 52 din 16.03.2023 (MO Nr. 97-99 art. 150 z 24.03.2023, w mocy od 24.03.2023)",
+    "ustawa_url": "https://www.legis.md/cautare/showdetails/136084",
+    "kontrola_konstytucyjnosci": "Hotărârea Curții Constituționale nr. 8 din 11.03.2024 (MO Nr. 104-107 art. 42 z 21.03.2024)",
+    "art_13_ust_1": "Limba de stat a Republicii Moldova este limba română, funcționând pe baza grafiei latine."
+  },
+
+  "zastrzezenia": [
+    "Rejestr NIE ZNA kategorii «în vigoare». Słownik statusów ma pięć wartości i żadna nie znaczy «w mocy»; filtr statusu jest niesprawny — zapytanie o kodeksy ze statusem «Abrogat» zwraca ten sam wynik co zapytanie bez filtru.",
+    "6 622 − 321 = 6 301 to NIE jest liczba ustaw w mocy: znacznik «Abrogat» jest ewidentnie niekompletny (321 uchyleń na 6 622 ustawy od 1989 r.). Liczba ustaw w mocy pozostaje nieustalona.",
+    "Lista 43 kodeksów miesza kodeksy sowieckie oznaczone tylko jako «Modificat» (m.in. Kodeks karny 1961, Kodeks cywilny MSRR 1964) z tytułami Kodeksu podatkowego liczonymi jako osobne pozycje.",
+    "Liczby z Monitorul Oficial obejmują szerszy zakres niż polskie pozycje Dziennika Ustaw: Partea III to akty resortowe, które w Polsce trafiają do Monitora Polskiego i dzienników urzędowych ministrów.",
+    "Brak publicznie udokumentowanego API. Archiwum Monitorul Oficial online sięga ok. 2012 r."
+  ],
+
+  "brak_danych": [
+    "łączna liczba aktów w rejestrze",
+    "liczba aktów w mocy",
+    "liczba ustaw w mocy",
+    "liczba kodeksów w mocy",
+    "podział ustaw na merytoryczne i nowelizujące"
+  ]
+}
