@@ -16,6 +16,36 @@ Proiect deschis, cetățenesc, al noii Constituții a Republicii Polone, împreu
 
 ---
 
+## 🏛️ A Cincea Comunitate — o singură constituție a patru state
+
+Un document separat, **proiectul 0.2**: constituțiile Poloniei, Ucrainei, Belarusului
+și Moldovei, împreună cu proiectul civic din acest depozit, **reunite într-un singur
+text** al unei federații parlamentare. 240 de articole în 14 titluri, fiecare cu
+marcajul sursei sale.
+
+| | |
+|---|---|
+| **Directorul** | [`commonwealth/`](../commonwealth/) |
+| **Textul autentic** | [cel englez](../commonwealth/CONSTITUTION.md) — așa dispune art. 240 alin. (5) al proiectului însuși |
+| **În română** | [Constituția](../commonwealth/ro-MD/CONSTITUTION.md) · [Justificarea](../commonwealth/ro-MD/RATIONALE.md) |
+| **Vicii rămase deschise** | [DEFECTS.md](../commonwealth/DEFECTS.md) |
+
+**Nu este o versiune nouă a proiectului polonez.** [`KONSTYTUCJA.md`](KONSTYTUCJA.md)
+rămâne ceea ce a fost — un proiect de constituție **pentru Polonia**, versiunea 0.1.
+
+Din Belarus s-a preluat **numai procedura**. Ideologia de stat, pedeapsa cu moartea,
+imunitatea fostului președinte și organul așezat deasupra parlamentului sunt **numite
+explicit ca excluse** (art. 225 alin. 2).
+
+Proiectul **numește el însuși, în art. 239, patru obstacole pe care nicio formulare nu
+le poate înlătura**, iar două dintre ele privesc direct Republica Moldova: neutralitatea
+permanentă din art. 11 alin. (2) al Constituției sale, modificabilă doar prin referendum,
+și **Legea 344/1994 privind statutul juridic special al Găgăuziei, art. 1 alin. (4)**.
+De aceea art. 228 alin. (4) al proiectului condiționează ratificarea Republicii Moldova
+de consimțământul propriu al Găgăuziei, exprimat cu majoritatea cerută de propria ei lege.
+
+---
+
 ## Ce se află aici
 
 | Fișierul | Ce cuprinde |

@@ -43,6 +43,42 @@ zamówiła: [**VCWROEU.md**](VCWROEU.md).
 
 ---
 
+## 🏛️ V Rzeczpospolita Wspólna — jedna konstytucja czterech państw
+
+Osobny dokument, **projekt 0.2**: konstytucje Polski, Ukrainy, Białorusi i Mołdawii
+oraz projekt obywatelski z tego repozytorium **złączone w jeden tekst** federacji
+parlamentarnej. 240 artykułów w 14 tytułach, przy każdym znacznik źródła.
+
+| | |
+|---|---|
+| **Katalog** | [`commonwealth/`](commonwealth/) |
+| **Tekst wiążący** | [angielski](commonwealth/CONSTITUTION.md) — tak stanowi art. 240 ust. 5 samego projektu |
+| **Uzasadnienie** | [RATIONALE.md](commonwealth/RATIONALE.md) |
+| **Wady wciąż otwarte** | [DEFECTS.md](commonwealth/DEFECTS.md) |
+| **Tłumaczenia** | [🇵🇱](commonwealth/pl/CONSTITUTION.md) · [🇺🇦](commonwealth/uk/CONSTITUTION.md) · [🇧🇾](commonwealth/be/CONSTITUTION.md) · [🇲🇩](commonwealth/ro-MD/CONSTITUTION.md) |
+
+**To nie jest nowa wersja polskiego draftu.** [`KONSTYTUCJA.md`](KONSTYTUCJA.md)
+pozostaje tym, czym była — projektem konstytucji **dla Polski**, w wersji 0.1.
+Jest jednym z pięciu źródeł tamtego tekstu i nie zostaje przez niego zastąpiona.
+Numer 0.2 znaczy „drugi artefakt w tej linii pracy", a nie „następca".
+
+Z Białorusi wzięto **wyłącznie procedurę** — obowiązkowe pytanie sądu do Trybunału,
+kontrolę prewencyjną przed podpisem, prawo zwracania się do organów we własnym języku.
+Ideologia państwowa, kara śmierci, immunitet byłego prezydenta i organ ponad parlamentem
+zostały **wymienione z nazwy jako wykluczone** (art. 225 ust. 2 i RATIONALE.md).
+Przemilczenie byłoby tu nieuczciwe.
+
+Projekt **sam wypisuje w art. 239 cztery przeszkody, których żadnym sformułowaniem
+nie da się usunąć**: mołdawską neutralność z art. 11 ust. 2, ustawę 344/1994 o Gagauzji,
+ukraiński art. 157 ust. 2 (zakaz zmiany konstytucji w stanie wojennym) i białoruskie
+przepisy, które musiałyby najpierw zniknąć.
+
+> **Najcięższa wada draftu 0.2 — znaleziona przez tłumaczy, nie przez autorkę:**
+> art. 56 daje każdemu prawo zwrócenia się do Komisarza Praw, którego żaden tytuł
+> tej konstytucji nie powołuje. Pełna lista: [DEFECTS.md](commonwealth/DEFECTS.md).
+
+---
+
 ## Co tu jest
 
 | Plik | Co zawiera |
