@@ -1,0 +1,74 @@
+name: Problem in current law
+description: A systemic pathology that is not yet in the problem register
+title: "[problem] "
+labels: ["problem-in-the-law"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report **systemic pathologies**. For a single bad provision there is the
+        [conflict of laws form](https://github.com/EXAEE/VRP/issues/new?template=conflict-of-laws.yml).
+
+  - type: input
+    id: name
+    attributes:
+      label: Name of the problem
+      placeholder: "e.g. Tax law amended in the middle of the tax year"
+    validations:
+      required: true
+
+  - type: textarea
+    id: mechanism
+    attributes:
+      label: Mechanism
+      description: |
+        HOW it works, not who is to blame.
+        Bad: "the government abuses the urgent procedure".
+        Good: "the urgent procedure has no statutory preconditions, so whoever submits the bill decides whether it applies…".
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: |
+        Figures, a judgment, a provision, a report, an official document — with a link.
+        "Everyone knows" is not evidence.
+        The best reports include a query against `prawo/ustawy.csv` that anyone can run for themselves.
+    validations:
+      required: true
+
+  - type: input
+    id: scale
+    attributes:
+      label: Scale
+      description: How many people / cases / how much money. "I do not know, I estimate on the order of X" is fine.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: level
+    attributes:
+      label: At what level this can be fixed
+      options:
+        - The Constitution — because an ordinary majority can break it by statute
+        - A statute — a statutory change is enough
+        - Practice — the provisions are sound, the application is not
+        - It cannot be fixed by law
+    validations:
+      required: true
+
+  - type: textarea
+    id: fix
+    attributes:
+      label: Proposed fix
+      description: If you have one. Reporting the problem alone is worth doing.
+
+  - type: textarea
+    id: against
+    attributes:
+      label: Argument against
+      description: |
+        Why might a reasonable person think this is not a problem?
+        If you do not know of such an argument, you probably do not yet understand the problem fully.

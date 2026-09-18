@@ -24,14 +24,14 @@ document for a **parliamentary federation**.
 |---|---|---|
 | 🇵🇱 **Polski** | [Konstytucja](pl/CONSTITUTION.md) | [Uzasadnienie](pl/RATIONALE.md) |
 | 🇺🇦 **Українська** | [Конституція](uk/CONSTITUTION.md) | [Обґрунтування](uk/RATIONALE.md) |
-| 🇧🇾 **Беларуская** | [Канстытуцыя](be/CONSTITUTION.md) | [Абґрунтаванне](be/RATIONALE.md) |
+| 🇧🇾 **Беларуская** | [Канстытуцыя](be/CONSTITUTION.md) | [Абгрунтаванне](be/RATIONALE.md) |
 | 🇲🇩 **Română (MD)** | [Constituția](ro-MD/CONSTITUTION.md) | [Justificarea](ro-MD/RATIONALE.md) |
 
 ---
 
 ## This is a new document, not a new version of the V RP draft
 
-[`../KONSTYTUCJA.md`](../KONSTYTUCJA.md) remains what it was: a draft
+[`../CONSTITUTION.md`](../CONSTITUTION.md) remains what it was: a draft
 constitution **for Poland**, at version 0.1. It is one of the five sources of
 the text here and it is not superseded by it. The two can be adopted, amended or
 abandoned independently.

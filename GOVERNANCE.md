@@ -1,102 +1,102 @@
-# Jak zapadają decyzje
+# How decisions are made
 
-Projekt konstytucji, którego autorzy nie potrafią opisać własnego procesu decyzyjnego, nie zasługuje na zaufanie. Ten dokument opisuje nasz.
-
----
-
-## Zasada podstawowa
-
-**Stosujemy do siebie to, czego wymagamy od państwa.**
-
-Projekt postuluje 30 dni konsultacji, jawny ślad legislacyjny i uzasadnianie odrzucenia uwag. Robimy dokładnie to samo u siebie. Jeśli zaczniemy przepychać zmiany po nocy, bo „to oczywiste" — projekt traci sens, niezależnie od jakości tekstu.
+A draft constitution whose authors cannot describe their own decision-making process does not deserve trust. This document describes ours.
 
 ---
 
-## Kryteria oceny propozycji
+## Basic principle
 
-Każda propozycja zmiany w projekcie konstytucji przechodzi przez pięć pytań. Odpowiedź „nie" na którekolwiek to podstawa odrzucenia.
+**We apply to ourselves what we demand of the state.**
 
-### 1. Test wykonalności
-> Czy da się stwierdzić, że przepis został naruszony, i czy naruszenie ma skutek?
-
-Przepis typu „władze publiczne dbają o dobro wspólne" nie przechodzi. Nie da się go naruszyć, więc nie da się go wyegzekwować, więc jest ozdobą.
-
-Przepis przechodzi, jeśli odpowiada na trzy pytania: **kto** ma coś zrobić, **do kiedy**, i **co się stanie, jeśli tego nie zrobi**.
-
-### 2. Test wrogiej większości
-> Czy przepis działa również wtedy, gdy władzę sprawuje ktoś, komu autor przepisu nie ufa?
-
-Jedyny sensowny test przepisu ustrojowego. Przepis zaprojektowany przy założeniu dobrej woli rządzących nie jest przepisem ustrojowym, tylko życzeniem.
-
-Praktycznie: weź proponowany przepis i wyobraź sobie, że stosuje go rząd, którego się boisz. Jeśli daje mu narzędzie — przerób.
-
-### 3. Test konieczności konstytucyjnej
-> Czy naprawdę musi to być w konstytucji?
-
-Konstytucja to nie kodeks. Jeśli sprawę da się załatwić ustawą i nie ma ryzyka, że większość ustawą ją zepsuje — do ustawy.
-
-Do konstytucji wchodzi to, co **musi być poza zasięgiem zwykłej większości**.
-
-**Test negatywny:** czy w ciągu ostatnich 20 lat ktoś to zepsuł ustawą? Jeśli tak — argument za konstytucjonalizacją jest mocny. Przykład: sposób wyboru KRS. Konstytucja z 1997 r. nie mówiła, kto wybiera sędziowskich członków. Wystarczyła zwykła ustawa z 2017 r. To luka, nie interpretacja.
-
-### 4. Test skutków ubocznych
-> Co jeszcze ten przepis umożliwia, oprócz tego, co miał umożliwić?
-
-Każdy przepis ustrojowy ma zastosowania, których autor nie przewidział. Propozycja musi wymieniać co najmniej jedno takie zastosowanie i wyjaśniać, dlaczego jest akceptowalne.
-
-### 5. Test spójności
-> Czy przepis nie kłóci się z innym przepisem projektu?
-
-Konkretnie: czy nie tworzy pętli kompetencyjnej (organ A zależy od B, B od C, C od A), czy terminy się nie wykluczają, czy nie duplikuje istniejącego przepisu.
+The draft calls for 30 days of consultation, a public legislative footprint and reasons given for rejecting comments. We do exactly the same here. If we start pushing changes through overnight because "it is obvious" — the draft loses its point, whatever the quality of the text.
 
 ---
 
-## Kto rozstrzyga
+## Criteria for assessing proposals
 
-Uczciwie: **na etapie 0.x rozstrzyga osoba prowadząca repozytorium.** Nie ma tu demokracji, bo nie ma jeszcze społeczności, w której demokracja miałaby sens. Udawanie inaczej byłoby ściemą.
+Every proposal to change the draft constitution goes through five questions. An answer of "no" to any one of them is a ground for rejection.
 
-Co z tego wynika:
+### 1. Enforceability test
+> Can it be established that the provision has been breached, and does the breach have a consequence?
 
-- **decyzje są uzasadniane publicznie** — odrzucenie propozycji dostaje komentarz z podaniem, który test i dlaczego oblała;
-- **dyskusja jest jawna i nieusuwalna** — issues i komentarze zostają, także te przegrane;
-- **sprzeciw jest odnotowywany w tekście** — jeśli ktoś zgłosił poważny argument przeciw przyjętemu rozwiązaniu, ląduje on w `UZASADNIENIE.md` w sekcji „argumenty przeciw", nie znika.
+A provision of the type "the public authorities shall care for the common good" does not pass. It cannot be breached, so it cannot be enforced, so it is ornament.
 
-**Docelowo** (od wersji 1.0, jeśli projekt dożyje): decyzje merytoryczne podejmuje zespół redakcyjny złożony z osób o udokumentowanym wkładzie, głosowaniem, z publicznym protokołem. Zasady zostaną dopisane, kiedy będzie kogo zebrać.
+A provision passes if it answers three questions: **who** is to do something, **by when**, and **what happens if they do not**.
+
+### 2. Hostile majority test
+> Does the provision work also when power is held by someone the author of the provision does not trust?
+
+The only meaningful test of a constitutional provision. A provision designed on the assumption of the good will of those in power is not a constitutional provision but a wish.
+
+In practice: take the proposed provision and imagine that it is applied by a government you are afraid of. If it gives that government a tool — redraft it.
+
+### 3. Constitutional necessity test
+> Does this really have to be in the constitution?
+
+A constitution is not a code. If the matter can be dealt with by statute and there is no risk that a majority will ruin it by statute — then into a statute.
+
+What goes into the constitution is what **must be beyond the reach of an ordinary majority**.
+
+**Negative test:** has anyone ruined this by statute in the last 20 years? If so — the argument for constitutionalisation is strong. Example: the manner of election of the National Council of the Judiciary. The 1997 Constitution did not say who elects the judicial members. An ordinary statute of 2017 was enough. That is a gap, not an interpretation.
+
+### 4. Side effects test
+> What else does this provision make possible, besides what it was meant to make possible?
+
+Every constitutional provision has applications the author did not foresee. A proposal must name at least one such application and explain why it is acceptable.
+
+### 5. Consistency test
+> Does the provision conflict with another provision of the draft?
+
+Specifically: whether it creates a competence loop (organ A depends on B, B on C, C on A), whether the time limits are mutually exclusive, whether it duplicates an existing provision.
 
 ---
 
-## Ślad decyzyjny
+## Who decides
 
-Dla każdej przyjętej zmiany zostaje:
+Honestly: **at stage 0.x the person running the repository decides.** There is no democracy here, because there is as yet no community in which democracy would make sense. Pretending otherwise would be a sham.
 
-| Element | Gdzie |
+What follows from this:
+
+- **decisions are given public reasons** — a rejected proposal gets a comment stating which test it failed and why;
+- **the discussion is public and cannot be deleted** — issues and comments stay, including those that lost;
+- **dissent is recorded in the text** — if someone has raised a serious argument against an adopted solution, it lands in `RATIONALE.md` in the "arguments against" section, and does not disappear.
+
+**In the long run** (from version 1.0, if the project lives that long): substantive decisions are taken by an editorial team composed of persons with a documented contribution, by vote, with public minutes. The rules will be written down when there is anyone to assemble.
+
+---
+
+## The decision trail
+
+For every adopted change there remains:
+
+| Element | Where |
 |---|---|
-| kto zgłosił i kiedy | issue |
-| jakie były argumenty za i przeciw | komentarze pod issue |
-| dlaczego przyjęto to brzmienie | `UZASADNIENIE.md` |
-| kto i kiedy wprowadził do tekstu | historia gita |
-| w której wersji się pojawiło | tag + changelog |
+| who proposed it and when | issue |
+| what the arguments for and against were | comments under the issue |
+| why this wording was adopted | `RATIONALE.md` |
+| who introduced it into the text and when | git history |
+| in which version it appeared | tag + changelog |
 
-To ten sam ślad legislacyjny, którego projekt wymaga od państwa w [art. 94i](KONSTYTUCJA.md).
-
----
-
-## Konflikt interesów
-
-Osoba zgłaszająca propozycję, która wpływa na jej sytuację zawodową lub majątkową, **podaje to w zgłoszeniu**. Nie dyskwalifikuje — sędzia proponujący przepis o sądach zwykle wie więcej niż ktokolwiek inny. Ale ma być jawne.
+This is the same legislative footprint that the draft requires of the state in [Art. 94i](CONSTITUTION.md).
 
 ---
 
-## Czego ten projekt nie rozstrzyga
+## Conflict of interest
 
-Repozytorium nie ma mandatu demokratycznego. Nie może i nie będzie rozstrzygać sporów o wartości — o aborcję, o małżeństwo, o relacje państwo–kościół, o stosunek do przeszłości.
-
-Co robimy zamiast: **opisujemy warianty**, każdy z uczciwym rachunkiem konsekwencji, także tych niewygodnych dla autora wariantu. Wybór należy do procesu z prawdziwym mandatem — parlamentu, referendum, konstytuanty.
-
-Draft, który po cichu rozstrzyga spór światopoglądowy i podaje to jako „rozwiązanie techniczne", jest nieuczciwy. Takie miejsca są w tekście oznaczone 🔴.
+A person submitting a proposal that affects their professional or financial situation **states this in the submission**. It is not disqualifying — a judge proposing a provision on the courts usually knows more than anyone else. But it is to be public.
 
 ---
 
-## Jak ten dokument się zmienia
+## What this project does not decide
 
-Zmiana GOVERNANCE.md wymaga issue z etykietą `governance`, 14 dni dyskusji i uzasadnienia. Bo inaczej reguły gry można zmienić w trakcie gry — a to jest dokładnie ta patologia, przeciw której powstał ten projekt.
+The repository has no democratic mandate. It cannot and will not decide disputes about values — about abortion, about marriage, about the relations between state and church, about the attitude to the past.
+
+What we do instead: **we describe the variants**, each with an honest account of the consequences, including those inconvenient for the author of the variant. The choice belongs to a process with a real mandate — a parliament, a referendum, a constituent assembly.
+
+A draft that quietly settles a dispute about world-view and presents it as a "technical solution" is dishonest. Such places are marked 🔴 in the text.
+
+---
+
+## How this document changes
+
+A change to GOVERNANCE.md requires an issue with the `governance` label, 14 days of discussion and a statement of reasons. Because otherwise the rules of the game can be changed in the middle of the game — and that is exactly the pathology against which this project was created.

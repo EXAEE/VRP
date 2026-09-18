@@ -1,12 +1,12 @@
 # Cum se depune o modificare
 
-> **TRADUCERE DE LUCRU, NEOFICIALĂ.** Forță obligatorie are exclusiv textul polonez
-> ([`CONTRIBUTING.md`](../CONTRIBUTING.md)). Această traducere a fost realizată automat, cu ajutorul unui
-> model lingvistic, și **nu a fost verificată de un traducător autorizat**. În caz de
-> neconcordanță între acest text și originalul polonez, prevalează originalul polonez.
+> **TRADUCERE NEOFICIALĂ, PENTRU INFORMARE. Forță obligatorie are textul englez**
+> ([`CONTRIBUTING.md`](../CONTRIBUTING.md)). În caz de orice neconcordanță, prevalează textul englez.
+> Traducerea a fost realizată automat, cu ajutorul unui model lingvistic, și **nu a fost
+> verificată de un traducător autorizat**. Versiunile română, polonă, ucraineană și
+> belarusă au același statut: toate sunt traduceri.
 >
 > Ați găsit o greșeală de traducere? Deschideți un issue: <https://github.com/EXAEE/VRP/issues>
-> Ramura `VCWROEU`, stare la 17 septembrie 2026.
 
 Nu trebuie să fii jurist. Nu trebuie să cunoști git. Trebuie să fii în stare să spui **ce nu este în regulă și ce propui în schimb**.
 
@@ -37,15 +37,15 @@ Vrei să schimbi redactarea unui articol, să adaugi unul nou sau să îl înlă
 
 **Criteriul de admitere** — propunerea trebuie să treacă [testul din GOVERNANCE.md](GOVERNANCE.md#criteriile-de-evaluare-a-propunerilor). Pe cât se poate de scurt: norma trebuie să fie *executorie* (se poate stabili încălcarea, iar aceasta are un efect), *rezistentă* (funcționează și atunci când puterea o are cineva în care nu ai încredere) și *necesară* (aceasta nu se poate rezolva prin lege).
 
-📄 Șablon: [`szablony/propozycja-zmiany-konstytucji.md`](szablony/propozycja-zmiany-konstytucji.md)
+📄 Șablon: [`templates/constitutional-amendment-proposal.md`](templates/constitutional-amendment-proposal.md)
 
 ### 2. Sesizarea unei probleme a dreptului în vigoare
 
-Cunoști o patologie concretă care nu se află în [registrul problemelor](REJESTR-PROBLEMOW.md).
+Cunoști o patologie concretă care nu se află în [registrul problemelor](PROBLEM-REGISTER.md).
 
 **Trebuie să arăți:** descrierea mecanismului, **dovada** (o cifră, o hotărâre, o normă, un document — nu „toată lumea știe”), precum și dacă aceasta se poate repara la nivelul constituției sau numai prin lege.
 
-📄 Șablon: [`szablony/zgloszenie-problemu.md`](szablony/zgloszenie-problemu.md)
+📄 Șablon: [`templates/problem-report.md`](templates/problem-report.md)
 
 ### 3. Contradicție în drept
 
@@ -53,7 +53,7 @@ Două norme spun altceva sau o normă trimite în gol.
 
 **Trebuie să arăți:** ambele norme cu legături către ISAP, în ce constă coliziunea și dacă s-a ocupat deja vreo instanță de ea.
 
-📄 Șablon: [`szablony/zgloszenie-sprzecznosci.md`](szablony/zgloszenie-sprzecznosci.md)
+📄 Șablon: [`templates/conflict-of-laws-report.md`](templates/conflict-of-laws-report.md)
 
 ### 4. Propunere de modificare a unei legi
 
@@ -61,7 +61,7 @@ Constituția este scheletul. Cea mai mare parte a muncii se află în legi.
 
 **Trebuie să arăți:** legea (cu indicativul Dz.U.), norma, modificarea propusă și **evaluarea impactului** — pe cine privește, cât costă, ce se va întâmpla.
 
-📄 Șabloane: [`szablony/propozycja-zmiany-ustawy.md`](szablony/propozycja-zmiany-ustawy.md) + [`szablony/ocena-skutkow-regulacji.md`](szablony/ocena-skutkow-regulacji.md)
+📄 Șabloane: [`templates/statutory-amendment-proposal.md`](templates/statutory-amendment-proposal.md) + [`templates/regulatory-impact-assessment.md`](templates/regulatory-impact-assessment.md)
 
 ---
 
@@ -81,7 +81,7 @@ git push origin art-194-rotacja
 **Regulile PR-urilor:**
 
 - **Un PR = o singură modificare de fond.** Un PR care schimbă cinci articole deodată va fi trimis înapoi spre despărțire — altfel nu se poate vota asupra lui.
-- **Modificarea din `KONSTYTUCJA.md` necesită o intrare în `UZASADNIENIE.md`.** Un PR fără motivare nu intră.
+- **Modificarea din `CONSTITUTION.md` necesită o intrare în `RATIONALE.md`.** Un PR fără motivare nu intră.
 - **Nu edita manual fișierele din `../prawo/`.** Ele sunt generate. Îndreaptă `../tools/generuj_mape.py` și regenerează-le.
 - **Numele ramurii:** `art-<numărul>-<prescurtarea>` sau `rozdz-<numărul>-<prescurtarea>`.
 - **Păstrează marcajele** `[1997: art. N — ...]` de la articole. Ele sunt cele care îngăduie compararea proiectului cu starea în vigoare.
@@ -113,7 +113,7 @@ proiect de normă     → eticheta `projekt-przepisu`, ia naștere o redactare c
   ↓ (min. 14 zile)
 consultare           → eticheta `konsultacja`, ultima șansă de a te împotrivi
   ↓
-PR + motivare        → intră în KONSTYTUCJA.md și UZASADNIENIE.md
+PR + motivare        → intră în CONSTITUTION.md și RATIONALE.md
   ↓
 versiunea +1         → tag, changelog
 ```

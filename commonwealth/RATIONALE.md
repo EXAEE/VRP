@@ -4,7 +4,7 @@ Why each part of the text reads as it does, what was taken from where, what was
 deliberately left out, and what stands in the way of the whole thing.
 
 The structure of an entry is the same as in the Polish draft
-([`UZASADNIENIE.md`](../UZASADNIENIE.md)): **what was done → what problem it solves →
+([`RATIONALE.md`](../RATIONALE.md)): **what was done → what problem it solves →
 why in this way → the argument against**. The "argument against" section is not
 decoration. Where it is missing, the provision has not been thought through.
 
@@ -240,8 +240,8 @@ sunset clauses for episodic provisions, and Ukraine's art. 57(3): an unpublished
 act creates no duty.
 
 None of the four constitutions in force contains any of this. The diagnosis
-behind it ([`REJESTR-PROBLEMOW.md`](../REJESTR-PROBLEMOW.md)) is Polish, but the
-comparative figures in [`prawo/POROWNANIE.md`](../prawo/POROWNANIE.md) suggest the
+behind it ([`PROBLEM-REGISTER.md`](../PROBLEM-REGISTER.md)) is Polish, but the
+comparative figures in [`prawo/COMPARISON.md`](../prawo/COMPARISON.md) suggest the
 disease is not: **three of the four registers cannot say how much law is in
 force in their own country.**
 

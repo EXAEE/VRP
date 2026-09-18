@@ -1,0 +1,216 @@
+# Projekt V RP — obywatelska Konstytucja Rzeczypospolitej Polskiej
+
+> **TŁUMACZENIE NIEOFICJALNE, INFORMACYJNE. Moc wiążącą ma tekst angielski**
+> ([`README.md`](../README.md)). W razie jakiejkolwiek rozbieżności rozstrzyga tekst angielski.
+> Tłumaczenie wykonano maszynowo, z pomocą modelu językowego, i **nie sprawdził go
+> tłumacz przysięgły**. Wersje polska, ukraińska, białoruska i rumuńska mają ten sam
+> status: wszystkie są tłumaczeniami.
+>
+> Błąd w tłumaczeniu? Otwórz issue: <https://github.com/EXAEE/VRP/issues>
+
+Otwarty, obywatelski projekt nowej Konstytucji dla Polski, wraz z **maszynowo zbudowaną
+mapą wszystkich obowiązujących ustaw** i narzędziami do zgłaszania zmian w jednym i w drugim.
+
+> **Status: wersja 0.1, pierwszy draft.** Nic tu nie jest ustalone. Ten projekt nie ma
+> zaplecza politycznego, nie reprezentuje żadnej partii i nie został przez nikogo przyjęty.
+> To miejsce, od którego zaczyna się spór, a nie jego koniec.
+
+---
+
+## Język
+
+**Tekstem wiążącym tego repozytorium jest tekst angielski.** Wersje polska, ukraińska,
+białoruska i rumuńska są tłumaczeniami i mają ten sam status względem siebie; gdy
+którakolwiek z nich odbiega od angielskiej, rozstrzyga angielska.
+
+Nie zawsze tak było. Do wersji 0.1 tekstem wiążącym był polski, a wszystko inne było jego
+tłumaczeniem. Zmiana zapadła wtedy, gdy projekt czterech państw w
+[`commonwealth/`](../commonwealth/) uczynił swoim językiem autentycznym angielski,
+a utrzymanie dwóch reżimów w jednym repozytorium znaczyłoby, że „wiążący" znaczy co innego
+na różnych stronach.
+
+Ma to koszt, który trzeba powiedzieć wprost: **to jest projekt konstytucji dla Polski,
+a jego tekst wiążący nie jest po polsku.** Wersja polska jest tłumaczeniem jak pozostałe.
+Jeśli to zła decyzja, to jest to taki rodzaj złej decyzji, o który należy spierać się
+w issue, a nie odkrywać go później w przypisie.
+
+| Język | Katalog | Konstytucja | Uzasadnienie | Rejestr problemów |
+|---|---|---|---|---|
+| 🇬🇧 **English** *(wiążący)* | — | [CONSTITUTION.md](../CONSTITUTION.md) | [RATIONALE.md](../RATIONALE.md) | [PROBLEM-REGISTER.md](../PROBLEM-REGISTER.md) |
+| 🇵🇱 Polski | [`pl/`](../pl/) | [Konstytucja](../pl/CONSTITUTION.md) | [Uzasadnienie](../pl/RATIONALE.md) | [Rejestr problemów](../pl/PROBLEM-REGISTER.md) |
+| 🇺🇦 Українська | [`uk/`](../uk/) | [Конституція](../uk/CONSTITUTION.md) | [Обґрунтування](../uk/RATIONALE.md) | [Реєстр проблем](../uk/PROBLEM-REGISTER.md) |
+| 🇧🇾 Беларуская | [`be/`](../be/) | [Канстытуцыя](../be/CONSTITUTION.md) | [Абгрунтаванне](../be/RATIONALE.md) | [Рэестр праблем](../be/PROBLEM-REGISTER.md) |
+| 🇲🇩 Română (MD) | [`ro-MD/`](../ro-MD/) | [Constituția](../ro-MD/CONSTITUTION.md) | [Justificarea](../ro-MD/RATIONALE.md) | [Registrul problemelor](../ro-MD/PROBLEM-REGISTER.md) |
+
+W każdym katalogu językowym są też `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`,
+`VCWROEU.md`, `COMPARISON.md` i pełny zestaw wzorów zgłoszeń.
+
+**Żadnego z tych tłumaczeń nie sprawdził tłumacz przysięgły.** Powstały z pomocą modelu
+językowego i zostały zweryfikowane maszynowo — liczba artykułów, znaczniki źródeł oraz
+porównanie z oryginałem cyfra po cyfrze, które wychwytuje zgubiony artykuł albo przenumerowane
+odesłanie, ale nie wychwyci złego słowa. Przegląd przez native speakerów jest potrzebny i
+mile widziany; otwórz [issue](https://github.com/EXAEE/VRP/issues).
+
+Dwie rzeczy zostają po polsku celowo. **[`prawo/MAPA-PRAWA.md`](../prawo/MAPA-PRAWA.md)**
+wylicza 3 647 polskich ustaw pod ich urzędowymi tytułami — przetłumaczenie tytułu ustawy
+uniemożliwiłoby jej odnalezienie. A nazwy katalogów `prawo/` i polskie sygnatury
+(`K 47/15`, `Dz.U. 1997 nr 78 poz. 483`) są tym, czym te rzeczy są cytowane wszędzie tam,
+gdzie można je sprawdzić. To decyzja, a nie przeoczenie.
+
+Dlaczego katalog nazywa się `ro-MD`, a nie „mołdawski": od 2023 r. językiem państwowym
+Republiki Mołdawii jest — zgodnie z jej własną ustawą i orzeczeniem jej Trybunału
+Konstytucyjnego — **limba română**. Szczegóły i sygnatury: [`VCWROEU.md`](../VCWROEU.md).
+
+---
+
+## 🏛️ V Rzeczpospolita Wspólna — jedna konstytucja czterech państw
+
+Osobny dokument, **projekt 0.2**: konstytucje Polski, Ukrainy, Białorusi i Mołdawii, razem
+z projektem obywatelskim z tego repozytorium, **złączone w jeden tekst** federacji
+parlamentarnej. 240 artykułów w 14 tytułach, przy każdym znacznik wskazujący jego źródło.
+
+| | |
+|---|---|
+| **Katalog** | [`commonwealth/`](../commonwealth/) |
+| **Tekst wiążący** | [angielski](../commonwealth/CONSTITUTION.md) — tak stanowi art. 240 ust. 5 samego projektu |
+| **Uzasadnienie** | [RATIONALE.md](../commonwealth/RATIONALE.md) |
+| **Wady wciąż otwarte** | [DEFECTS.md](../commonwealth/DEFECTS.md) |
+| **Tłumaczenia** | [🇵🇱](../commonwealth/pl/CONSTITUTION.md) · [🇺🇦](../commonwealth/uk/CONSTITUTION.md) · [🇧🇾](../commonwealth/be/CONSTITUTION.md) · [🇲🇩](../commonwealth/ro-MD/CONSTITUTION.md) |
+
+**To nie jest nowa wersja polskiego draftu.** [`CONSTITUTION.md`](../CONSTITUTION.md)
+pozostaje tym, czym była — projektem konstytucji **dla Polski**, w wersji 0.1. Jest jednym
+z pięciu źródeł tamtego tekstu i nie zostaje przez niego zastąpiona. Numer 0.2 znaczy
+„drugi artefakt w tej linii pracy", a nie „następca".
+
+Z Białorusi projekt Wspólnej bierze **wyłącznie procedurę** — obowiązkowe pytanie sądu do
+Trybunału Konstytucyjnego, kontrolę prewencyjną przed podpisem, prawo zwracania się do
+organów państwa we własnym języku. Ideologia państwowa, kara śmierci, immunitet byłej głowy
+państwa i organ stojący ponad parlamentem zostały **wymienione, artykuł po artykule, jako
+wykluczone** (art. 225 ust. 2 i uzasadnienie). Przemilczenie byłoby tu wyborem nieuczciwym.
+
+Projekt **wymienia w art. 239 cztery przeszkody, których żadne sformułowanie nie usunie**:
+stałą neutralność Mołdawii, gagauską ustawę 344/1994, ukraiński zakaz zmiany konstytucji
+w stanie wojennym oraz białoruskie przepisy, które musiałyby najpierw zniknąć.
+
+> Najcięższa wada draftu 0.2 — znaleziona przez tłumacza, nie przez autora: **art. 56 daje
+> każdemu prawo zwrócenia się do Komisarza Praw, którego żaden tytuł tej konstytucji nie
+> powołuje.** Pełna lista: [DEFECTS.md](../commonwealth/DEFECTS.md).
+
+---
+
+## Co tu jest
+
+| Plik | Co zawiera |
+|---|---|
+| [**CONSTITUTION.md**](../CONSTITUTION.md) | Draft. 13 rozdziałów; każdy artykuł oznaczony względem tekstu z 1997 r. |
+| [**PROBLEM-REGISTER.md**](../PROBLEM-REGISTER.md) | 17 policzalnych patologii obecnego prawa — z liczbami, źródłami i przepisem, który każdą z nich naprawia |
+| [**RATIONALE.md**](../RATIONALE.md) | Dlaczego każda zmiana brzmi tak, a nie inaczej. Także: co jest sporne i jakie są warianty |
+| [**prawo/MAPA-PRAWA.md**](../prawo/MAPA-PRAWA.md) | Wszystkie **3 647 obowiązujących ustaw**, z linkami do ISAP i do tekstów urzędowych |
+| [**prawo/COMPARISON.md**](../prawo/COMPARISON.md) | Zasób prawa w Polsce, na Ukrainie, Białorusi i w Mołdawii, obok siebie |
+| [**CONTRIBUTING.md**](../CONTRIBUTING.md) | Jak zgłosić zmianę — krok po kroku, także jeśli nie jesteś prawnikiem i nie znasz gita |
+| [**GOVERNANCE.md**](../GOVERNANCE.md) | Jak zapadają decyzje. Kto rozstrzyga spór i na jakiej podstawie |
+| [**templates/**](../templates) | Gotowe wzory: propozycja zmiany, ocena skutków regulacji, zgłoszenie sprzeczności w prawie |
+| [**tools/**](../tools) | Skrypty pobierające i przetwarzające dane z API Sejmu |
+
+---
+
+## Skala problemu w jednej tabeli
+
+Dane pobrane z [API ELI Kancelarii Sejmu](https://api.sejm.gov.pl/eli), stan na sierpień 2026:
+
+| | |
+|---|---:|
+| Pozycji ogłoszonych w Dzienniku Ustaw od 1918 r. | **97 667** |
+| Aktów pozostających w mocy | **20 446** |
+| Obowiązujących ustaw | **3 647** |
+| → z tego ustaw merytorycznych | **1 170** |
+| → z tego **samych ustaw nowelizujących** | **2 477** |
+| Obowiązujących rozporządzeń | **10 982** |
+| Ustaw merytorycznych sprzed 1990 r. wciąż w mocy | **128** |
+
+**Na jedną ustawę merytoryczną przypada 2,1 obowiązującej ustawy nowelizującej.**
+Prawa się w Polsce nie pisze — dokleja się je do istniejącego, aż przestaje być czytelne.
+
+Sprawdź sam:
+```bash
+python3 tools/pobierz_ustawy.py    # ~2 min
+python3 tools/generuj_mape.py
+```
+
+---
+
+## Co proponuje wersja 0.1
+
+Wariant **„naprawa 1997"** — ustrój parlamentarno-gabinetowy zostaje; dochodzą twarde bezpieczniki:
+
+1. **Instytucje odporne na przechwycenie.** Trybunał Konstytucyjny wybierany większością
+   trzech piątych, z rotacją jednej trzeciej składu co 3 lata, kadencja 9 lat bez reelekcji.
+   Jedna większość parlamentarna nie obsadzi Trybunału.
+2. **Krajowa Rada Sądownictwa wraca do sędziów.** Jej 15 sędziowskich członków wybieranych
+   przez sędziów, w wyborach bezpośrednich, z konstytucyjnie zagwarantowaną większością
+   w Radzie.
+3. **Prokuratura odcięta od polityki.** Konstytucjonalizacja; bezwzględny zakaz łączenia
+   funkcji Prokuratora Generalnego z jakąkolwiek funkcją polityczną; zakaz poleceń w sprawach
+   indywidualnych.
+4. **Koniec „prerogatywy jako blokady".** Twarde terminy na powołanie sędziego (30 dni)
+   i na przyjęcie ślubowania (7 dni). Bezskuteczny upływ terminu oznacza, że skutek następuje
+   z mocy prawa.
+5. **Publikacja z mocy prawa.** Wyrok Trybunału i każdy akt normatywny ogłasza się w ciągu
+   3 dni, bez czyjejkolwiek zgody. Co nie zostało ogłoszone w terminie, uważa się za ogłoszone.
+6. **Konstytucyjna dyscyplina legislacyjna** — nowy rozdział III: minimalne vacatio legis,
+   zakaz wrzutek, zakaz ustaw zbiorczych, obowiązkowe teksty jednolite, ślad legislacyjny,
+   przegląd każdej ustawy co 10 lat, bilans obciążeń regulacyjnych.
+7. **Nowe prawo: prawo do zrozumiałego prawa** (art. 61a). Nikt nie powinien musieć kupować
+   dostępu do treści prawa, które go wiąże.
+
+Pełne uzasadnienie: [RATIONALE.md](../RATIONALE.md).
+
+---
+
+## Czego ten projekt nie robi
+
+Powiedziane wprost, żeby nie było nieporozumień:
+
+- **Nie rozstrzyga sporów światopoglądowych.** Art. 18 przeniesiono bez zmian nie dlatego,
+  że to jest rozstrzygnięcie, ale dlatego, że draft nie ma mandatu, by rozstrzygać to za
+  uczestników. Warianty są opisane; wybór należy do dyskusji.
+- **Nie ma odpowiedzi w sprawie „neosędziów".** Art. 239 jest szkicem i punktem otwartym.
+  Każdy wariant ma poważny koszt — wyłożony w uzasadnieniu.
+- **Nie jest kompletny.** Artykuły przeniesione bez zmian są w wersji 0.1 oznaczone zbiorczo,
+  a nie rozpisane. To zadanie na 0.2.
+- **Nie ma zaplecza prawniczego.** Draft powstał jako punkt wyjścia. Wymaga przeglądu przez
+  konstytucjonalistów, legislatorów i praktyków. Jeśli jesteś jednym z nich —
+  [tędy](../CONTRIBUTING.md).
+
+---
+
+## Jak się włączyć
+
+Nie musisz znać gita ani być prawnikiem.
+
+| Chcę… | Zrób to |
+|---|---|
+| zaproponować zmianę artykułu | [otwórz issue „Propozycja zmiany"](../../../issues/new?template=change-proposal.yml) |
+| zgłosić patologię obecnego prawa | [issue „Problem prawa"](../../../issues/new?template=problem-in-the-law.yml) |
+| wskazać sprzeczność między ustawami | [issue „Sprzeczność w prawie"](../../../issues/new?template=conflict-of-laws.yml) |
+| poprawić błąd w mapie prawa | [issue „Błąd w mapie"](../../../issues/new?template=map-error.yml) |
+| zgłosić błąd w tłumaczeniu | [issue „Błąd w tłumaczeniu"](../../../issues/new?template=translation-error.yml) |
+| po prostu podyskutować | [Discussions](../../../discussions) |
+| wnieść gotowy tekst | [pull request](../CONTRIBUTING.md) |
+
+Zasady dyskusji, kryteria oceny propozycji i sposób rozstrzygania sporów:
+[GOVERNANCE.md](../GOVERNANCE.md#criteria-for-assessing-proposals).
+
+---
+
+## Źródła danych
+
+- [API ELI Kancelarii Sejmu](https://api.sejm.gov.pl/eli) — zasób i status wszystkich aktów Dziennika Ustaw
+- [ISAP](https://isap.sejm.gov.pl) — teksty aktów
+- [Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r.](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970780483) — Dz.U. 1997 nr 78 poz. 483
+- Grant Thornton, [Barometr Prawa](https://grantthornton.pl/publikacja/barometr-prawa-edycja-11/) — jakość legislacji
+
+## Licencja
+
+Treść: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Kod w `tools/`: MIT.
+Korzystaj, przerabiaj, spieraj się.

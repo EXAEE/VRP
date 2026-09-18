@@ -1,0 +1,135 @@
+name: Change proposal
+description: A change to the wording of an article, a new article, or the removal of an existing one
+title: "[art. XXX] "
+labels: ["proposal", "for-discussion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You do not need to be a lawyer. You need to be able to say **what is wrong and what you propose instead**.
+
+        Every proposal is put through the [five tests in GOVERNANCE.md](https://github.com/EXAEE/VRP/blob/fifth-commonwealth/GOVERNANCE.md#criteria-for-assessing-proposals).
+        The fields below correspond to those tests — fill in as much as you can.
+
+        The binding text of this repository is the English one. You may write in Polish,
+        Ukrainian, Belarusian or Romanian; the proposal will be answered in the language you
+        used, and carried into the English text if it is adopted.
+
+  - type: input
+    id: article
+    attributes:
+      label: Which article this concerns
+      placeholder: "e.g. Art. 194(2), or: a new article in Chapter III"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of change
+      options:
+        - Change of wording
+        - Addition of a new article
+        - Removal of an article
+        - Move to another chapter
+    validations:
+      required: true
+
+  - type: dropdown
+    id: document
+    attributes:
+      label: Which document
+      options:
+        - CONSTITUTION.md — the draft for Poland (v0.1)
+        - commonwealth/CONSTITUTION.md — the four-state draft (0.2)
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem this solves
+      description: |
+        A concrete situation, not a general impression.
+        Bad: "the provision is imprecise".
+        Good: "the provision sets no time limit, so the authority can delay indefinitely — as in 2015–2018".
+    validations:
+      required: true
+
+  - type: textarea
+    id: wording
+    attributes:
+      label: Proposed wording
+      description: The full text of the provision, as it is to read in the draft.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: ifleft
+    attributes:
+      label: What happens if we leave it as it is
+      description: A concrete scenario. If nothing bad happens, the change may not be needed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: enforceability
+    attributes:
+      label: "Enforceability test: who, by when, what if not"
+      description: A provision that cannot be breached is an ornament.
+      placeholder: |
+        Who:
+        By when:
+        Consequence of failure:
+    validations:
+      required: true
+
+  - type: textarea
+    id: hostilemajority
+    attributes:
+      label: "Hostile majority test"
+      description: |
+        Imagine this provision being applied by a government you are afraid of. What do they get out of it?
+        For a provision on the structure of the state this is the only test that means anything.
+    validations:
+      required: true
+
+  - type: textarea
+    id: necessity
+    attributes:
+      label: "Necessity test: why can this not be in a statute?"
+      description: "The strongest argument: \"because it was already broken by statute in year X\". Give the example if you have one."
+    validations:
+      required: true
+
+  - type: textarea
+    id: sideeffects
+    attributes:
+      label: "Side effects test: what else does this provision make possible?"
+      description: Name at least one unintended use and explain why it is acceptable.
+    validations:
+      required: true
+
+  - type: textarea
+    id: against
+    attributes:
+      label: The strongest argument AGAINST your own proposal
+      description: |
+        Mandatory. A proposal without this section will not be considered — not because it is bad,
+        but because it has not been thought through.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: References
+      description: The 1997 Constitution, statutes (ISAP links), case law of the Constitutional Tribunal, Supreme Court, Supreme Administrative Court, ECtHR, CJEU.
+
+  - type: input
+    id: conflict
+    attributes:
+      label: Conflict of interest
+      description: Does this change affect your professional or financial position? It does not disqualify you — it has to be disclosed.
+      placeholder: "none / I am a judge / I run a business in sector X"

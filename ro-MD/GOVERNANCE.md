@@ -1,12 +1,12 @@
 # Cum se iau deciziile
 
-> **TRADUCERE DE LUCRU, NEOFICIALĂ.** Forță obligatorie are exclusiv textul polonez
-> ([`GOVERNANCE.md`](../GOVERNANCE.md)). Această traducere a fost realizată automat, cu ajutorul unui
-> model lingvistic, și **nu a fost verificată de un traducător autorizat**. În caz de
-> neconcordanță între acest text și originalul polonez, prevalează originalul polonez.
+> **TRADUCERE NEOFICIALĂ, PENTRU INFORMARE. Forță obligatorie are textul englez**
+> ([`GOVERNANCE.md`](../GOVERNANCE.md)). În caz de orice neconcordanță, prevalează textul englez.
+> Traducerea a fost realizată automat, cu ajutorul unui model lingvistic, și **nu a fost
+> verificată de un traducător autorizat**. Versiunile română, polonă, ucraineană și
+> belarusă au același statut: toate sunt traduceri.
 >
 > Ați găsit o greșeală de traducere? Deschideți un issue: <https://github.com/EXAEE/VRP/issues>
-> Ramura `VCWROEU`, stare la 17 septembrie 2026.
 
 Un proiect de constituție ai cărui autori nu sunt în stare să descrie propriul proces decizional nu merită încredere. Acest document îl descrie pe al nostru.
 
@@ -67,7 +67,7 @@ Ce decurge de aici:
 
 - **deciziile sunt motivate public** — respingerea unei propuneri primește un comentariu cu indicarea testului pe care l-a picat și a motivului;
 - **discuția este publică și nu poate fi ștearsă** — issue-urile și comentariile rămân, inclusiv cele pierdute;
-- **dezacordul se consemnează în text** — dacă cineva a formulat un argument serios împotriva soluției adoptate, acesta ajunge în `UZASADNIENIE.md`, la secțiunea „argumente contra”, și nu dispare.
+- **dezacordul se consemnează în text** — dacă cineva a formulat un argument serios împotriva soluției adoptate, acesta ajunge în `RATIONALE.md`, la secțiunea „argumente contra”, și nu dispare.
 
 **Pe termen lung** (de la versiunea 1.0, dacă proiectul apucă): deciziile de fond sunt luate de o echipă redacțională alcătuită din persoane cu o contribuție documentată, prin vot, cu proces-verbal public. Regulile vor fi adăugate atunci când va fi cine să fie adunat.
 
@@ -81,11 +81,11 @@ Pentru fiecare modificare adoptată rămâne:
 |---|---|
 | cine a depus-o și când | issue |
 | care au fost argumentele pentru și contra | comentariile de sub issue |
-| de ce s-a adoptat această redactare | `UZASADNIENIE.md` |
+| de ce s-a adoptat această redactare | `RATIONALE.md` |
 | cine și când a introdus-o în text | istoricul git |
 | în care versiune a apărut | tag + changelog |
 
-Este aceeași amprentă legislativă pe care proiectul o cere de la stat în [art. 94i](KONSTYTUCJA.md).
+Este aceeași amprentă legislativă pe care proiectul o cere de la stat în [art. 94i](CONSTITUTION.md).
 
 ---
 

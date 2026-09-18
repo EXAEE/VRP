@@ -1,152 +1,178 @@
-# VCWROEU — o tej gałęzi
+# VCWROEU — about this branch
 
-**V Rzeczpospolita Wspólna** *(Vth Commonwealth Republic of the EU)* — koncepcja
-wspólnoty cyfrowej Polski, Ukrainy, Białorusi i Mołdawii, otwarta do dyskusji.
+**The Fifth Commonwealth Republic** *(Vth Commonwealth Republic of the EU)* — a concept
+of a digital community of Poland, Ukraine, Belarus and Moldova, open for discussion.
 
-Ta gałąź nie zmienia ani jednego przepisu projektu konstytucji. Robi jedną
-rzecz: **udostępnia go w czterech językach** i stawia obok niego liczby
-o prawie czterech państw.
-
----
-
-## Czym ta gałąź JEST
-
-1. **Pełne tłumaczenie projektu** na ukraiński, białoruski i rumuński
-   (wariant Republiki Mołdawii) — konstytucja, uzasadnienie, rejestr problemów,
-   dokumenty projektu i szablony zgłoszeń. Razem ok. 20 300 słów na język.
-2. **Zestawienie zasobu prawa** czterech państw: [`prawo/POROWNANIE.md`](prawo/POROWNANIE.md)
-   plus surowe dane w plikach `prawo/statystyki-*.json`.
-3. **Zaproszenie do rozmowy** dla ludzi, którzy nie czytają po polsku.
-
-## Czym ta gałąź NIE JEST
-
-To trzeba powiedzieć wprost, bo nazwa brzmi poważniej, niż jest.
-
-- **To nie jest akt prawny.** Ani obowiązujący, ani projektowany przez
-  jakiekolwiek państwo. To tekst obywatelski w publicznym repozytorium.
-- **Nikt tu nie reprezentuje żadnego z czterech państw** ani ich obywateli.
-  Nie ma za tym mandatu, instytucji, partii ani rządu.
-- **To nie jest propozycja zniesienia niczyjej państwowości.** Projekt
-  konstytucji w tym repozytorium dotyczy **Rzeczypospolitej Polskiej** i tylko
-  jej. Tłumaczenia są tłumaczeniami polskiego projektu, a nie projektem
-  wspólnej konstytucji czterech państw — takiego tekstu tu nie ma.
-- **Tłumaczenia nie są wiążące.** Każdy plik zaczyna się od noty: wiążący jest
-  wyłącznie tekst polski. Przekład wykonano maszynowo, z pomocą modelu
-  językowego, bez weryfikacji przez tłumacza przysięgłego.
+This branch does not change a single provision of the draft constitution. It does one
+thing: **it makes it available in four languages** and places beside it the numbers
+on the law of four states.
 
 ---
 
-## Co stoi na przeszkodzie — lista, której nie da się pominąć
+## What this branch IS
 
-Dokument, który opisuje pomysł bez przeszkód, jest ulotką, nie dokumentem.
+1. **A full translation of the draft** into Ukrainian, Belarusian and Romanian
+   (the Republic of Moldova variant) — the constitution, the rationale, the problem register,
+   the project documents and the submission templates. Together about 20,300 words per language.
+2. **A comparison of the stock of law** of the four states: [`prawo/COMPARISON.md`](prawo/COMPARISON.md)
+   plus raw data in the files `prawo/statystyki-*.json`.
+3. **An invitation to a conversation** for people who do not read Polish.
 
-**Białoruś nie jest w Unii Europejskiej ani w NATO** i nie jest kandydatem do
-żadnej z tych organizacji. Od 2020 r. jest objęta sankcjami UE, a jej władze
-nie są przez Unię uznawane za demokratycznie wybrane. Każda konstrukcja
-obejmująca Białoruś jako członka UE i NATO jest dziś hipotezą o zmianie
-ustrojowej w Mińsku, a nie propozycją prawną.
+## What this branch is NOT
 
-**Ukraina i Mołdawia są kandydatami do UE**, nie członkami. Ukraina nie jest
-członkiem NATO. Terminy akcesji nie są przesądzone.
+This has to be said plainly, because the name sounds more serious than it is.
 
-**Traktaty UE nie przewidują kategorii „państwo cyfrowe"** ani członkostwa
-podmiotu powstałego z połączenia państw członkowskiego i niecz­łonkowskich.
-Połączenie państw to nie jest kwestia oprogramowania — to zmiana granic,
-obywatelstwa, waluty, armii i zobowiązań międzynarodowych każdego z czterech.
-
-**Konstytucja RP** dopuszcza przekazanie kompetencji organizacji
-międzynarodowej (art. 90), ale w trybie kwalifikowanej większości albo
-referendum — i nie przewiduje zniesienia państwa. Ten projekt tego nie zmienia
-i nie próbuje.
-
-**Cztery języki to nie jest wspólnota.** Wspólny tekst prawny wymagałby
-uzgodnienia systemów prawnych, które — jak pokazuje
-[`prawo/POROWNANIE.md`](prawo/POROWNANIE.md) — w trzech przypadkach na cztery
-nie potrafią nawet policzyć własnego zasobu.
-
-**Nazwa jest niepoprawna po angielsku.** „Fifth Commonwealth Republic of EU"
-nie jest poprawną konstrukcją — *commonwealth* i *republic* znaczą w tym
-zestawieniu to samo, a *of EU* wymagałoby rodzajnika. Skrót `VCWROEU` zostaje
-jako nazwa gałęzi, bo o nazwę gałęzi się nie spiera; gdyby pomysł kiedykolwiek
-wyszedł poza repozytorium, nazwa wymaga przepisania.
+- **This is not a legal act.** Neither one in force, nor one drafted by
+  any state. It is a civic text in a public repository.
+- **Nobody here represents any of the four states** or their citizens.
+  There is no mandate, institution, party or government behind it.
+- **This is not a proposal to abolish anyone's statehood.** The draft
+  constitution described in this file concerns **the Republic of Poland** and it
+  alone. A common constitutional text of the four states was written later, in the
+  `fifth-commonwealth` branch — see the note at the end of this file — and it too
+  abolishes no statehood: its own Art. 228(5) says so in terms.
+- **The translations are not binding.** Every file begins with a note to that effect.
+  When this branch was written the binding text was the Polish one; it is now the
+  English one, and Polish is a translation like the rest. The translations were made by
+  machine, with the help of a language model, without verification by a sworn translator.
 
 ---
 
-## Dlaczego mimo to warto to opublikować
+## What stands in the way — a list that cannot be skipped
 
-Bo **tłumaczenie ma wartość niezależną od idei, która je zamówiła**.
+A document that describes an idea without the obstacles is a leaflet, not a document.
 
-Projekt V Rzeczypospolitej jest w pierwszej kolejności diagnozą: 17 policzalnych
-patologii stanowienia prawa, z liczbami i źródłami
-([`REJESTR-PROBLEMOW.md`](REJESTR-PROBLEMOW.md)). Inflacja prawa, ustawy
-doklejane zamiast pisanych, vacatio legis jako fikcja, wrzutki, konsultacje na
-niby, trybunał do przechwycenia — **żaden z tych problemów nie jest polską
-specjalnością**. Ukraiński, białoruski i mołdawski czytelnik rozpozna większość
-z nich u siebie, a rozwiązania z rozdziału III projektu (ślad legislacyjny,
-bilans obciążeń regulacyjnych, obowiązkowy tekst ujednolicony) są przenośne
-bez żadnej wspólnoty państwowej.
+**Belarus is not in the European Union or in NATO** and is not a candidate for
+either of those organisations. Since 2020 it has been covered by EU sanctions, and its authorities
+are not recognised by the Union as democratically elected. Every construction
+including Belarus as a member of the EU and NATO is today a hypothesis about a change of
+regime in Minsk, and not a legal proposal.
 
-Do tego samo zestawienie liczb dało wynik, którego nie było w planie:
-**trzy z czterech rejestrów nie potrafią odpowiedzieć, ile prawa obowiązuje**,
-a dwa utrudniają policzenie tego z zewnątrz. To jest fakt wart opublikowania
-niezależnie od wszystkiego innego.
+**Ukraine and Moldova are candidates for the EU**, not members. Ukraine is not
+a member of NATO. The dates of accession are not settled.
+
+**The EU treaties do not provide for a category of "digital state"** or for membership
+of an entity formed from the merger of a member state and non-member states.
+Merging states is not a matter of software — it is a change of borders,
+citizenship, currency, armies and international obligations of each of the four.
+
+**The Constitution of the Republic of Poland** permits competences to be transferred to an
+international organisation (Art. 90), but by way of a qualified majority or a
+referendum — and it does not provide for the abolition of the state. This draft does not change that
+and does not try to.
+
+**Four languages are not a community.** A common legal text would require
+the alignment of legal systems which — as
+[`prawo/COMPARISON.md`](prawo/COMPARISON.md) shows — in three cases out of four
+cannot even count their own stock of law.
+
+**The name is incorrect in English.** "Fifth Commonwealth Republic of EU"
+is not a correct construction — *commonwealth* and *republic* mean, in this
+combination, the same thing, and *of EU* would require an article. The abbreviation `VCWROEU` stays
+as the name of the branch, because one does not argue about the name of a branch; if the idea were ever
+to go beyond the repository, the name would need rewriting.
 
 ---
 
-## Dlaczego „rumuński", a nie „mołdawski"
+## Why it is worth publishing nonetheless
 
-Bo tak ten język nazywa dziś prawo Republiki Mołdawii.
+Because **a translation has a value independent of the idea that commissioned it**.
 
-- **Hotărârea Curții Constituționale nr. 36 z 5.12.2013** (MO Nr. 304-310
-  art. 51 z 27.12.2013) orzekła, że Deklaracja Niepodległości z 27 sierpnia
-  1991 r. stanowi pierwotny tekst konstytucyjny i przeważa nad tekstem
-  Konstytucji w razie rozbieżności. Deklaracja mówi o *limba română*.
-- **Legea nr. 52 z 16.03.2023** (MO Nr. 97-99 art. 150 z 24.03.2023) zastąpiła
-  w całym ustawodawstwie wyrazy *„limba moldovenească"* wyrazami
-  *„limba română"*.
-- **Hotărârea Curții Constituționale nr. 8 z 11.03.2024** utrzymała tę zmianę.
+The Fifth Republic project is in the first place a diagnosis: 17 countable
+pathologies of law-making, with numbers and sources
+([`PROBLEM-REGISTER.md`](PROBLEM-REGISTER.md)). Inflation of law, statutes
+glued on instead of written, vacatio legis as a fiction, riders, sham
+consultation, a tribunal open to capture — **none of these problems is a Polish
+speciality**. The Ukrainian, Belarusian and Moldovan reader will recognise most
+of them at home, and the solutions from Chapter III of the draft (the legislative footprint,
+the balance of regulatory burdens, the obligatory consolidated text) are portable
+without any community of states.
 
-Art. 13 ust. 1 Konstytucji Republiki Mołdawii brzmi dziś:
-*„Limba de stat a Republicii Moldova este limba română, funcționând pe baza
+On top of that, the mere compilation of the numbers produced a result that was not in the plan:
+**three of the four registers cannot answer how much law is in force**,
+and two make it difficult to count it from the outside. That is a fact worth publishing
+independently of everything else.
+
+---
+
+## Why "Romanian" and not "Moldovan"
+
+Because that is what the law of the Republic of Moldova calls this language today.
+
+- **Hotărârea Curții Constituționale No. 36 of 5.12.2013** (MO No. 304-310
+  art. 51 of 27.12.2013) held that the Declaration of Independence of 27 August
+  1991 constitutes the original constitutional text and prevails over the text of the
+  Constitution in the event of divergence. The Declaration speaks of *limba română*.
+- **Legea No. 52 of 16.03.2023** (MO No. 97-99 art. 150 of 24.03.2023) replaced
+  throughout the legislation the words *"limba moldovenească"* with the words
+  *"limba română"*.
+- **Hotărârea Curții Constituționale No. 8 of 11.03.2024** upheld that change.
+
+Art. 13(1) of the Constitution of the Republic of Moldova now reads:
+*"Limba de stat a Republicii Moldova este limba română, funcționând pe baza
 grafiei latine."*
 
-Nazwanie katalogu „mołdawskim" byłoby w Mołdawii odczytane jako opowiedzenie
-się w sporze politycznym. Katalog nazywa się więc `ro-MD`.
+Calling the directory "Moldovan" would be read in Moldova as taking a side
+in a political dispute. The directory is therefore called `ro-MD`.
 
 ---
 
-## Zawartość gałęzi
+## Contents of the branch
 
 ```
-uk/      — українська: KONSTYTUCJA, UZASADNIENIE, REJESTR-PROBLEMOW,
-           README, GOVERNANCE, CONTRIBUTING, szablony/ (5 plików)
-be/      — беларуская: jw.
-ro-MD/   — română (Republica Moldova): jw.
+pl/      — polski:      CONSTITUTION, RATIONALE, PROBLEM-REGISTER, COMPARISON,
+           README, GOVERNANCE, CONTRIBUTING, VCWROEU, templates/ (5 files)
+uk/      — українська:  as above.
+be/      — беларуская:  as above.
+ro-MD/   — română (Republica Moldova): as above.
 
-prawo/POROWNANIE.md      — zasób prawa czterech państw w liczbach
-prawo/statystyki-ua.json — dane surowe, Ukraina
-prawo/statystyki-by.json — dane surowe, Białoruś
-prawo/statystyki-md.json — dane surowe, Mołdawia
+prawo/COMPARISON.md      — the stock of law of the four states in numbers
+prawo/statystyki-ua.json — raw data, Ukraine
+prawo/statystyki-by.json — raw data, Belarus
+prawo/statystyki-md.json — raw data, Moldova
 ```
 
-Nazwy plików w katalogach językowych są **takie same jak polskie oryginały** —
-żeby dało się je zestawić linia po linii i żeby odnośniki między dokumentami
-działały wewnątrz każdego języka.
+The file names in the language directories are **the same in every language** — so that the
+versions can be set side by side line by line and so that the links between documents work
+within each language.
 
-Polskie pliki w korzeniu repozytorium **nie zostały zmienione**.
+**Two things in this section have changed since the branch was written.** The Polish files
+were at the root of the repository and are now in `pl/`, because English became the binding
+text. And the file names were the Polish ones; they are now the English ones, for the same
+reason.
 
-## Czego w tej gałęzi nie ma
+## What is not in this branch
 
-- **Tłumaczeń polskiego prawa.** `prawo/MAPA-PRAWA.md` i `prawo/dziedziny/*`
-  zostają po polsku — to wykaz 20 446 polskich aktów, bezużyteczny poza
-  polskim kontekstem i niemożliwy do rzetelnego przełożenia bez odpowiedników
-  w tamtych systemach.
-- **Wspólnego tekstu konstytucyjnego czterech państw.** Nie istnieje i ta gałąź
-  go nie tworzy.
-- **Weryfikacji tłumaczeń przez native speakerów.** Potrzebna. Zgłoszenia:
+- **Translations of Polish law.** `prawo/MAPA-PRAWA.md` and `prawo/dziedziny/*`
+  remain in Polish — it is a list of 20,446 Polish acts, useless outside the
+  Polish context and impossible to translate reliably without equivalents
+  in those systems.
+- **A common constitutional text of the four states.** It did not exist when this branch
+  was written, and this branch did not create it. It exists now: the `fifth-commonwealth`
+  branch holds [`commonwealth/CONSTITUTION.md`](commonwealth/CONSTITUTION.md), draft 0.2,
+  240 articles in 14 Titles, with its own rationale, its own register of open defects and
+  translations into the four languages. This sentence is left standing, corrected rather
+  than deleted, because a document that quietly edits out its own denials is worth less
+  than one that shows where it was overtaken.
+- **Verification of the translations by native speakers.** Needed. Submissions:
   <https://github.com/EXAEE/VRP/issues>
 
 ---
 
-*Gałąź `VCWROEU`, stan na 17 września 2026 r.
-Projekt obywatelski, bez afiliacji instytucjonalnej.*
+---
+
+## What happened to this branch afterwards
+
+`VCWROEU` was the translation branch. The work it carried was taken further in
+**`fifth-commonwealth`**, which is now the default branch of the repository and contains:
+
+- everything described above,
+- `commonwealth/` — the merged constitution of the four states, draft 0.2, in English with
+  four translations and a register of its open defects,
+- English as the binding text of the whole repository, with Polish moved to `pl/`.
+
+The branch name `VCWROEU` is kept because one does not argue about the name of a branch. The
+English name it stands for is still wrong, for the reason given above.
+
+*Branch `VCWROEU`, as at 17 September 2026; this file updated on the
+`fifth-commonwealth` branch. A civic project, without institutional affiliation.*

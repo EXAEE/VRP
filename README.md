@@ -1,117 +1,131 @@
-# V Rzeczpospolita — Konstytucja
+# The V RP draft — a civic Constitution of the Republic of Poland
 
-Otwarty, obywatelski projekt nowej Konstytucji Rzeczypospolitej Polskiej wraz z **mapą całego obowiązującego prawa** i narzędziami do zgłaszania zmian.
+An open civic draft of a new Constitution for Poland, with a **machine-built map of every
+statute in force** and the tools to propose changes to either.
 
-> **Status: wersja 0.1, pierwszy draft.** Nic tu nie jest ustalone. Ten projekt nie ma
-> zaplecza politycznego, nie reprezentuje żadnej partii i nie został przez nikogo przyjęty.
-> To punkt wyjścia do rozmowy, nie jej podsumowanie.
+> **Status: version 0.1, first draft.** Nothing here is settled. This project has no
+> political backing, represents no party, and has been adopted by nobody. It is a place to
+> start an argument from, not the end of one.
 
 ---
 
-## 🌍 Tłumaczenia — Переклади · Пераклады · Traduceri
+## Language
 
-Cały projekt (bez wykazu polskiego prawa) jest dostępny w trzech językach:
+**English is the binding text of this repository.** Polish, Ukrainian, Belarusian and
+Romanian are translations and have the same status as one another; where any of them
+diverges from the English, the English prevails.
 
-| Język | Katalog | Konstytucja | Uzasadnienie | Rejestr problemów |
+That was not always so. Until version 0.1 the binding text was Polish and everything else
+was a translation of it. The change was made when the four-state draft in
+[`commonwealth/`](commonwealth/) made English its authentic language, and keeping two
+regimes in one repository would have meant that "binding" meant different things on
+different pages.
+
+It has a cost worth stating plainly: **this is a draft constitution for Poland, and its
+binding text is not in Polish.** The Polish version is a translation like the others. If
+that is the wrong call, it is the kind of wrong call that should be argued about in an
+issue rather than discovered later in a footnote.
+
+| Language | Directory | Constitution | Rationale | Problem register |
 |---|---|---|---|---|
-| 🇺🇦 **Українська** | [`uk/`](uk/) | [Конституція](uk/KONSTYTUCJA.md) | [Обґрунтування](uk/UZASADNIENIE.md) | [Реєстр проблем](uk/REJESTR-PROBLEMOW.md) |
-| 🇧🇾 **Беларуская** | [`be/`](be/) | [Канстытуцыя](be/KONSTYTUCJA.md) | [Абґрунтаванне](be/UZASADNIENIE.md) | [Рэестр праблем](be/REJESTR-PROBLEMOW.md) |
-| 🇲🇩 **Română (MD)** | [`ro-MD/`](ro-MD/) | [Constituția](ro-MD/KONSTYTUCJA.md) | [Justificarea](ro-MD/UZASADNIENIE.md) | [Registrul problemelor](ro-MD/REJESTR-PROBLEMOW.md) |
+| 🇬🇧 **English** *(binding)* | — | [CONSTITUTION.md](CONSTITUTION.md) | [RATIONALE.md](RATIONALE.md) | [PROBLEM-REGISTER.md](PROBLEM-REGISTER.md) |
+| 🇵🇱 Polski | [`pl/`](pl/) | [Konstytucja](pl/CONSTITUTION.md) | [Uzasadnienie](pl/RATIONALE.md) | [Rejestr problemów](pl/PROBLEM-REGISTER.md) |
+| 🇺🇦 Українська | [`uk/`](uk/) | [Конституція](uk/CONSTITUTION.md) | [Обґрунтування](uk/RATIONALE.md) | [Реєстр проблем](uk/PROBLEM-REGISTER.md) |
+| 🇧🇾 Беларуская | [`be/`](be/) | [Канстытуцыя](be/CONSTITUTION.md) | [Абгрунтаванне](be/RATIONALE.md) | [Рэестр праблем](be/PROBLEM-REGISTER.md) |
+| 🇲🇩 Română (MD) | [`ro-MD/`](ro-MD/) | [Constituția](ro-MD/CONSTITUTION.md) | [Justificarea](ro-MD/RATIONALE.md) | [Registrul problemelor](ro-MD/PROBLEM-REGISTER.md) |
 
-W każdym katalogu są też `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md` i wszystkie
-szablony zgłoszeń.
+Each language directory also holds `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`,
+`VCWROEU.md`, `COMPARISON.md` and the full set of submission templates.
 
-> **Wiążący jest wyłącznie tekst polski.** Tłumaczenia wykonano maszynowo, z pomocą
-> modelu językowego, i **nie były weryfikowane przez tłumacza przysięgłego**.
-> Każdy plik zaczyna się od takiej noty. Błędy w przekładzie zgłaszaj przez
-> [issues](https://github.com/EXAEE/VRP/issues) — weryfikacja przez native speakerów
-> jest potrzebna i mile widziana.
+**No translation here has been checked by a sworn translator.** They were produced with a
+language model and verified mechanically — article counts, source markers, and a digit-by-digit
+comparison against the original that catches a dropped article or a renumbered
+cross-reference, but cannot catch a wrong word. Review by native speakers is needed and
+welcome; open an [issue](https://github.com/EXAEE/VRP/issues).
 
-Dlaczego katalog nazywa się `ro-MD`, a nie „mołdawski": od 2023 r. językiem państwowym
-Republiki Mołdawii jest — zgodnie z jej własną ustawą i orzeczeniem Trybunału
-Konstytucyjnego — **limba română**. Szczegóły i sygnatury: [`VCWROEU.md`](VCWROEU.md).
+Two things stay Polish on purpose. **[`prawo/MAPA-PRAWA.md`](prawo/MAPA-PRAWA.md)** lists
+3,647 Polish statutes by their official titles — translating the title of an act would make
+it impossible to find the act. And the directory names `prawo/` and the Polish case
+signatures (`K 47/15`, `Dz.U. 1997 nr 78 poz. 483`) are how these things are cited
+everywhere they can be looked up. That is a decision, not an oversight.
 
-### Prawo czterech państw w liczbach
-
-[`prawo/POROWNANIE.md`](prawo/POROWNANIE.md) zestawia zasób prawa Polski, Ukrainy,
-Białorusi i Mołdawii. Główny wniosek nie jest taki, jakiego się spodziewaliśmy:
-**trzy z czterech rejestrów nie potrafią odpowiedzieć, ile prawa u nich obowiązuje**,
-a dwa utrudniają policzenie tego z zewnątrz. Surowe dane: `prawo/statystyki-*.json`.
-
-Kontekst tej gałęzi — razem z listą tego, co stoi na przeszkodzie idei, która ją
-zamówiła: [**VCWROEU.md**](VCWROEU.md).
+Why the directory is called `ro-MD` and not "Moldovan": since 2023 the state language of the
+Republic of Moldova is, by its own statute and by a ruling of its Constitutional Court,
+**limba română**. Details and citations: [`VCWROEU.md`](VCWROEU.md).
 
 ---
 
-## 🏛️ V Rzeczpospolita Wspólna — jedna konstytucja czterech państw
+## 🏛️ The Fifth Commonwealth — one constitution for four states
 
-Osobny dokument, **projekt 0.2**: konstytucje Polski, Ukrainy, Białorusi i Mołdawii
-oraz projekt obywatelski z tego repozytorium **złączone w jeden tekst** federacji
-parlamentarnej. 240 artykułów w 14 tytułach, przy każdym znacznik źródła.
+A separate document, **draft 0.2**: the constitutions of Poland, Ukraine, Belarus and
+Moldova, together with the civic draft in this repository, **merged into a single text** of
+a parliamentary federation. 240 articles in 14 Titles, each carrying a marker naming its
+source.
 
 | | |
 |---|---|
-| **Katalog** | [`commonwealth/`](commonwealth/) |
-| **Tekst wiążący** | [angielski](commonwealth/CONSTITUTION.md) — tak stanowi art. 240 ust. 5 samego projektu |
-| **Uzasadnienie** | [RATIONALE.md](commonwealth/RATIONALE.md) |
-| **Wady wciąż otwarte** | [DEFECTS.md](commonwealth/DEFECTS.md) |
-| **Tłumaczenia** | [🇵🇱](commonwealth/pl/CONSTITUTION.md) · [🇺🇦](commonwealth/uk/CONSTITUTION.md) · [🇧🇾](commonwealth/be/CONSTITUTION.md) · [🇲🇩](commonwealth/ro-MD/CONSTITUTION.md) |
+| **Directory** | [`commonwealth/`](commonwealth/) |
+| **Binding text** | [English](commonwealth/CONSTITUTION.md) — as Art. 240(5) of the draft itself provides |
+| **Rationale** | [RATIONALE.md](commonwealth/RATIONALE.md) |
+| **Defects still open** | [DEFECTS.md](commonwealth/DEFECTS.md) |
+| **Translations** | [🇵🇱](commonwealth/pl/CONSTITUTION.md) · [🇺🇦](commonwealth/uk/CONSTITUTION.md) · [🇧🇾](commonwealth/be/CONSTITUTION.md) · [🇲🇩](commonwealth/ro-MD/CONSTITUTION.md) |
 
-**To nie jest nowa wersja polskiego draftu.** [`KONSTYTUCJA.md`](KONSTYTUCJA.md)
-pozostaje tym, czym była — projektem konstytucji **dla Polski**, w wersji 0.1.
-Jest jednym z pięciu źródeł tamtego tekstu i nie zostaje przez niego zastąpiona.
-Numer 0.2 znaczy „drugi artefakt w tej linii pracy", a nie „następca".
+**It is not a new version of the Polish draft.** [`CONSTITUTION.md`](CONSTITUTION.md) remains
+what it was — a draft constitution **for Poland**, at version 0.1. It is one of the five
+sources of that other text and is not superseded by it. The number 0.2 means "the second
+artefact in this line of work", not "the successor".
 
-Z Białorusi wzięto **wyłącznie procedurę** — obowiązkowe pytanie sądu do Trybunału,
-kontrolę prewencyjną przed podpisem, prawo zwracania się do organów we własnym języku.
-Ideologia państwowa, kara śmierci, immunitet byłego prezydenta i organ ponad parlamentem
-zostały **wymienione z nazwy jako wykluczone** (art. 225 ust. 2 i RATIONALE.md).
-Przemilczenie byłoby tu nieuczciwe.
+From Belarus the Commonwealth draft takes **procedure only** — the obligatory judicial
+reference to the Constitutional Court, preventive review before signature, the right to
+address organs of state in one's own language. A state ideology, the death penalty, immunity
+for a former head of state and an organ standing above the parliament are **named, article by
+article, as excluded** (Art. 225(2) and the rationale). Saying nothing there would have been
+the dishonest option.
 
-Projekt **sam wypisuje w art. 239 cztery przeszkody, których żadnym sformułowaniem
-nie da się usunąć**: mołdawską neutralność z art. 11 ust. 2, ustawę 344/1994 o Gagauzji,
-ukraiński art. 157 ust. 2 (zakaz zmiany konstytucji w stanie wojennym) i białoruskie
-przepisy, które musiałyby najpierw zniknąć.
+The draft **names in Art. 239 four obstacles that no wording can remove**: Moldova's
+permanent neutrality, Gagauzia's Law 344/1994, Ukraine's bar on constitutional amendment
+under martial law, and the Belarusian provisions that would have to go first.
 
-> **Najcięższa wada draftu 0.2 — znaleziona przez tłumaczy, nie przez autorkę:**
-> art. 56 daje każdemu prawo zwrócenia się do Komisarza Praw, którego żaden tytuł
-> tej konstytucji nie powołuje. Pełna lista: [DEFECTS.md](commonwealth/DEFECTS.md).
+> The heaviest defect in draft 0.2 — found by a translator, not by the author: **Art. 56
+> gives everyone the right to apply to a Commissioner for Rights that no Title of that
+> constitution creates.** Full list: [DEFECTS.md](commonwealth/DEFECTS.md).
 
 ---
 
-## Co tu jest
+## What is here
 
-| Plik | Co zawiera |
+| File | What it contains |
 |---|---|
-| [**KONSTYTUCJA.md**](KONSTYTUCJA.md) | Draft konstytucji. 13 rozdziałów, każdy artykuł oznaczony względem tekstu z 1997 r. |
-| [**REJESTR-PROBLEMOW.md**](REJESTR-PROBLEMOW.md) | 17 policzalnych patologii obecnego prawa — z liczbami, źródłami i wskazaniem przepisu, który je naprawia |
-| [**UZASADNIENIE.md**](UZASADNIENIE.md) | Dlaczego każda zmiana wygląda tak, a nie inaczej. Także: co jest sporne i jakie są warianty |
-| [**prawo/MAPA-PRAWA.md**](prawo/MAPA-PRAWA.md) | Wykaz **wszystkich 3 647 obowiązujących ustaw** z linkami do ISAP i tekstów urzędowych |
-| [**CONTRIBUTING.md**](CONTRIBUTING.md) | Jak zgłosić zmianę — krok po kroku, także jeśli nie jesteś prawnikiem ani nie znasz gita |
-| [**GOVERNANCE.md**](GOVERNANCE.md) | Jak zapadają decyzje. Kto rozstrzyga spór i na jakiej podstawie |
-| [**szablony/**](szablony) | Gotowe wzory: propozycja zmiany, ocena skutków regulacji, zgłoszenie sprzeczności w prawie |
-| [**tools/**](tools) | Skrypty pobierające i przetwarzające dane z API Sejmu |
+| [**CONSTITUTION.md**](CONSTITUTION.md) | The draft. 13 chapters; every article marked against the 1997 text |
+| [**PROBLEM-REGISTER.md**](PROBLEM-REGISTER.md) | 17 countable pathologies of current law — with figures, sources, and the provision that fixes each |
+| [**RATIONALE.md**](RATIONALE.md) | Why each change reads as it does. Also: what is disputed, and what the options are |
+| [**prawo/MAPA-PRAWA.md**](prawo/MAPA-PRAWA.md) | All **3,647 statutes in force**, with links to ISAP and to the official texts |
+| [**prawo/COMPARISON.md**](prawo/COMPARISON.md) | The stock of law in Poland, Ukraine, Belarus and Moldova, side by side |
+| [**CONTRIBUTING.md**](CONTRIBUTING.md) | How to propose a change — step by step, including if you are not a lawyer and do not know git |
+| [**GOVERNANCE.md**](GOVERNANCE.md) | How decisions are made. Who settles a dispute, and on what basis |
+| [**templates/**](templates) | Ready forms: amendment proposal, regulatory impact assessment, report of a conflict of laws |
+| [**tools/**](tools) | Scripts that fetch and process data from the Sejm's API |
 
 ---
 
-## Skala problemu w jednej tabeli
+## The scale of the problem, in one table
 
-Dane pobrane maszynowo z [API ELI Kancelarii Sejmu](https://api.sejm.gov.pl/eli), stan sierpień 2026:
+Fetched from the [Sejm Chancellery's ELI API](https://api.sejm.gov.pl/eli), as at August 2026:
 
 | | |
 |---|---:|
-| Pozycji ogłoszonych w Dzienniku Ustaw od 1918 r. | **97 667** |
-| Aktów pozostających w mocy | **20 446** |
-| Obowiązujących ustaw | **3 647** |
-| → z tego ustaw merytorycznych | **1 170** |
-| → z tego **samych nowelizacji** | **2 477** |
-| Obowiązujących rozporządzeń | **10 982** |
-| Ustaw merytorycznych sprzed 1990 r. wciąż w mocy | **128** |
+| Items published in the Journal of Laws since 1918 | **97,667** |
+| Acts remaining in force | **20,446** |
+| Statutes in force | **3,647** |
+| → of which substantive statutes | **1,170** |
+| → of which **amending statutes only** | **2,477** |
+| Regulations in force | **10,982** |
+| Substantive statutes from before 1990 still in force | **128** |
 
-**Na jedną ustawę merytoryczną przypada 2,1 obowiązującej ustawy nowelizującej.**
-Prawa się w Polsce nie pisze — dokleja się je do istniejącego, aż przestaje być czytelne.
+**For every substantive statute there are 2.1 amending statutes in force.**
+Law in Poland is not written; it is bolted onto what is there until it stops being legible.
 
-Sprawdź sam:
+Check it yourself:
 ```bash
 python3 tools/pobierz_ustawy.py    # ~2 min
 python3 tools/generuj_mape.py
@@ -119,58 +133,78 @@ python3 tools/generuj_mape.py
 
 ---
 
-## Główne założenia draftu 0.1
+## What version 0.1 proposes
 
-Wariant **„naprawa 1997"** — zostaje ustrój parlamentarno-gabinetowy, dochodzą twarde bezpieczniki:
+The **"repair 1997"** option — the parliamentary-cabinet system stays; hard safeguards arrive:
 
-1. **Instytucje odporne na przechwycenie.** Trybunał Konstytucyjny wybierany większością 3/5, z rotacją 1/3 składu co 3 lata i kadencją 9 lat bez reelekcji. Jedna większość parlamentarna nie obsadzi trybunału.
-2. **KRS wraca do sędziów.** 15 sędziowskich członków wybieranych przez sędziów, w wyborach bezpośrednich, z konstytucyjnie zagwarantowaną większością w Radzie.
-3. **Prokuratura odcięta od polityki.** Konstytucjonalizacja, bezwzględny zakaz łączenia funkcji Prokuratora Generalnego z jakąkolwiek funkcją polityczną, zakaz poleceń w sprawach indywidualnych.
-4. **Koniec „prerogatywy jako blokady".** Twarde terminy na powołanie sędziego (30 dni) i przyjęcie ślubowania (7 dni). Bezskuteczny upływ = skutek następuje z mocy prawa.
-5. **Publikacja z mocy prawa.** Wyrok TK i każdy akt normatywny ogłasza się w 3 dni, bez czyjejkolwiek zgody. Nieogłoszony w terminie uważa się za ogłoszony.
-6. **Konstytucyjna dyscyplina legislacyjna** — nowy rozdział III: minimalne vacatio legis, zakaz wrzutek, zakaz ustaw zbiorczych, obowiązkowe teksty ujednolicone, ślad legislacyjny, przegląd każdej ustawy co 10 lat, bilans obciążeń regulacyjnych.
-7. **Nowe prawo: prawo do zrozumiałego prawa** (art. 61a). Nikt nie musi kupować dostępu do treści prawa, które go wiąże.
+1. **Institutions resistant to capture.** A Constitutional Tribunal elected by a three-fifths
+   majority, one third of the bench rotating every 3 years, a 9-year term with no re-election.
+   One parliamentary majority cannot staff the Tribunal.
+2. **The National Council of the Judiciary returns to the judges.** Its 15 judicial members
+   elected by judges, in direct elections, with a constitutionally guaranteed majority on the
+   Council.
+3. **The prosecution service cut off from politics.** Constitutionalised; an absolute bar on
+   the Prosecutor General holding any political office; no instructions in individual cases.
+4. **The end of "prerogative as a blockade".** Hard deadlines for appointing a judge (30 days)
+   and for receiving the oath of office (7 days). Expiry without action means the effect
+   follows by operation of law.
+5. **Publication by operation of law.** A Tribunal judgment and every normative act are
+   published within 3 days, with nobody's consent required. What is not published in time is
+   deemed published.
+6. **Constitutional discipline in law-making** — a new Chapter III: minimum vacatio legis, a
+   ban on riders, a ban on omnibus statutes, mandatory consolidated texts, a legislative
+   footprint, a review of every statute every 10 years, a balance of regulatory burden.
+7. **A new right: the right to law one can understand** (Art. 61a). Nobody should have to buy
+   access to the content of the law that binds them.
 
-Pełne uzasadnienie: [UZASADNIENIE.md](UZASADNIENIE.md).
+Full reasoning: [RATIONALE.md](RATIONALE.md).
 
 ---
 
-## Czego ten projekt nie robi
+## What this project does not do
 
-Uczciwie, żeby nie było nieporozumień:
+Stated plainly, so there is no misunderstanding:
 
-- **Nie rozstrzyga sporów światopoglądowych.** Art. 18 przeniesiony bez zmian nie dlatego, że to rozstrzygnięcie, tylko dlatego, że draft nie ma mandatu, żeby rozstrzygać za uczestników. Warianty są opisane, wybór należy do dyskusji.
-- **Nie ma rozwiązania problemu neosędziów.** Art. 239 jest szkicem i punktem otwartym. Każdy wariant ma poważny koszt — opisane w uzasadnieniu.
-- **Nie jest kompletny.** Artykuły przeniesione bez zmian są w wersji 0.1 oznaczone zbiorczo, nie rozpisane. To zadanie na 0.2.
-- **Nie ma zaplecza prawniczego.** Draft powstał jako punkt wyjścia. Wymaga przejrzenia przez konstytucjonalistów, legislatorów i praktyków. Jeśli nim jesteś — [tędy](CONTRIBUTING.md).
+- **It does not settle questions of worldview.** Art. 18 is carried over unchanged not because
+  that is a resolution, but because the draft has no mandate to resolve it for the
+  participants. The options are described; the choice belongs to the discussion.
+- **It has no answer on the "neo-judges".** Art. 239 is an outline and an open point. Every
+  option carries a serious cost — set out in the rationale.
+- **It is not complete.** Articles carried over unchanged are marked collectively in version
+  0.1, not written out. That is a task for 0.2.
+- **It has no legal backing.** The draft was written as a starting point. It needs review by
+  constitutional lawyers, legislative drafters and practitioners. If you are one of those —
+  [this way](CONTRIBUTING.md).
 
 ---
 
-## Jak się włączyć
+## How to take part
 
-Nie musisz umieć gita ani być prawnikiem.
+You do not need to know git, and you do not need to be a lawyer.
 
-| Chcę… | Zrób to |
+| I want to… | Do this |
 |---|---|
-| zaproponować zmianę artykułu | [otwórz issue „Propozycja zmiany"](../../issues/new?template=propozycja-zmiany.yml) |
-| zgłosić patologię obecnego prawa | [issue „Problem prawa"](../../issues/new?template=problem-prawa.yml) |
-| wskazać sprzeczność między ustawami | [issue „Sprzeczność w prawie"](../../issues/new?template=sprzecznosc.yml) |
-| poprawić błąd w mapie prawa | [issue „Błąd w mapie"](../../issues/new?template=blad-mapy.yml) |
-| po prostu podyskutować | [Discussions](../../discussions) |
-| wnieść gotowy tekst | [pull request](CONTRIBUTING.md#pull-requesty) |
+| propose a change to an article | [open a "Change proposal" issue](../../issues/new?template=change-proposal.yml) |
+| report a pathology of current law | ["Problem in the law" issue](../../issues/new?template=problem-in-the-law.yml) |
+| point to a conflict between statutes | ["Conflict of laws" issue](../../issues/new?template=conflict-of-laws.yml) |
+| fix an error in the map of the law | ["Error in the map" issue](../../issues/new?template=map-error.yml) |
+| report a translation error | ["Translation error" issue](../../issues/new?template=translation-error.yml) |
+| just discuss | [Discussions](../../discussions) |
+| bring finished text | [pull request](CONTRIBUTING.md) |
 
-Zasady dyskusji, kryteria oceny propozycji i sposób rozstrzygania sporów: [GOVERNANCE.md](GOVERNANCE.md).
+Rules of discussion, the criteria a proposal is assessed against, and how disputes are
+settled: [GOVERNANCE.md](GOVERNANCE.md#criteria-for-assessing-proposals).
 
 ---
 
-## Źródła danych
+## Sources of data
 
-- [API ELI Kancelarii Sejmu](https://api.sejm.gov.pl/eli) — zasób i status wszystkich aktów Dz.U.
-- [ISAP](https://isap.sejm.gov.pl) — teksty aktów prawnych
-- [Konstytucja RP z 2 kwietnia 1997 r.](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970780483) — Dz.U. 1997 nr 78 poz. 483
-- Grant Thornton, [Barometr Prawa](https://grantthornton.pl/publikacja/barometr-prawa-edycja-11/) — jakość legislacji
+- [ELI API of the Sejm Chancellery](https://api.sejm.gov.pl/eli) — the stock and status of every act in the Journal of Laws
+- [ISAP](https://isap.sejm.gov.pl) — the texts of the acts
+- [Constitution of the Republic of Poland of 2 April 1997](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970780483) — Dz.U. 1997 nr 78 poz. 483
+- Grant Thornton, [Barometr Prawa](https://grantthornton.pl/publikacja/barometr-prawa-edycja-11/) — the quality of legislation
 
-## Licencja
+## Licence
 
-Treść: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl). Kod w `tools/`: MIT.
-Korzystaj, przerabiaj, spieraj się.
+Content: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Code in `tools/`: MIT.
+Use it, change it, argue with it.

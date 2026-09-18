@@ -1,0 +1,56 @@
+name: Conflict of laws
+description: Two provisions say different things, or a provision refers into the void
+title: "[conflict] "
+labels: ["conflict-of-laws", "map-of-law"]
+body:
+  - type: textarea
+    id: provisionA
+    attributes:
+      label: Provision A
+      description: The act, the publication reference (Dz.U.), the ISAP link, the editorial unit, the text.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: provisionB
+    attributes:
+      label: Provision B
+      description: The act, the publication reference (Dz.U.), the ISAP link, the editorial unit, the text.
+      render: text
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of collision
+      options:
+        - Direct conflict — one requires, the other forbids
+        - Hidden conflict — applying both together leads to an absurdity
+        - Reference into the void — to a provision that does not exist or was repealed
+        - No implementing provisions — the authorisation exists, the regulation does not
+        - Double regulation — the same matter regulated twice, differently
+        - Dead provision — it cannot be applied
+    validations:
+      required: true
+
+  - type: textarea
+    id: effects
+    attributes:
+      label: Practical consequences
+      description: What happens when someone runs into this. If you know of a specific case, describe it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: caselaw
+    attributes:
+      label: Has anyone dealt with this already
+      description: Case law (signatures), statements of the Commissioner for Human Rights or the Supreme Audit Office, parliamentary questions.
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: "\"I do not know, I am reporting the problem itself\" is entirely acceptable."

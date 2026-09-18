@@ -9,7 +9,7 @@ Dlaczego każda część tekstu brzmi tak, jak brzmi, co skąd wzięto, co świa
 pominięto i co stoi na przeszkodzie całości.
 
 Budowa wpisu jest taka sama jak w projekcie polskim
-([`UZASADNIENIE.md`](../../UZASADNIENIE.md)): **co zrobiono → jaki problem to rozwiązuje →
+([`RATIONALE.md`](../../RATIONALE.md)): **co zrobiono → jaki problem to rozwiązuje →
 dlaczego w ten sposób → argument przeciw**. Część „argument przeciw" nie jest
 ozdobą. Tam, gdzie jej brakuje, przepis nie został przemyślany.
 
@@ -252,8 +252,8 @@ przed wyborami, klauzule wygaszające dla przepisów epizodycznych oraz ukraińs
 art. 57(3): akt nieogłoszony nie rodzi obowiązku.
 
 Żadna z czterech obowiązujących konstytucji nie zawiera niczego z tego.
-Diagnoza, z której to wynika ([`REJESTR-PROBLEMOW.md`](../../REJESTR-PROBLEMOW.md)), jest
-polska, ale dane porównawcze z [`prawo/POROWNANIE.md`](../../prawo/POROWNANIE.md) sugerują,
+Diagnoza, z której to wynika ([`PROBLEM-REGISTER.md`](../../PROBLEM-REGISTER.md)), jest
+polska, ale dane porównawcze z [`prawo/COMPARISON.md`](../../prawo/COMPARISON.md) sugerują,
 że choroba nie jest: **trzy z czterech rejestrów nie potrafią powiedzieć, ile
 prawa obowiązuje we własnym kraju.**
 

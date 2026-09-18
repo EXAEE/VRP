@@ -1,11 +1,11 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Dyskusja ogólna
+  - name: General discussion
     url: https://github.com/EXAEE/VRP/discussions
-    about: Pytania, wątpliwości, rozmowa bez konkretnej propozycji.
-  - name: Zasady współpracy
-    url: https://github.com/EXAEE/VRP/blob/main/CONTRIBUTING.md
-    about: Jak zgłosić zmianę, jeśli nie wiesz od czego zacząć.
-  - name: Jak zapadają decyzje
-    url: https://github.com/EXAEE/VRP/blob/main/GOVERNANCE.md
-    about: Kryteria oceny propozycji i sposób rozstrzygania sporów.
+    about: Questions, doubts, conversation without a specific proposal.
+  - name: How to contribute
+    url: https://github.com/EXAEE/VRP/blob/fifth-commonwealth/CONTRIBUTING.md
+    about: How to propose a change if you do not know where to start.
+  - name: How decisions are made
+    url: https://github.com/EXAEE/VRP/blob/fifth-commonwealth/GOVERNANCE.md
+    about: The criteria a proposal is assessed against, and how disputes are settled.

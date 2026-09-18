@@ -9,7 +9,7 @@ De ce fiecare parte a textului sună așa cum sună, ce s-a luat de unde, ce a f
 lăsat deoparte în mod deliberat și ce stă în calea întregului.
 
 Structura unei intrări este aceeași ca în proiectul polonez
-([`UZASADNIENIE.md`](../../UZASADNIENIE.md)): **ce s-a făcut → ce problemă rezolvă →
+([`RATIONALE.md`](../../RATIONALE.md)): **ce s-a făcut → ce problemă rezolvă →
 de ce în acest fel → argumentul contra**. Partea „argumentul contra” nu este
 ornament. Acolo unde ea lipsește, dispoziția nu a fost gândită până la capăt.
 
@@ -259,8 +259,8 @@ obligație.
 
 Niciuna dintre cele patru constituții în vigoare nu cuprinde nimic din toate
 acestea. Diagnosticul din spatele lor
-([`REJESTR-PROBLEMOW.md`](../../REJESTR-PROBLEMOW.md)) este polonez, dar cifrele
-comparative din [`prawo/POROWNANIE.md`](../../prawo/POROWNANIE.md) sugerează că boala
+([`PROBLEM-REGISTER.md`](../../PROBLEM-REGISTER.md)) este polonez, dar cifrele
+comparative din [`prawo/COMPARISON.md`](../../prawo/COMPARISON.md) sugerează că boala
 nu este: **trei dintre cele patru registre nu pot spune cât drept este în
 vigoare în propria lor țară.**
 

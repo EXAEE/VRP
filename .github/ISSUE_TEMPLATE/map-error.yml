@@ -1,0 +1,51 @@
+name: Error in the map of the law
+description: An act in the wrong field, a wrong status, a dead link
+title: "[map] "
+labels: ["map-of-law"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The files in `prawo/` are **generated** by `tools/generuj_mape.py`.
+        Do not edit them by hand — report the error here, or fix the pattern in the script and send a PR.
+
+        Classification into fields is heuristic (a pattern matched against the title of the act),
+        so errors are expected. Every one reported improves the script for everybody.
+
+        `prawo/` and the act titles in it are in Polish on purpose: translating the title of an
+        act would make the act impossible to find.
+
+  - type: input
+    id: eli
+    attributes:
+      label: ELI or publication reference of the act
+      placeholder: "DU/2024/1234 or Dz.U. 2024 poz. 1234"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - Wrong field
+        - Wrong status (in force / repealed)
+        - Wrongly marked as an amending act (or the reverse)
+        - Dead link
+        - The act is missing from the list
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: correct
+    attributes:
+      label: What it should be
+    validations:
+      required: true
+
+  - type: textarea
+    id: pattern
+    attributes:
+      label: Proposed fix to the pattern
+      description: If you know which pattern in `DZIEDZINY` in `tools/generuj_mape.py` needs correcting.

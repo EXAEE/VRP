@@ -74,7 +74,7 @@ Na każdą ustawę merytoryczną przypada średnio **2.1** obowiązującej ustaw
 ## Pliki
 
 - [`ustawy.csv`](ustawy.csv) — pełna tabela wszystkich obowiązujących ustaw (ELI, publikator, tytuł, dziedzina, linki). Do arkusza, do skryptu, do czego chcesz.
-- [`statystyki.json`](statystyki.json) — liczby użyte w [rejestrze problemów](../REJESTR-PROBLEMOW.md).
+- [`statystyki.json`](statystyki.json) — liczby użyte w [rejestrze problemów](../PROBLEM-REGISTER.md).
 - [`dziedziny/`](dziedziny) — wykazy tematyczne.
 
 ## Jak odświeżyć

@@ -1,0 +1,75 @@
+name: Translation error
+description: A translation says something the binding English text does not
+title: "[translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **The English text is the binding one.** Polish, Ukrainian, Belarusian and Romanian are
+        translations of equal standing among themselves; where one of them diverges from the
+        English, the English prevails and the translation is the thing to fix.
+
+        No translation here has been checked by a sworn translator. They were produced with a
+        language model and verified mechanically — article counts, source markers and a
+        digit-by-digit comparison against the original. That catches a dropped article. It
+        cannot catch a wrong word. This form is how a wrong word gets caught.
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Polski (pl)
+        - Українська (uk)
+        - Беларуская (be)
+        - Română — MD (ro-MD)
+    validations:
+      required: true
+
+  - type: input
+    id: file
+    attributes:
+      label: File and place
+      placeholder: "e.g. uk/CONSTITUTION.md, Art. 194(2) — or commonwealth/be/RATIONALE.md, section on languages"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: What it should say
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why the current wording is wrong
+      description: |
+        The most useful reports say what the English means, what the translation makes it mean,
+        and why the difference matters in law. "It reads awkwardly" is worth reporting too —
+        say so, and it will be treated as a style point rather than a legal one.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: weight
+    attributes:
+      label: How serious
+      options:
+        - It changes the legal meaning
+        - It is misleading but the meaning survives
+        - Style, register or terminology only
+        - A typographical or orthographic error
+    validations:
+      required: true
