@@ -1,4 +1,4 @@
-# Projekt V RP — obywatelska Konstytucja Rzeczypospolitej Polskiej
+# V Rzeczpospolita Wspólna — i konstytucje, z których jest zbudowana
 
 > **TŁUMACZENIE NIEOFICJALNE, INFORMACYJNE. Moc wiążącą ma tekst angielski**
 > ([`README.md`](../README.md)). W razie jakiejkolwiek rozbieżności rozstrzyga tekst angielski.
@@ -8,12 +8,98 @@
 >
 > Błąd w tłumaczeniu? Otwórz issue: <https://github.com/EXAEE/VRP/issues>
 
-Otwarty, obywatelski projekt nowej Konstytucji dla Polski, wraz z **maszynowo zbudowaną
-mapą wszystkich obowiązujących ustaw** i narzędziami do zgłaszania zmian w jednym i w drugim.
+Obywatelski warsztat konstytucyjny dla czterech państw. Są tu dwie rzeczy, a kolejność
+ma znaczenie:
 
-> **Status: wersja 0.1, pierwszy draft.** Nic tu nie jest ustalone. Ten projekt nie ma
-> zaplecza politycznego, nie reprezentuje żadnej partii i nie został przez nikogo przyjęty.
-> To miejsce, od którego zaczyna się spór, a nie jego koniec.
+**1. [Konstytucja V Rzeczypospolitej Wspólnej](../commonwealth/CONSTITUTION.md) — projekt 0.2.**
+Jeden tekst dla parlamentarnej federacji **Polski, Ukrainy, Białorusi i Mołdawii**.
+240 artykułów w 14 tytułach, przy każdym znacznik wskazujący konstytucję, z której pochodzi.
+To jest dokument, dla którego istnieje to repozytorium.
+
+**2. Konstytucje poszczególnych członków** — dziś jedna z nich: projekt obywatelski dla
+Rzeczypospolitej Polskiej, wersja 0.1. Jest jednym z pięciu źródeł tekstu Wspólnej, a nie
+jego mniejszą wersją. Własna konstytucja państwa członkowskiego nie przestaje mieć znaczenia
+dlatego, że istnieje wspólna; tytuł I projektu Wspólnej wylicza to, co jest wspólne, i stanowi,
+że wszystko, czego nie wyliczono, zostaje przy Państwach Członkowskich.
+
+> **Nic tutaj nie zostało przez nikogo przyjęte.** Za żadnym z tych tekstów nie stoi żadne
+> państwo, parlament, partia ani instytucja. Nikt tutaj nie przemawia w imieniu narodów
+> czterech państw. Projekt Wspólnej sam wymienia w swoim art. 239 cztery przeszkody prawne,
+> których nie usunie żadne jego sformułowanie.
+
+---
+
+## 🏛️ Konstytucja V Rzeczypospolitej Wspólnej — projekt 0.2
+
+Konstytucje Polski, Ukrainy, Białorusi i Mołdawii, razem z projektem obywatelskim dla Polski
+poniżej, **złączone w jeden tekst** federacji parlamentarnej.
+
+| | |
+|---|---|
+| **Tekst** | [`commonwealth/CONSTITUTION.md`](../commonwealth/CONSTITUTION.md) — 240 artykułów, 14 tytułów |
+| **Język wiążący** | angielski — tak stanowi art. 240 ust. 5 samego projektu |
+| **Dlaczego brzmi tak, jak brzmi** | [`commonwealth/RATIONALE.md`](../commonwealth/RATIONALE.md) |
+| **Wady wciąż otwarte** | [`commonwealth/DEFECTS.md`](../commonwealth/DEFECTS.md) |
+| **Tłumaczenia** | [🇵🇱](../commonwealth/pl/CONSTITUTION.md) · [🇺🇦](../commonwealth/uk/CONSTITUTION.md) · [🇧🇾](../commonwealth/be/CONSTITUTION.md) · [🇲🇩](../commonwealth/ro-MD/CONSTITUTION.md) |
+| **Wszystko o niej** | [`commonwealth/README.md`](../commonwealth/) |
+
+Skąd pochodzi każdy artykuł:
+
+| Znacznik | Źródło | Artykułów |
+|---|---|---:|
+| `[PL: art. N]` | projekt obywatelski dla Polski w tym repozytorium | 179 |
+| `[UA: art. N]` | Konstytucja Ukrainy z 1996 r. (nowelizacja 2020) | 147 |
+| `[MD: art. N]` | Konstytucja Mołdawii z 1994 r. (tekst ujednolicony 2024) | 140 |
+| `[BY: art. N]` | Konstytucja Białorusi z 1994 r. (nowelizacja 2022) | 65 |
+| `[NEW]` | brak odpowiednika w którejkolwiek z czterech | 60 |
+
+**Z Białorusi wyłącznie procedura — nigdy treść.** Konstytucja białoruska ma najostrzej
+zredagowane spośród tych czterech kilka mechanizmów: obowiązkowe pytanie sądu do Trybunału
+Konstytucyjnego, kontrolę prewencyjną przed podpisem, prawo zwracania się do organów państwa
+we własnym języku. Zawiera też ideologię państwową, karę śmierci, immunitet byłej głowy
+państwa i organ stojący ponad parlamentem. Te zostały **wymienione, artykuł po artykule,
+jako wykluczone** (art. 225 ust. 2 i uzasadnienie). Przemilczenie byłoby tu wyborem
+nieuczciwym.
+
+**Cztery przeszkody, o których projekt sam stwierdza, że ich nie rozwiąże**, w art. 239,
+w tekście normatywnym, a nie we wstępie: stała neutralność Mołdawii i próg referendalny,
+który jej strzeże; gagauska ustawa 344/1994; ukraiński zakaz zmiany konstytucji w stanie
+wojennym; oraz białoruskie przepisy, które musiałyby najpierw zostać uchylone.
+
+> Najcięższa wada draftu 0.2, znaleziona przez tłumacza, a nie przez autora:
+> **art. 56 daje każdemu prawo zwrócenia się do Komisarza Praw, którego żaden tytuł tej
+> konstytucji nie powołuje.** Wszystkich jedenaście: [`commonwealth/DEFECTS.md`](../commonwealth/DEFECTS.md).
+
+---
+
+## Konstytucje państw członkowskich
+
+### 🇵🇱 Rzeczpospolita Polska — projekt obywatelski, wersja 0.1
+
+Projekt konstytucji **dla samej Polski**, wraz z maszynowo zbudowaną mapą wszystkich
+obowiązujących polskich ustaw i rejestrem tego, co jest nie tak z prawem, jakie obowiązuje.
+Powstał wcześniej niż tekst Wspólnej i nie zostaje przez niego zastąpiony: oba można przyjąć,
+zmienić albo porzucić niezależnie od siebie, a wersja 0.2 Wspólnej jest drugim artefaktem,
+a nie następcą.
+
+| Plik | Co zawiera |
+|---|---|
+| [**CONSTITUTION.md**](../CONSTITUTION.md) | Draft. 13 rozdziałów; każdy artykuł oznaczony względem tekstu z 1997 r. |
+| [**PROBLEM-REGISTER.md**](../PROBLEM-REGISTER.md) | 17 policzalnych patologii obecnego prawa — liczby, źródła i przepis, który każdą z nich naprawia |
+| [**RATIONALE.md**](../RATIONALE.md) | Dlaczego każda zmiana brzmi tak, a nie inaczej; co jest sporne i jakie są warianty |
+| [**prawo/MAPA-PRAWA.md**](../prawo/MAPA-PRAWA.md) | Wszystkie **3 647 obowiązujących ustaw**, z linkami do ISAP i do tekstów urzędowych |
+| [**prawo/COMPARISON.md**](../prawo/COMPARISON.md) | Zasób prawa w Polsce, na Ukrainie, Białorusi i w Mołdawii, obok siebie |
+
+> **Status: wersja 0.1, pierwszy draft.** Nic tu nie jest ustalone, a artykuły przeniesione
+> bez zmian z 1997 r. są wciąż oznaczone zbiorczo, a nie rozpisane.
+
+### 🇺🇦 Ukraina · 🇧🇾 Białoruś · 🇲🇩 Mołdawia
+
+Dla żadnego z pozostałych trzech państw nie ma tu projektu obywatelskiego. Ich obowiązujące
+konstytucje są źródłami tekstu Wspólnej i są cytowane artykuł po artykule w jego znacznikach,
+ale nikt w tym repozytorium nie napisał dla nich propozycji i nikt tutaj nie ma do tego
+żadnego tytułu. Każdy, kto chce taką pracę zacząć, jest właściwą do tego osobą;
+[CONTRIBUTING.md](../CONTRIBUTING.md) stosuje się bez zmian.
 
 ---
 
@@ -24,15 +110,17 @@ białoruska i rumuńska są tłumaczeniami i mają ten sam status względem sieb
 którakolwiek z nich odbiega od angielskiej, rozstrzyga angielska.
 
 Nie zawsze tak było. Do wersji 0.1 tekstem wiążącym był polski, a wszystko inne było jego
-tłumaczeniem. Zmiana zapadła wtedy, gdy projekt czterech państw w
-[`commonwealth/`](../commonwealth/) uczynił swoim językiem autentycznym angielski,
-a utrzymanie dwóch reżimów w jednym repozytorium znaczyłoby, że „wiążący" znaczy co innego
-na różnych stronach.
+tłumaczeniem. Zmiana przyszła wraz z projektem Wspólnej, który czyni angielski swoim językiem
+autentycznym — i który robi to na zasadzie wartej przeczytania: jego art. 79–80 nie dają
+Wspólnej **żadnego języka państwowego.** Językami roboczymi są języki państwowe Państw
+Członkowskich, są one równe, a jeden język autentyczny wybiera się wyłącznie dla wykładni
+i „nic ponadto z tego nie wynika". Angielski jest tu autentyczny dlatego, że wśród tych
+czterech nie jest niczyim językiem, a to jedyna właściwość, która uczyniła go wybieralnym.
 
-Ma to koszt, który trzeba powiedzieć wprost: **to jest projekt konstytucji dla Polski,
-a jego tekst wiążący nie jest po polsku.** Wersja polska jest tłumaczeniem jak pozostałe.
-Jeśli to zła decyzja, to jest to taki rodzaj złej decyzji, o który należy spierać się
-w issue, a nie odkrywać go później w przypisie.
+Koszt trzeba powiedzieć wprost: **projekt konstytucji dla Polski ma tekst wiążący po
+angielsku.** Wersja polska jest tłumaczeniem jak pozostałe trzy. Jeśli to zła decyzja
+w przypadku projektu krajowego, to jest to taki rodzaj złej decyzji, o który należy spierać
+się w issue, a nie odkrywać go później w przypisie.
 
 | Język | Katalog | Konstytucja | Uzasadnienie | Rejestr problemów |
 |---|---|---|---|---|
@@ -42,8 +130,10 @@ w issue, a nie odkrywać go później w przypisie.
 | 🇧🇾 Беларуская | [`be/`](../be/) | [Канстытуцыя](../be/CONSTITUTION.md) | [Абгрунтаванне](../be/RATIONALE.md) | [Рэестр праблем](../be/PROBLEM-REGISTER.md) |
 | 🇲🇩 Română (MD) | [`ro-MD/`](../ro-MD/) | [Constituția](../ro-MD/CONSTITUTION.md) | [Justificarea](../ro-MD/RATIONALE.md) | [Registrul problemelor](../ro-MD/PROBLEM-REGISTER.md) |
 
-W każdym katalogu językowym są też `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`,
-`VCWROEU.md`, `COMPARISON.md` i pełny zestaw wzorów zgłoszeń.
+Powyższa tabela dotyczy draftu polskiego. Tekst Wspólnej ma własny zestaw czterech tłumaczeń
+w [`commonwealth/`](../commonwealth/), na tych samych zasadach. W każdym katalogu językowym
+są też `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`, `VCWROEU.md`, `COMPARISON.md`
+i pełny zestaw wzorów zgłoszeń.
 
 **Żadnego z tych tłumaczeń nie sprawdził tłumacz przysięgły.** Powstały z pomocą modelu
 językowego i zostały zweryfikowane maszynowo — liczba artykułów, znaczniki źródeł oraz
@@ -63,58 +153,19 @@ Konstytucyjnego — **limba română**. Szczegóły i sygnatury: [`VCWROEU.md`](
 
 ---
 
-## 🏛️ V Rzeczpospolita Wspólna — jedna konstytucja czterech państw
-
-Osobny dokument, **projekt 0.2**: konstytucje Polski, Ukrainy, Białorusi i Mołdawii, razem
-z projektem obywatelskim z tego repozytorium, **złączone w jeden tekst** federacji
-parlamentarnej. 240 artykułów w 14 tytułach, przy każdym znacznik wskazujący jego źródło.
-
-| | |
-|---|---|
-| **Katalog** | [`commonwealth/`](../commonwealth/) |
-| **Tekst wiążący** | [angielski](../commonwealth/CONSTITUTION.md) — tak stanowi art. 240 ust. 5 samego projektu |
-| **Uzasadnienie** | [RATIONALE.md](../commonwealth/RATIONALE.md) |
-| **Wady wciąż otwarte** | [DEFECTS.md](../commonwealth/DEFECTS.md) |
-| **Tłumaczenia** | [🇵🇱](../commonwealth/pl/CONSTITUTION.md) · [🇺🇦](../commonwealth/uk/CONSTITUTION.md) · [🇧🇾](../commonwealth/be/CONSTITUTION.md) · [🇲🇩](../commonwealth/ro-MD/CONSTITUTION.md) |
-
-**To nie jest nowa wersja polskiego draftu.** [`CONSTITUTION.md`](../CONSTITUTION.md)
-pozostaje tym, czym była — projektem konstytucji **dla Polski**, w wersji 0.1. Jest jednym
-z pięciu źródeł tamtego tekstu i nie zostaje przez niego zastąpiona. Numer 0.2 znaczy
-„drugi artefakt w tej linii pracy", a nie „następca".
-
-Z Białorusi projekt Wspólnej bierze **wyłącznie procedurę** — obowiązkowe pytanie sądu do
-Trybunału Konstytucyjnego, kontrolę prewencyjną przed podpisem, prawo zwracania się do
-organów państwa we własnym języku. Ideologia państwowa, kara śmierci, immunitet byłej głowy
-państwa i organ stojący ponad parlamentem zostały **wymienione, artykuł po artykule, jako
-wykluczone** (art. 225 ust. 2 i uzasadnienie). Przemilczenie byłoby tu wyborem nieuczciwym.
-
-Projekt **wymienia w art. 239 cztery przeszkody, których żadne sformułowanie nie usunie**:
-stałą neutralność Mołdawii, gagauską ustawę 344/1994, ukraiński zakaz zmiany konstytucji
-w stanie wojennym oraz białoruskie przepisy, które musiałyby najpierw zniknąć.
-
-> Najcięższa wada draftu 0.2 — znaleziona przez tłumacza, nie przez autora: **art. 56 daje
-> każdemu prawo zwrócenia się do Komisarza Praw, którego żaden tytuł tej konstytucji nie
-> powołuje.** Pełna lista: [DEFECTS.md](../commonwealth/DEFECTS.md).
-
----
-
-## Co tu jest
+## Jak prowadzony jest projekt
 
 | Plik | Co zawiera |
 |---|---|
-| [**CONSTITUTION.md**](../CONSTITUTION.md) | Draft. 13 rozdziałów; każdy artykuł oznaczony względem tekstu z 1997 r. |
-| [**PROBLEM-REGISTER.md**](../PROBLEM-REGISTER.md) | 17 policzalnych patologii obecnego prawa — z liczbami, źródłami i przepisem, który każdą z nich naprawia |
-| [**RATIONALE.md**](../RATIONALE.md) | Dlaczego każda zmiana brzmi tak, a nie inaczej. Także: co jest sporne i jakie są warianty |
-| [**prawo/MAPA-PRAWA.md**](../prawo/MAPA-PRAWA.md) | Wszystkie **3 647 obowiązujących ustaw**, z linkami do ISAP i do tekstów urzędowych |
-| [**prawo/COMPARISON.md**](../prawo/COMPARISON.md) | Zasób prawa w Polsce, na Ukrainie, Białorusi i w Mołdawii, obok siebie |
 | [**CONTRIBUTING.md**](../CONTRIBUTING.md) | Jak zgłosić zmianę — krok po kroku, także jeśli nie jesteś prawnikiem i nie znasz gita |
 | [**GOVERNANCE.md**](../GOVERNANCE.md) | Jak zapadają decyzje. Kto rozstrzyga spór i na jakiej podstawie |
 | [**templates/**](../templates) | Gotowe wzory: propozycja zmiany, ocena skutków regulacji, zgłoszenie sprzeczności w prawie |
 | [**tools/**](../tools) | Skrypty pobierające i przetwarzające dane z API Sejmu |
+| [**VCWROEU.md**](../VCWROEU.md) | Gałąź tłumaczeniowa, przeszkody, które wymienia, i dlaczego katalog nazywa się `ro-MD` |
 
 ---
 
-## Skala problemu w jednej tabeli
+## Skala polskiego problemu w jednej tabeli
 
 Dane pobrane z [API ELI Kancelarii Sejmu](https://api.sejm.gov.pl/eli), stan na sierpień 2026:
 
@@ -139,7 +190,7 @@ python3 tools/generuj_mape.py
 
 ---
 
-## Co proponuje wersja 0.1
+## Co wersja 0.1 proponuje dla Polski
 
 Wariant **„naprawa 1997"** — ustrój parlamentarno-gabinetowy zostaje; dochodzą twarde bezpieczniki:
 

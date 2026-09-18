@@ -1,11 +1,96 @@
-# The V RP draft — a civic Constitution of the Republic of Poland
+# The Fifth Commonwealth — and the constitutions it is built from
 
-An open civic draft of a new Constitution for Poland, with a **machine-built map of every
-statute in force** and the tools to propose changes to either.
+A civic constitutional workshop for four states. Two things live here, and the order
+matters:
 
-> **Status: version 0.1, first draft.** Nothing here is settled. This project has no
-> political backing, represents no party, and has been adopted by nobody. It is a place to
-> start an argument from, not the end of one.
+**1. [The Constitution of the Fifth Commonwealth](commonwealth/CONSTITUTION.md) — draft 0.2.**
+One text for a parliamentary federation of **Poland, Ukraine, Belarus and Moldova**.
+240 articles in 14 Titles, each carrying a marker naming the constitution it came from.
+This is the document this repository exists for.
+
+**2. The constitutions of the individual members** — today one of them: the civic draft for
+the Republic of Poland, version 0.1. It is one of the five sources of the Commonwealth text,
+not a smaller version of it. A member state's own constitution does not stop mattering
+because a common one exists; Title I of the Commonwealth draft lists what is shared and says
+that everything not listed stays with the Member States.
+
+> **Nothing here has been adopted by anyone.** No state, parliament, party or institution
+> stands behind either text. Nobody here speaks for the peoples of the four countries. The
+> Commonwealth draft names in its own Article 239 the four legal obstacles that no wording
+> of it can remove.
+
+---
+
+## 🏛️ The Constitution of the Fifth Commonwealth — draft 0.2
+
+The constitutions of Poland, Ukraine, Belarus and Moldova, together with the civic draft for
+Poland below, **merged into a single text** of a parliamentary federation.
+
+| | |
+|---|---|
+| **Text** | [`commonwealth/CONSTITUTION.md`](commonwealth/CONSTITUTION.md) — 240 articles, 14 Titles |
+| **Binding language** | English — as Art. 240(5) of the draft itself provides |
+| **Why it reads as it does** | [`commonwealth/RATIONALE.md`](commonwealth/RATIONALE.md) |
+| **Defects still open** | [`commonwealth/DEFECTS.md`](commonwealth/DEFECTS.md) |
+| **Translations** | [🇵🇱](commonwealth/pl/CONSTITUTION.md) · [🇺🇦](commonwealth/uk/CONSTITUTION.md) · [🇧🇾](commonwealth/be/CONSTITUTION.md) · [🇲🇩](commonwealth/ro-MD/CONSTITUTION.md) |
+| **Everything about it** | [`commonwealth/README.md`](commonwealth/) |
+
+Where each article came from:
+
+| Marker | Source | Articles |
+|---|---|---:|
+| `[PL: art. N]` | the civic draft for Poland in this repository | 179 |
+| `[UA: art. N]` | Constitution of Ukraine 1996 (rev. 2020) | 147 |
+| `[MD: art. N]` | Constitution of Moldova 1994 (consolidated 2024) | 140 |
+| `[BY: art. N]` | Constitution of Belarus 1994 (rev. 2022) | 65 |
+| `[NEW]` | no equivalent in any of the four | 60 |
+
+**From Belarus, procedure only — never substance.** The Belarusian constitution has the
+sharpest drafting of several mechanisms in the four: the obligatory judicial reference to the
+Constitutional Court, preventive review before signature, the right to address organs of
+state in one's own language. It also contains a state ideology, the death penalty, immunity
+for a former head of state, and an organ standing above the parliament. Those are **named,
+article by article, as excluded** (Art. 225(2) and the rationale). Saying nothing there would
+have been the dishonest option.
+
+**Four obstacles the draft states it cannot solve**, in Art. 239, in the normative text
+rather than a preface: Moldova's permanent neutrality and the referendum threshold that
+guards it; Gagauzia's Law 344/1994; Ukraine's bar on constitutional amendment under martial
+law; and the Belarusian provisions that would have to be repealed first.
+
+> The heaviest defect in draft 0.2, found by a translator rather than by the author:
+> **Art. 56 gives everyone the right to apply to a Commissioner for Rights that no Title of
+> that constitution creates.** All eleven: [`commonwealth/DEFECTS.md`](commonwealth/DEFECTS.md).
+
+---
+
+## Constitutions of the member states
+
+### 🇵🇱 Republic of Poland — civic draft, version 0.1
+
+A draft constitution **for Poland alone**, with a machine-built map of every Polish statute
+in force and a register of what is wrong with the law as it stands. It predates the
+Commonwealth text and is not superseded by it: the two can be adopted, amended or abandoned
+independently, and version 0.2 of the Commonwealth is a second artefact, not a successor.
+
+| File | What it contains |
+|---|---|
+| [**CONSTITUTION.md**](CONSTITUTION.md) | The draft. 13 chapters; every article marked against the 1997 text |
+| [**PROBLEM-REGISTER.md**](PROBLEM-REGISTER.md) | 17 countable pathologies of current law — figures, sources, and the provision that fixes each |
+| [**RATIONALE.md**](RATIONALE.md) | Why each change reads as it does; what is disputed and what the options are |
+| [**prawo/MAPA-PRAWA.md**](prawo/MAPA-PRAWA.md) | All **3,647 statutes in force**, with links to ISAP and the official texts |
+| [**prawo/COMPARISON.md**](prawo/COMPARISON.md) | The stock of law in Poland, Ukraine, Belarus and Moldova, side by side |
+
+> **Status: version 0.1, first draft.** Nothing here is settled, and articles carried over
+> from 1997 unchanged are still marked collectively rather than written out.
+
+### 🇺🇦 Ukraine · 🇧🇾 Belarus · 🇲🇩 Moldova
+
+No civic draft exists here for any of the other three. Their constitutions in force are
+sources of the Commonwealth text and are cited article by article in its markers, but nobody
+in this repository has written a proposal for them, and nobody here has any standing to.
+Anyone who wants to start one is the right person to do it; [CONTRIBUTING.md](CONTRIBUTING.md)
+applies unchanged.
 
 ---
 
@@ -16,14 +101,16 @@ Romanian are translations and have the same status as one another; where any of 
 diverges from the English, the English prevails.
 
 That was not always so. Until version 0.1 the binding text was Polish and everything else
-was a translation of it. The change was made when the four-state draft in
-[`commonwealth/`](commonwealth/) made English its authentic language, and keeping two
-regimes in one repository would have meant that "binding" meant different things on
-different pages.
+was a translation of it. The change came with the Commonwealth draft, which makes English
+its authentic language — and which does so on a principle worth reading: its Art. 79–80 give
+the Commonwealth **no state language at all.** The working languages are the state languages
+of the Member States, they are equal, and a single authentic language is chosen only for
+interpretation and "gains nothing else". English is authentic here because it is nobody's
+language among the four, which is the only property that made it choosable.
 
-It has a cost worth stating plainly: **this is a draft constitution for Poland, and its
-binding text is not in Polish.** The Polish version is a translation like the others. If
-that is the wrong call, it is the kind of wrong call that should be argued about in an
+The cost is worth stating plainly: **the draft constitution for Poland has its binding text
+in English.** The Polish version is a translation like the other three. If that is the wrong
+call for a national draft, it is the kind of wrong call that should be argued about in an
 issue rather than discovered later in a footnote.
 
 | Language | Directory | Constitution | Rationale | Problem register |
@@ -34,8 +121,10 @@ issue rather than discovered later in a footnote.
 | 🇧🇾 Беларуская | [`be/`](be/) | [Канстытуцыя](be/CONSTITUTION.md) | [Абгрунтаванне](be/RATIONALE.md) | [Рэестр праблем](be/PROBLEM-REGISTER.md) |
 | 🇲🇩 Română (MD) | [`ro-MD/`](ro-MD/) | [Constituția](ro-MD/CONSTITUTION.md) | [Justificarea](ro-MD/RATIONALE.md) | [Registrul problemelor](ro-MD/PROBLEM-REGISTER.md) |
 
-Each language directory also holds `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`,
-`VCWROEU.md`, `COMPARISON.md` and the full set of submission templates.
+The table above covers the Polish draft. The Commonwealth text has its own set of four
+translations under [`commonwealth/`](commonwealth/), on the same terms. Each language
+directory also holds `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`, `VCWROEU.md`,
+`COMPARISON.md` and the full set of submission templates.
 
 **No translation here has been checked by a sworn translator.** They were produced with a
 language model and verified mechanically — article counts, source markers, and a digit-by-digit
@@ -55,60 +144,19 @@ Republic of Moldova is, by its own statute and by a ruling of its Constitutional
 
 ---
 
-## 🏛️ The Fifth Commonwealth — one constitution for four states
-
-A separate document, **draft 0.2**: the constitutions of Poland, Ukraine, Belarus and
-Moldova, together with the civic draft in this repository, **merged into a single text** of
-a parliamentary federation. 240 articles in 14 Titles, each carrying a marker naming its
-source.
-
-| | |
-|---|---|
-| **Directory** | [`commonwealth/`](commonwealth/) |
-| **Binding text** | [English](commonwealth/CONSTITUTION.md) — as Art. 240(5) of the draft itself provides |
-| **Rationale** | [RATIONALE.md](commonwealth/RATIONALE.md) |
-| **Defects still open** | [DEFECTS.md](commonwealth/DEFECTS.md) |
-| **Translations** | [🇵🇱](commonwealth/pl/CONSTITUTION.md) · [🇺🇦](commonwealth/uk/CONSTITUTION.md) · [🇧🇾](commonwealth/be/CONSTITUTION.md) · [🇲🇩](commonwealth/ro-MD/CONSTITUTION.md) |
-
-**It is not a new version of the Polish draft.** [`CONSTITUTION.md`](CONSTITUTION.md) remains
-what it was — a draft constitution **for Poland**, at version 0.1. It is one of the five
-sources of that other text and is not superseded by it. The number 0.2 means "the second
-artefact in this line of work", not "the successor".
-
-From Belarus the Commonwealth draft takes **procedure only** — the obligatory judicial
-reference to the Constitutional Court, preventive review before signature, the right to
-address organs of state in one's own language. A state ideology, the death penalty, immunity
-for a former head of state and an organ standing above the parliament are **named, article by
-article, as excluded** (Art. 225(2) and the rationale). Saying nothing there would have been
-the dishonest option.
-
-The draft **names in Art. 239 four obstacles that no wording can remove**: Moldova's
-permanent neutrality, Gagauzia's Law 344/1994, Ukraine's bar on constitutional amendment
-under martial law, and the Belarusian provisions that would have to go first.
-
-> The heaviest defect in draft 0.2 — found by a translator, not by the author: **Art. 56
-> gives everyone the right to apply to a Commissioner for Rights that no Title of that
-> constitution creates.** Full list: [DEFECTS.md](commonwealth/DEFECTS.md).
-
----
-
-## What is here
+## How the project is run
 
 | File | What it contains |
 |---|---|
-| [**CONSTITUTION.md**](CONSTITUTION.md) | The draft. 13 chapters; every article marked against the 1997 text |
-| [**PROBLEM-REGISTER.md**](PROBLEM-REGISTER.md) | 17 countable pathologies of current law — with figures, sources, and the provision that fixes each |
-| [**RATIONALE.md**](RATIONALE.md) | Why each change reads as it does. Also: what is disputed, and what the options are |
-| [**prawo/MAPA-PRAWA.md**](prawo/MAPA-PRAWA.md) | All **3,647 statutes in force**, with links to ISAP and to the official texts |
-| [**prawo/COMPARISON.md**](prawo/COMPARISON.md) | The stock of law in Poland, Ukraine, Belarus and Moldova, side by side |
 | [**CONTRIBUTING.md**](CONTRIBUTING.md) | How to propose a change — step by step, including if you are not a lawyer and do not know git |
 | [**GOVERNANCE.md**](GOVERNANCE.md) | How decisions are made. Who settles a dispute, and on what basis |
 | [**templates/**](templates) | Ready forms: amendment proposal, regulatory impact assessment, report of a conflict of laws |
 | [**tools/**](tools) | Scripts that fetch and process data from the Sejm's API |
+| [**VCWROEU.md**](VCWROEU.md) | The translation branch, the obstacles it names, and why the directory is `ro-MD` |
 
 ---
 
-## The scale of the problem, in one table
+## The scale of the Polish problem, in one table
 
 Fetched from the [Sejm Chancellery's ELI API](https://api.sejm.gov.pl/eli), as at August 2026:
 
@@ -133,7 +181,7 @@ python3 tools/generuj_mape.py
 
 ---
 
-## What version 0.1 proposes
+## What version 0.1 proposes for Poland
 
 The **"repair 1997"** option — the parliamentary-cabinet system stays; hard safeguards arrive:
 

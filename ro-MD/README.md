@@ -1,4 +1,4 @@
-# Proiectul V RP — o Constituție cetățenească a Republicii Polone
+# A Cincea Comunitate — și constituțiile din care este alcătuită
 
 > **TRADUCERE NEOFICIALĂ, PENTRU INFORMARE. Forță obligatorie are textul englez**
 > ([`README.md`](../README.md)). În caz de orice neconcordanță, prevalează textul englez.
@@ -8,13 +8,98 @@
 >
 > Ați găsit o greșeală de traducere? Deschideți un issue: <https://github.com/EXAEE/VRP/issues>
 
-Un proiect deschis, cetățenesc, al unei noi Constituții pentru Polonia, împreună cu **o hartă
-construită mașinal a tuturor legilor în vigoare** și cu instrumentele necesare pentru a
-propune modificări la oricare dintre ele.
+Un atelier constituțional cetățenesc pentru patru state. Aici se află două lucruri, iar
+ordinea contează:
 
-> **Statutul: versiunea 0.1, prima schiță.** Nimic de aici nu este stabilit. Acest proiect nu
-> are susținere politică, nu reprezintă niciun partid și nu a fost adoptat de nimeni.
-> Este locul din care pornește o dispută, nu încheierea ei.
+**1. [Constituția Celei de-a Cincea Comunități](../commonwealth/CONSTITUTION.md) — proiectul 0.2.**
+Un singur text pentru o federație parlamentară a **Poloniei, Ucrainei, Belarusului și
+Moldovei**. 240 de articole în 14 titluri, fiecare purtând un marcaj care numește constituția
+din care provine. Acesta este documentul pentru care există acest depozit.
+
+**2. Constituțiile membrilor luați în parte** — astăzi una dintre ele: proiectul cetățenesc
+pentru Republica Polonă, versiunea 0.1. Este unul dintre cele cinci izvoare ale textului
+Comunității, nu o versiune mai mică a lui. Constituția proprie a unui stat membru nu încetează
+să conteze pentru că există una comună; titlul I al proiectului Comunității enumeră ceea ce
+este comun și dispune că tot ce nu este enumerat rămâne la Statele Membre.
+
+> **Nimic de aici nu a fost adoptat de nimeni.** În spatele niciunuia dintre aceste texte nu
+> stă vreun stat, parlament, partid sau instituție. Nimeni de aici nu vorbește în numele
+> popoarelor celor patru țări. Proiectul Comunității numește el însuși, în articolul 239 al
+> său, cele patru obstacole juridice pe care nicio formulare a lui nu le poate înlătura.
+
+---
+
+## 🏛️ Constituția Celei de-a Cincea Comunități — proiectul 0.2
+
+Constituțiile Poloniei, Ucrainei, Belarusului și Moldovei, împreună cu proiectul cetățenesc
+pentru Polonia de mai jos, **reunite într-un singur text** al unei federații parlamentare.
+
+| | |
+|---|---|
+| **Textul** | [`commonwealth/CONSTITUTION.md`](../commonwealth/CONSTITUTION.md) — 240 de articole, 14 titluri |
+| **Limba obligatorie** | engleza — așa cum dispune art. 240 alin. (5) al proiectului însuși |
+| **De ce sună așa cum sună** | [`commonwealth/RATIONALE.md`](../commonwealth/RATIONALE.md) |
+| **Vicii rămase deschise** | [`commonwealth/DEFECTS.md`](../commonwealth/DEFECTS.md) |
+| **Traduceri** | [🇵🇱](../commonwealth/pl/CONSTITUTION.md) · [🇺🇦](../commonwealth/uk/CONSTITUTION.md) · [🇧🇾](../commonwealth/be/CONSTITUTION.md) · [🇲🇩](../commonwealth/ro-MD/CONSTITUTION.md) |
+| **Totul despre ea** | [`commonwealth/README.md`](../commonwealth/) |
+
+De unde provine fiecare articol:
+
+| Marcaj | Izvorul | Articole |
+|---|---|---:|
+| `[PL: art. N]` | proiectul cetățenesc pentru Polonia din acest depozit | 179 |
+| `[UA: art. N]` | Constituția Ucrainei din 1996 (rev. 2020) | 147 |
+| `[MD: art. N]` | Constituția Moldovei din 1994 (consolidată 2024) | 140 |
+| `[BY: art. N]` | Constituția Belarusului din 1994 (rev. 2022) | 65 |
+| `[NEW]` | fără echivalent în niciuna dintre cele patru | 60 |
+
+**Din Belarus, numai procedura — niciodată substanța.** Constituția belarusă are cea mai
+ascuțită redactare a câtorva mecanisme dintre cele patru: sesizarea obligatorie a Curții
+Constituționale de către instanță, controlul preventiv înainte de semnare, dreptul de a te
+adresa organelor statului în propria limbă. Ea cuprinde totodată o ideologie de stat, pedeapsa
+cu moartea, imunitatea unui fost șef al statului și un organ așezat deasupra parlamentului.
+Acestea sunt **numite, articol cu articol, ca excluse** (art. 225 alin. 2 și justificarea).
+A tăcea acolo ar fi fost varianta necinstită.
+
+**Patru obstacole despre care proiectul spune că nu le poate rezolva**, în art. 239, în textul
+normativ, nu într-o prefață: neutralitatea permanentă a Moldovei și pragul de referendum care
+o păzește; Legea 344/1994 a Găgăuziei; interdicția ucraineană de a modifica constituția în
+stare de război; și dispozițiile belaruse care ar trebui abrogate mai întâi.
+
+> Cel mai greu viciu al proiectului 0.2, găsit de un traducător, nu de autor:
+> **art. 56 dă oricui dreptul de a se adresa unui Comisar pentru Drepturi pe care niciun titlu
+> al acelei constituții nu îl creează.** Toate cele unsprezece: [`commonwealth/DEFECTS.md`](../commonwealth/DEFECTS.md).
+
+---
+
+## Constituțiile statelor membre
+
+### 🇵🇱 Republica Polonă — proiect cetățenesc, versiunea 0.1
+
+Un proiect de constituție **numai pentru Polonia**, cu o hartă construită mașinal a tuturor
+legilor poloneze în vigoare și cu un registru al a ceea ce nu este în regulă cu dreptul așa
+cum arată el. Este anterior textului Comunității și nu este înlocuit de acesta: cele două pot
+fi adoptate, modificate sau abandonate independent, iar versiunea 0.2 a Comunității este un al
+doilea artefact, nu un succesor.
+
+| Fișierul | Ce cuprinde |
+|---|---|
+| [**CONSTITUTION.md**](../CONSTITUTION.md) | Schița. 13 capitole; fiecare articol marcat față de textul din anul 1997 |
+| [**PROBLEM-REGISTER.md**](../PROBLEM-REGISTER.md) | 17 patologii numărabile ale dreptului în vigoare — cifre, izvoare și norma care o repară pe fiecare |
+| [**RATIONALE.md**](../RATIONALE.md) | De ce fiecare modificare sună așa și nu altfel; ce este controversat și care sunt variantele |
+| [**prawo/MAPA-PRAWA.md**](../prawo/MAPA-PRAWA.md) | Toate cele **3 647 de legi în vigoare**, cu legături către ISAP și către textele oficiale |
+| [**prawo/COMPARISON.md**](../prawo/COMPARISON.md) | Fondul de drept al Poloniei, Ucrainei, Belarusului și Moldovei, unul lângă altul |
+
+> **Statutul: versiunea 0.1, prima schiță.** Nimic de aici nu este stabilit, iar articolele
+> preluate din anul 1997 fără modificări sunt încă marcate în bloc, nu redactate pe larg.
+
+### 🇺🇦 Ucraina · 🇧🇾 Belarus · 🇲🇩 Moldova
+
+Pentru niciunul dintre celelalte trei state nu există aici un proiect cetățenesc.
+Constituțiile lor în vigoare sunt izvoare ale textului Comunității și sunt citate articol cu
+articol în marcajele lui, dar nimeni din acest depozit nu a scris o propunere pentru ele și
+nimeni de aici nu are vreun titlu să o facă. Oricine vrea să înceapă una este persoana
+potrivită să o facă; [CONTRIBUTING.md](../CONTRIBUTING.md) se aplică nemodificat.
 
 ---
 
@@ -24,16 +109,18 @@ propune modificări la oricare dintre ele.
 belarusă și română sunt traduceri și au același statut una față de alta; dacă oricare dintre
 ele se depărtează de cea engleză, prevalează cea engleză.
 
-Nu a fost întotdeauna așa. Până la versiunea 0.1, textul obligatoriu era cel polonez, iar
-tot restul era o traducere a lui. Schimbarea s-a făcut atunci când proiectul celor patru
-state din [`commonwealth/`](../commonwealth/) și-a stabilit ca limbă autentică engleza, iar
-menținerea a două regimuri într-un singur depozit ar fi însemnat ca „obligatoriu” să
-însemne lucruri diferite pe pagini diferite.
+Nu a fost întotdeauna așa. Până la versiunea 0.1, textul obligatoriu era cel polonez, iar tot
+restul era o traducere a lui. Schimbarea a venit odată cu proiectul Comunității, care își face
+din engleză limba autentică — și care o face pe un principiu ce merită citit: art. 79–80 ale
+lui nu dau Comunității **nicio limbă de stat.** Limbile de lucru sunt limbile de stat ale
+Statelor Membre, ele sunt egale, iar o singură limbă autentică este aleasă numai pentru
+interpretare și „nu dobândește nimic altceva”. Engleza este autentică aici pentru că, între
+cele patru, nu este limba nimănui, iar aceasta este singura însușire care a făcut-o de ales.
 
-Are un cost care trebuie spus limpede: **acesta este un proiect de constituție pentru
-Polonia, iar textul lui obligatoriu nu este în polonă.** Versiunea polonă este o traducere,
-ca și celelalte. Dacă aceasta este o hotărâre greșită, este genul de hotărâre greșită despre
-care trebuie să se dispute într-un issue, nu să fie descoperită mai târziu într-o notă de subsol.
+Costul merită spus limpede: **proiectul de constituție pentru Polonia are textul obligatoriu
+în engleză.** Versiunea polonă este o traducere, ca și celelalte trei. Dacă aceasta este o
+hotărâre greșită pentru un proiect național, este genul de hotărâre greșită despre care
+trebuie să se dispute într-un issue, nu să fie descoperită mai târziu într-o notă de subsol.
 
 | Limba | Directorul | Constituția | Justificarea | Registrul problemelor |
 |---|---|---|---|---|
@@ -43,8 +130,10 @@ care trebuie să se dispute într-un issue, nu să fie descoperită mai târziu 
 | 🇧🇾 Беларуская | [`be/`](../be/) | [Канстытуцыя](../be/CONSTITUTION.md) | [Абгрунтаванне](../be/RATIONALE.md) | [Рэестр праблем](../be/PROBLEM-REGISTER.md) |
 | 🇲🇩 Română (MD) | [`ro-MD/`](../ro-MD/) | [Constituția](../ro-MD/CONSTITUTION.md) | [Justificarea](../ro-MD/RATIONALE.md) | [Registrul problemelor](../ro-MD/PROBLEM-REGISTER.md) |
 
-Fiecare director de limbă mai cuprinde `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`,
-`VCWROEU.md`, `COMPARISON.md` și setul complet de modele de sesizare.
+Tabelul de mai sus privește schița poloneză. Textul Comunității are propriul lui set de patru
+traduceri, în [`commonwealth/`](../commonwealth/), în aceleași condiții. Fiecare director de
+limbă mai cuprinde `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`, `VCWROEU.md`,
+`COMPARISON.md` și setul complet de modele de sesizare.
 
 **Niciuna dintre traducerile de aici nu a fost verificată de un traducător autorizat.** Ele
 au fost realizate cu un model lingvistic și verificate mașinal — numărul articolelor,
@@ -65,61 +154,19 @@ Constituționale, **limba română**. Detalii și trimiteri: [`VCWROEU.md`](../V
 
 ---
 
-## 🏛️ A Cincea Comunitate — o singură constituție pentru patru state
-
-Un document separat, **proiectul 0.2**: constituțiile Poloniei, Ucrainei, Belarusului și
-Moldovei, împreună cu proiectul cetățenesc din acest depozit, **reunite într-un singur text**
-al unei federații parlamentare. 240 de articole în 14 titluri, fiecare purtând un marcaj care
-îi numește sursa.
-
-| | |
-|---|---|
-| **Directorul** | [`commonwealth/`](../commonwealth/) |
-| **Textul obligatoriu** | [cel englez](../commonwealth/CONSTITUTION.md) — așa cum dispune art. 240 alin. (5) al proiectului însuși |
-| **Justificarea** | [RATIONALE.md](../commonwealth/RATIONALE.md) |
-| **Vicii rămase deschise** | [DEFECTS.md](../commonwealth/DEFECTS.md) |
-| **Traduceri** | [🇵🇱](../commonwealth/pl/CONSTITUTION.md) · [🇺🇦](../commonwealth/uk/CONSTITUTION.md) · [🇧🇾](../commonwealth/be/CONSTITUTION.md) · [🇲🇩](../commonwealth/ro-MD/CONSTITUTION.md) |
-
-**Nu este o versiune nouă a proiectului polonez.** [`CONSTITUTION.md`](../CONSTITUTION.md)
-rămâne ceea ce a fost — un proiect de constituție **pentru Polonia**, la versiunea 0.1. Este
-unul dintre cele cinci izvoare ale acelui alt text și nu este înlocuit de el. Numărul 0.2
-înseamnă „al doilea artefact din această linie de lucru”, nu „succesorul”.
-
-Din Belarus, proiectul Comunității preia **numai procedura** — sesizarea obligatorie a Curții
-Constituționale de către instanță, controlul preventiv înainte de semnare, dreptul de a te
-adresa organelor statului în propria limbă. Ideologia de stat, pedeapsa cu moartea, imunitatea
-fostului șef al statului și un organ așezat deasupra parlamentului sunt **numite, articol cu
-articol, ca excluse** (art. 225 alin. 2 și justificarea). A tăcea aici ar fi fost varianta
-necinstită.
-
-Proiectul **numește în art. 239 patru obstacole pe care nicio formulare nu le poate
-înlătura**: neutralitatea permanentă a Moldovei, Legea 344/1994 a Găgăuziei, interdicția
-ucraineană de a modifica constituția în stare de război și dispozițiile belaruse care ar
-trebui să dispară mai întâi.
-
-> Cel mai greu viciu al proiectului 0.2 — găsit de un traducător, nu de autor: **art. 56 dă
-> oricui dreptul de a se adresa unui Comisar pentru Drepturi pe care niciun titlu al acelei
-> constituții nu îl creează.** Lista completă: [DEFECTS.md](../commonwealth/DEFECTS.md).
-
----
-
-## Ce se află aici
+## Cum este condus proiectul
 
 | Fișierul | Ce cuprinde |
 |---|---|
-| [**CONSTITUTION.md**](../CONSTITUTION.md) | Schița. 13 capitole; fiecare articol marcat față de textul din anul 1997 |
-| [**PROBLEM-REGISTER.md**](../PROBLEM-REGISTER.md) | 17 patologii numărabile ale dreptului în vigoare — cu cifre, izvoare și norma care o repară pe fiecare |
-| [**RATIONALE.md**](../RATIONALE.md) | De ce fiecare modificare sună așa și nu altfel. De asemenea: ce este controversat și care sunt variantele |
-| [**prawo/MAPA-PRAWA.md**](../prawo/MAPA-PRAWA.md) | Toate cele **3 647 de legi în vigoare**, cu legături către ISAP și către textele oficiale |
-| [**prawo/COMPARISON.md**](../prawo/COMPARISON.md) | Fondul de drept al Poloniei, Ucrainei, Belarusului și Moldovei, unul lângă altul |
 | [**CONTRIBUTING.md**](../CONTRIBUTING.md) | Cum se propune o modificare — pas cu pas, chiar dacă nu ești jurist și nu cunoști git |
 | [**GOVERNANCE.md**](../GOVERNANCE.md) | Cum se iau deciziile. Cine tranșează o dispută și în ce temei |
 | [**templates/**](../templates) | Modele gata făcute: propunere de modificare, evaluarea impactului reglementării, sesizarea unei contradicții în drept |
 | [**tools/**](../tools) | Scripturi care descarcă și prelucrează datele din API-ul Seimului |
+| [**VCWROEU.md**](../VCWROEU.md) | Ramura de traducere, obstacolele pe care le numește și de ce directorul este `ro-MD` |
 
 ---
 
-## Amploarea problemei într-un singur tabel
+## Amploarea problemei poloneze într-un singur tabel
 
 Date descărcate din [API ELI al Cancelariei Seimului](https://api.sejm.gov.pl/eli), situația la august 2026:
 
@@ -144,7 +191,7 @@ python3 tools/generuj_mape.py
 
 ---
 
-## Ce propune versiunea 0.1
+## Ce propune versiunea 0.1 pentru Polonia
 
 Varianta **„repararea anului 1997”** — regimul parlamentar-cabinetar rămâne; se adaugă siguranțe ferme:
 
