@@ -74,13 +74,37 @@ wojennym; oraz białoruskie przepisy, które musiałyby najpierw zostać uchylon
 
 ## Konstytucje państw członkowskich
 
+Pod tym nagłówkiem kryją się dwie różne rzeczy — i ta różnica jest tu najważniejsza.
+
+### Cztery obowiązujące konstytucje — kopie źródłowe, w pięciu językach
+
+Projekt Wspólnej cytuje swoje źródła artykuł po artykule. Te źródła są tutaj, tak by można
+było śledzić odsyłacze: każda z czterech konstytucji **obecnie obowiązujących**, w swoim
+**języku autentycznym** z oficjalnego portalu danego państwa, a obok niej w **pozostałych
+trzech językach i po angielsku**. To są ustawy, nie projekty — nic w nich nie jest proponowane
+ani komentowane, a tam, gdzie kopia i tekst państwa się rozchodzą, rozstrzyga tekst państwa.
+
+| | Autentyczny | 🇬🇧 | 🇵🇱 | 🇺🇦 | 🇧🇾 | 🇲🇩 |
+|---|---|---|---|---|---|---|
+| 🇵🇱 Polska, 1997 | [pl](../members/pl/CONSTITUTION.pl.md) | [en](../members/pl/CONSTITUTION.en.md) | — | [uk](../members/pl/CONSTITUTION.uk.md) | [be](../members/pl/CONSTITUTION.be.md) | [ro](../members/pl/CONSTITUTION.ro.md) |
+| 🇺🇦 Ukraina, 1996 (2020) | [uk](../members/uk/CONSTITUTION.uk.md) | [en](../members/uk/CONSTITUTION.en.md) | [pl](../members/uk/CONSTITUTION.pl.md) | — | [be](../members/uk/CONSTITUTION.be.md) | [ro](../members/uk/CONSTITUTION.ro.md) |
+| 🇧🇾 Białoruś, 1994 (2022) | [be](../members/be/CONSTITUTION.be.md) | [en](../members/be/CONSTITUTION.en.md) | [pl](../members/be/CONSTITUTION.pl.md) | [uk](../members/be/CONSTITUTION.uk.md) | — | [ro](../members/be/CONSTITUTION.ro.md) |
+| 🇲🇩 Mołdawia, 1994 (2024) | [ro](../members/ro-MD/CONSTITUTION.ro.md) | [en](../members/ro-MD/CONSTITUTION.en.md) | [pl](../members/ro-MD/CONSTITUTION.pl.md) | [uk](../members/ro-MD/CONSTITUTION.uk.md) | [be](../members/ro-MD/CONSTITUTION.be.md) | — |
+
+Kolumna angielska zawiera **własne** tłumaczenia poszczególnych państw. Każde inne
+tłumaczenie zostało wykonane tutaj, na podstawie tekstu autentycznego, przy pomocy modelu
+językowego, i nie zostało sprawdzone przez tłumacza przysięgłego; każde mówi o tym w swoim
+nagłówku. Źródła, co znaleziono podczas kopiowania i jak sprawdzić kopię:
+[`members/README.md`](../members/README.md).
+
 ### 🇵🇱 Rzeczpospolita Polska — projekt obywatelski, wersja 0.1
 
-Projekt konstytucji **dla samej Polski**, wraz z maszynowo zbudowaną mapą wszystkich
-obowiązujących polskich ustaw i rejestrem tego, co jest nie tak z prawem, jakie obowiązuje.
-Powstał wcześniej niż tekst Wspólnej i nie zostaje przez niego zastąpiony: oba można przyjąć,
-zmienić albo porzucić niezależnie od siebie, a wersja 0.2 Wspólnej jest drugim artefaktem,
-a nie następcą.
+Jedyny jak dotąd projekt obywatelski w tym repozytorium: proponowana nowa konstytucja
+**dla samej Polski**, wraz z maszynowo zbudowaną mapą wszystkich obowiązujących polskich
+ustaw i rejestrem tego, co jest nie tak z prawem, jakie obowiązuje. Powstał wcześniej niż
+tekst Wspólnej i nie zostaje przez niego zastąpiony: oba można przyjąć, zmienić albo
+porzucić niezależnie od siebie, a wersja 0.2 Wspólnej jest drugim artefaktem, a nie
+następcą.
 
 | Plik | Co zawiera |
 |---|---|
@@ -93,13 +117,12 @@ a nie następcą.
 > **Status: wersja 0.1, pierwszy draft.** Nic tu nie jest ustalone, a artykuły przeniesione
 > bez zmian z 1997 r. są wciąż oznaczone zbiorczo, a nie rozpisane.
 
-### 🇺🇦 Ukraina · 🇧🇾 Białoruś · 🇲🇩 Mołdawia
+### 🇺🇦 Ukraina · 🇧🇾 Białoruś · 🇲🇩 Mołdawia — bez projektu obywatelskiego
 
-Dla żadnego z pozostałych trzech państw nie ma tu projektu obywatelskiego. Ich obowiązujące
-konstytucje są źródłami tekstu Wspólnej i są cytowane artykuł po artykule w jego znacznikach,
-ale nikt w tym repozytorium nie napisał dla nich propozycji i nikt tutaj nie ma do tego
-żadnego tytułu. Każdy, kto chce taką pracę zacząć, jest właściwą do tego osobą;
-[CONTRIBUTING.md](../CONTRIBUTING.md) stosuje się bez zmian.
+Ich obowiązujące konstytucje są powyżej, w pięciu językach. Nikt w tym repozytorium nie
+napisał dla nich propozycji i nikt tutaj nie ma do tego żadnego tytułu. Każdy, kto chce
+taką pracę zacząć, jest właściwą do tego osobą; [CONTRIBUTING.md](../CONTRIBUTING.md)
+stosuje się bez zmian.
 
 ---
 

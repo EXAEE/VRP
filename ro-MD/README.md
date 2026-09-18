@@ -74,13 +74,38 @@ stare de război; și dispozițiile belaruse care ar trebui abrogate mai întâi
 
 ## Constituțiile statelor membre
 
+Sub acest titlu se află două lucruri diferite, iar diferența este exact ceea ce contează.
+
+### Cele patru constituții în vigoare — copii de referință, în cinci limbi
+
+Proiectul Comunității își citează izvoarele articol cu articol. Aceste izvoare sunt aici,
+ca să poată fi urmărite marcajele: fiecare dintre cele patru constituții **aflate în
+prezent în vigoare**, în **limba ei autentică** de pe portalul propriu al statului, iar
+alături, în **celelalte trei limbi și în engleză**. Acestea sunt legi, nu proiecte — nimic
+din ele nu este propus sau comentat, iar acolo unde o copie și textul statului diverg,
+prevalează textul statului.
+
+| | Autentic | 🇬🇧 | 🇵🇱 | 🇺🇦 | 🇧🇾 | 🇲🇩 |
+|---|---|---|---|---|---|---|
+| 🇵🇱 Polonia, 1997 | [pl](../members/pl/CONSTITUTION.pl.md) | [en](../members/pl/CONSTITUTION.en.md) | — | [uk](../members/pl/CONSTITUTION.uk.md) | [be](../members/pl/CONSTITUTION.be.md) | [ro](../members/pl/CONSTITUTION.ro.md) |
+| 🇺🇦 Ucraina, 1996 (2020) | [uk](../members/uk/CONSTITUTION.uk.md) | [en](../members/uk/CONSTITUTION.en.md) | [pl](../members/uk/CONSTITUTION.pl.md) | — | [be](../members/uk/CONSTITUTION.be.md) | [ro](../members/uk/CONSTITUTION.ro.md) |
+| 🇧🇾 Belarus, 1994 (2022) | [be](../members/be/CONSTITUTION.be.md) | [en](../members/be/CONSTITUTION.en.md) | [pl](../members/be/CONSTITUTION.pl.md) | [uk](../members/be/CONSTITUTION.uk.md) | — | [ro](../members/be/CONSTITUTION.ro.md) |
+| 🇲🇩 Moldova, 1994 (2024) | [ro](../members/ro-MD/CONSTITUTION.ro.md) | [en](../members/ro-MD/CONSTITUTION.en.md) | [pl](../members/ro-MD/CONSTITUTION.pl.md) | [uk](../members/ro-MD/CONSTITUTION.uk.md) | [be](../members/ro-MD/CONSTITUTION.be.md) | — |
+
+Coloana engleză conține traducerile **proprii** ale statelor. Fiecare altă traducere a
+fost făcută aici, din textul autentic, cu ajutorul unui model lingvistic, și nu a fost
+verificată de un traducător autorizat; fiecare menționează acest lucru în antetul ei.
+Izvoarele, ce s-a constatat în timpul copierii și cum se verifică o copie:
+[`members/README.md`](../members/README.md).
+
 ### 🇵🇱 Republica Polonă — proiect cetățenesc, versiunea 0.1
 
-Un proiect de constituție **numai pentru Polonia**, cu o hartă construită mașinal a tuturor
-legilor poloneze în vigoare și cu un registru al a ceea ce nu este în regulă cu dreptul așa
-cum arată el. Este anterior textului Comunității și nu este înlocuit de acesta: cele două pot
-fi adoptate, modificate sau abandonate independent, iar versiunea 0.2 a Comunității este un al
-doilea artefact, nu un succesor.
+Singurul proiect cetățenesc din acest depozit, deocamdată: o propunere de constituție
+nouă **numai pentru Polonia**, cu o hartă construită mașinal a tuturor legilor poloneze în
+vigoare și cu un registru al a ceea ce nu este în regulă cu dreptul așa cum arată el. Este
+anterior textului Comunității și nu este înlocuit de acesta: cele două pot fi adoptate,
+modificate sau abandonate independent, iar versiunea 0.2 a Comunității este un al doilea
+artefact, nu un succesor.
 
 | Fișierul | Ce cuprinde |
 |---|---|
@@ -93,13 +118,12 @@ doilea artefact, nu un succesor.
 > **Statutul: versiunea 0.1, prima schiță.** Nimic de aici nu este stabilit, iar articolele
 > preluate din anul 1997 fără modificări sunt încă marcate în bloc, nu redactate pe larg.
 
-### 🇺🇦 Ucraina · 🇧🇾 Belarus · 🇲🇩 Moldova
+### 🇺🇦 Ucraina · 🇧🇾 Belarus · 🇲🇩 Moldova — fără proiect cetățenesc
 
-Pentru niciunul dintre celelalte trei state nu există aici un proiect cetățenesc.
-Constituțiile lor în vigoare sunt izvoare ale textului Comunității și sunt citate articol cu
-articol în marcajele lui, dar nimeni din acest depozit nu a scris o propunere pentru ele și
-nimeni de aici nu are vreun titlu să o facă. Oricine vrea să înceapă una este persoana
-potrivită să o facă; [CONTRIBUTING.md](../CONTRIBUTING.md) se aplică nemodificat.
+Constituțiile lor în vigoare sunt mai sus, în cinci limbi. Nimeni din acest depozit nu a
+scris o propunere pentru ele, și nimeni de aici nu are vreun titlu să o facă. Oricine vrea
+să înceapă una este persoana potrivită să o facă; [CONTRIBUTING.md](../CONTRIBUTING.md) se
+aplică nemodificat.
 
 ---
 

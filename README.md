@@ -66,12 +66,35 @@ law; and the Belarusian provisions that would have to be repealed first.
 
 ## Constitutions of the member states
 
+Two different things live under this heading, and the difference is the point.
+
+### The four constitutions in force — reference copies, in five languages
+
+The Commonwealth draft cites its sources article by article. Those sources are here, so the
+markers can be followed: each of the four constitutions **currently in force**, in its
+**authentic language** from the state's own portal, and beside it in **the other three
+languages and English**. These are laws, not drafts — nothing in them is proposed or
+commented on, and where a copy and the state's text diverge, the state's text governs.
+
+| | Authentic | 🇬🇧 | 🇵🇱 | 🇺🇦 | 🇧🇾 | 🇲🇩 |
+|---|---|---|---|---|---|---|
+| 🇵🇱 Poland, 1997 | [pl](members/pl/CONSTITUTION.pl.md) | [en](members/pl/CONSTITUTION.en.md) | — | [uk](members/pl/CONSTITUTION.uk.md) | [be](members/pl/CONSTITUTION.be.md) | [ro](members/pl/CONSTITUTION.ro.md) |
+| 🇺🇦 Ukraine, 1996 (2020) | [uk](members/uk/CONSTITUTION.uk.md) | [en](members/uk/CONSTITUTION.en.md) | [pl](members/uk/CONSTITUTION.pl.md) | — | [be](members/uk/CONSTITUTION.be.md) | [ro](members/uk/CONSTITUTION.ro.md) |
+| 🇧🇾 Belarus, 1994 (2022) | [be](members/be/CONSTITUTION.be.md) | [en](members/be/CONSTITUTION.en.md) | [pl](members/be/CONSTITUTION.pl.md) | [uk](members/be/CONSTITUTION.uk.md) | — | [ro](members/be/CONSTITUTION.ro.md) |
+| 🇲🇩 Moldova, 1994 (2024) | [ro](members/ro-MD/CONSTITUTION.ro.md) | [en](members/ro-MD/CONSTITUTION.en.md) | [pl](members/ro-MD/CONSTITUTION.pl.md) | [uk](members/ro-MD/CONSTITUTION.uk.md) | [be](members/ro-MD/CONSTITUTION.be.md) | — |
+
+The English column holds the states' **own** translations. Every other translation was made
+here, from the authentic text, with a language model, and has not been checked by a sworn
+translator; each says so in its header. Sources, what was found while copying, and how to
+check a copy: [`members/README.md`](members/README.md).
+
 ### 🇵🇱 Republic of Poland — civic draft, version 0.1
 
-A draft constitution **for Poland alone**, with a machine-built map of every Polish statute
-in force and a register of what is wrong with the law as it stands. It predates the
-Commonwealth text and is not superseded by it: the two can be adopted, amended or abandoned
-independently, and version 0.2 of the Commonwealth is a second artefact, not a successor.
+The one civic **draft** in this repository so far: a proposed new constitution **for Poland
+alone**, with a machine-built map of every Polish statute in force and a register of what is
+wrong with the law as it stands. It predates the Commonwealth text and is not superseded by
+it: the two can be adopted, amended or abandoned independently, and version 0.2 of the
+Commonwealth is a second artefact, not a successor.
 
 | File | What it contains |
 |---|---|
@@ -84,13 +107,11 @@ independently, and version 0.2 of the Commonwealth is a second artefact, not a s
 > **Status: version 0.1, first draft.** Nothing here is settled, and articles carried over
 > from 1997 unchanged are still marked collectively rather than written out.
 
-### 🇺🇦 Ukraine · 🇧🇾 Belarus · 🇲🇩 Moldova
+### 🇺🇦 Ukraine · 🇧🇾 Belarus · 🇲🇩 Moldova — no civic draft yet
 
-No civic draft exists here for any of the other three. Their constitutions in force are
-sources of the Commonwealth text and are cited article by article in its markers, but nobody
-in this repository has written a proposal for them, and nobody here has any standing to.
-Anyone who wants to start one is the right person to do it; [CONTRIBUTING.md](CONTRIBUTING.md)
-applies unchanged.
+Their constitutions in force are above, in five languages. Nobody in this repository has
+written a proposal for any of them, and nobody here has any standing to. Anyone who wants to
+start one is the right person to do it; [CONTRIBUTING.md](CONTRIBUTING.md) applies unchanged.
 
 ---
 
